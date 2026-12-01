@@ -1,8 +1,8 @@
 # Latest News — Insurance Majors
 
-**Updated:** November 20, 2026  
+**Updated:** December 01, 2026  
 **Accounts tracked:** 81  
-**Accounts with news this cycle:** 18  
+**Accounts with news this cycle:** 12  
 
 ---
 
@@ -10,56 +10,20 @@
 
 | | Account | Headline | Date | Impact | Sentiment | Triggers | Solution plays | Link |
 |---|---|---|---|---|---|---|---|---|
-| ![](https://www.google.com/s2/favicons?domain=www.rttnews.com&sz=32) | **ARTHUR J GALLAGHER & CO** | Arthur J . Gallagher To Acquire AgriServ , Inc . | 2026-11-19 | 🔴 High | ⚪ Neutral | M&A | — | [link](https://www.rttnews.com/3716459/arthur-j-gallagher-to-acquire-agriserv-inc.aspx) |
-| ![](https://www.google.com/s2/favicons?domain=www.prnewswire.com&sz=32) | **aflac** | Aflac Incorporated Announces 4 . 9 % Increase in the First Quarter 2027 Dividend | 2026-11-12 | 🔴 High | ⚪ Neutral | Earnings | — | [link](https://www.prnewswire.com/news-releases/aflac-incorporated-announces-4-9-increase-in-the-first-quarter-2027-dividend-302937426.html) |
-| ![](https://www.google.com/s2/favicons?domain=www.themarketsdaily.com&sz=32) | **JACKSON NATIONAL LIFE** | Jackson Financial Q3 Earnings Call Highlights | 2026-11-10 | 🔴 High | ⚪ Neutral | Earnings | — | [link](https://www.themarketsdaily.com/2026/11/10/jackson-financial-q3-earnings-call-highlights.html) |
 | ![](https://www.google.com/s2/favicons?domain=www.dailypolitical.com&sz=32) | **VERISK ANALYTICS** | Verisk Analytics ( NASDAQ : VRSK ) Issues FY 2026 Earnings Guidance | 2026-11-05 | 🔴 High | ⚪ Neutral | Earnings | Fabric, Security | [link](https://www.dailypolitical.com/2026/11/05/verisk-analytics-nasdaqvrsk-issues-fy-2026-earnings-guidance.html) |
-| ![](https://www.google.com/s2/favicons?domain=www.tickerreport.com&sz=32) | **AmWINS Group** | What Kinsale Capital Group ( KNSL ) Said on Its Q3 Earnings Call | 2026-10-24 | 🔴 High | 🟢 Positive | Earnings | — | [link](https://www.tickerreport.com/banking-finance/13635519/what-kinsale-capital-group-knsl-said-on-its-q3-earnings-call.html) |
-| ![](https://www.google.com/s2/favicons?domain=capitalethiopia.com&sz=32) | **PROSPERITY LIFE GROUP** | Partnership and interaction : The foundation of life , civilization , and sustainable development | 2026-10-25 | 🟠 Medium | ⚪ Neutral | Product Launch | — | [link](https://capitalethiopia.com/2026/10/25/partnership-and-interaction-the-foundation-of-life-civilization-and-sustainable-development/) |
-| ![](https://www.google.com/s2/favicons?domain=www.winnipegfreepress.com&sz=32) | **ACRISURE LLC** | Stanford pulls away midway through the 2nd half to beat Sacramento State 78 - 65 – Winnipeg Free Press | 2026-11-20 | 🟡 Low | 🟢 Positive | — | — | [link](https://www.winnipegfreepress.com/uncategorized/2026/11/20/stanford-pulls-away-midway-through-the-2nd-half-to-beat-sacramento-state-78-65) |
-| ![](https://www.google.com/s2/favicons?domain=www.htsstlucia.org&sz=32) | **National Life Group** | MINISTER EMMA HIPPOLYTE CALLS FOR SUPPORT FOR MEN AND CARING FATHERS ON INTERNATIONAL MEN DAY – HTS News 4orce | 2026-11-20 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.htsstlucia.org/minister-emma-hippolyte-calls-for-support-for-men-and-caring-fathers-on-international-mens-day/) |
-| ![](https://www.google.com/s2/favicons?domain=www.ketv.com&sz=32) | **MUTUAL OF OMAHA** | Mutual of Omaha sends holiday cards overseas for deployed troops | 2026-11-12 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.ketv.com/article/mutual-of-omaha-sends-over-cards-to-deployed-troops/74404961) |
-| ![](https://www.google.com/s2/favicons?domain=gazette.com&sz=32) | **Kemper Corporation** | Air Force QB rotation could provide solution to injury , usage issue | 2026-11-12 | 🟡 Low | ⚪ Neutral | — | — | [link](https://gazette.com/2026/11/11/air-force-qb-rotation-could-provide-solution-to-injury-usage-issue/) |
-| ![](https://www.google.com/s2/favicons?domain=www.erienewsnow.com&sz=32) | **ERIE INSURANCE GROUP** | Volunteers Pack Thanksgiving Dinner Boxes for Neighbors | 2026-11-10 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.erienewsnow.com/news/volunteers-pack-thanksgiving-dinner-boxes-for-neighbors/article_479dc656-03fa-4117-8f3c-f5d44e5cf2a0.html) |
-| ![](https://www.google.com/s2/favicons?domain=www.inquirer.com&sz=32) | **MARKEL** | Grading the Eagles in loss to Giants , which featured the same bad offense | 2026-11-09 | 🟡 Low | 🔴 Negative | — | — | [link](https://www.inquirer.com/eagles/eagles-giants-grades-joe-milton-sean-mannion-offense-nick-sirianni-20261108.html) |
-| ![](https://www.google.com/s2/favicons?domain=www.themarketsdaily.com&sz=32) | **LINCOLN NATIONAL CORPORATION** | Lincoln National Corporation $LNC Stock : Robeco Institutional Asset Management B . V . Increases Holdings | 2026-10-25 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.themarketsdaily.com/2026/10/25/lincoln-national-corporation-lnc-stock-robeco-institutional-asset-management-b-v-increases-holdings.html) |
-| ![](https://www.google.com/s2/favicons?domain=www.dailypolitical.com&sz=32) | **The Hanover Insurance Group** | The Hanover Insurance Group ( NYSE : THG ) Sets New 12 - Month High – Here What Happened | 2026-10-24 | 🟡 Low | 🟢 Positive | — | — | [link](https://www.dailypolitical.com/2026/10/24/the-hanover-insurance-group-nysethg-sets-new-12-month-high-heres-what-happened.html) |
-| ![](https://www.google.com/s2/favicons?domain=yellowhammernews.com&sz=32) | **PROTECTIVE LIFE CORPORATION** | New poll : Alabama Republican voters back lawsuit reform 63 % to 20 % – trial lawyers call it  civil justice restrictions | 2026-10-23 | 🟡 Low | ⚪ Neutral | — | — | [link](https://yellowhammernews.com/new-poll-alabama-republican-primary-voters-back-lawsuit-reform-63-to-20-trial-lawyers-call-it-civil-justice-restrictions/) |
-| ![](https://www.google.com/s2/favicons?domain=www.insurancebusinessmag.com&sz=32) | **SELECTIVE INSURANCE** | Selective casualty reserves stabilize as it prices out weaker commercial accounts | 2026-10-23 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.insurancebusinessmag.com/us/news/breaking-news/selectives-casualty-reserves-stabilize-as-it-prices-out-weaker-commercial-accounts-594749.aspx) |
-| ![](https://www.google.com/s2/favicons?domain=www.insurancebusinessmag.com&sz=32) | **AMTrust Financial Services INC** | Investors lose $228M TruPS bid despite ACP Re own debt entries | 2026-10-21 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.insurancebusinessmag.com/us/news/risk-compliance-legal/investors-lose-228m-trups-bid-despite-acp-res-own-debt-entries-594410.aspx) |
-| ![](https://www.google.com/s2/favicons?domain=www.iberkshires.com&sz=32) | **GUARDIAN LIFE INSURANCE CO** | Berkshire Humane Society Announces Family Fun at the Shelter | 2026-10-21 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.iberkshires.com/story/84242/Berkshire-Humane-Society-Announces-Family-Fun-at-the-Shelter.html) |
+| ![](https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=32) | **ARTHUR J GALLAGHER & CO** | Defensive stocks analysts like as the AI trade falters | 2026-11-29 | 🟠 Medium | ⚪ Neutral | — | Azure AI | [link](https://www.cnbc.com/2026/11/29/ai-trade-defensive-stocks-analyst-picks.html) |
+| ![](https://www.google.com/s2/favicons?domain=www.statepress.com&sz=32) | **ACRISURE LLC** | Sun Devil Debrief : Football , men basketball fall as volleyball prepares for postseason | 2026-12-01 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.statepress.com/article/2026/12/sun-devil-debrief-13) |
+| ![](https://www.google.com/s2/favicons?domain=nationalpost.com&sz=32) | **AMERICAN FINANCIAL GROUP INC** | Pan American Silver Announces Non - core Asset Divestments for Total Cash Consideration of up to US$300 Million | 2026-12-01 | 🟡 Low | 🟢 Positive | — | — | [link](https://nationalpost.com/press-releases/business-wire/pan-american-silver-announces-non-core-asset-divestments-for-total-cash-consideration-of-up-to-us300-million/) |
+| ![](https://www.google.com/s2/favicons?domain=www.business-standard.com&sz=32) | **REINSURANCE GROUP OF AMERICA** | Only 1 in 6 in Asia feel fully ready to pay for breakthrough treatment , as medicine outpaces financial protection | 2026-11-30 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.business-standard.com/content/press-releases-ani/only-1-in-6-in-asia-feel-fully-ready-to-pay-for-breakthrough-treatment-as-medicine-outpaces-financial-protection-126113000312_1.html) |
+| ![](https://www.google.com/s2/favicons?domain=www.royalgazette.com&sz=32) | **MARKEL** | Island reinsurers back new World Bank credit insurance facility | 2026-11-30 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.royalgazette.com/reinsurance/business/article/20261130/island-reinsurers-back-new-world-bank-credit-insurance-facility/) |
+| ![](https://www.google.com/s2/favicons?domain=kenya-today.com&sz=32) | **STANDARD INSURANCE CO** | Ruto defends Social Health Authority and 600 ‑ market plan amid opposition critique | 2026-11-30 | 🟡 Low | ⚪ Neutral | — | — | [link](https://kenya-today.com/report-ruto-defends-social-health-authority-and-600market-plan-amid-opposition-critique-35240/) |
+| ![](https://www.google.com/s2/favicons?domain=www.westernnebraskaobserver.com&sz=32) | **FARM BUREAU FINANCIAL SERVICES** | FFA helps put Thanksgiving dinner on 65 ! imball County tables | 2026-11-28 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.westernnebraskaobserver.com/article/1562,ffa-helps-put-thanksgiving-dinner-on-65-imball-county-tables) |
+| ![](https://www.google.com/s2/favicons?domain=yorknewstimes.com&sz=32) | **MUTUAL OF OMAHA** | Photos : State football Class D - 2 and Class D - 1 championships | 2026-11-24 | 🟡 Low | ⚪ Neutral | — | — | [link](https://yorknewstimes.com/news/state-regional/nebraska/collection_f2b75f63-45e6-5552-8fb4-23933c3060d9.html) |
+| ![](https://www.google.com/s2/favicons?domain=www.livemint.com&sz=32) | **COUNTRY FINANCIAL SERVICES INC** | MSCI Discussed Avoiding Indonesia Downgrade With Prabowo , Dalio | 2026-11-23 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.livemint.com/market/msci-discussed-avoiding-indonesia-downgrade-with-prabowo-dalio-11795402315648.html) |
+| ![](https://www.google.com/s2/favicons?domain=www.rttnews.com&sz=32) | **Genworth** | Genworth Financial CareScout Closes Insurance Unit ; To Focus On Ageing Care Services | 2026-11-20 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.rttnews.com/3716619/genworth-financial-s-carescout-closes-insurance-unit-to-focus-on-ageing-care-services.aspx) |
+| ![](https://www.google.com/s2/favicons?domain=www.themarketsdaily.com&sz=32) | **OLD REPUBLIC INTERNATIONAL** | Critical Review : SelectQuote ( NYSE : SLQT ) and Old Republic International ( NYSE : ORI ) | 2026-11-12 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.themarketsdaily.com/2026/11/12/critical-review-selectquote-nyseslqt-and-old-republic-international-nyseori.html) |
 
 ## Detail
-
-### ARTHUR J GALLAGHER & CO
-**Arthur J . Gallagher To Acquire AgriServ , Inc .** — 2026-11-19 — 🔴 High — ⚪ Neutral
-
-
-
-_Trigger events:_ M&A  
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.rttnews.com/3716459/arthur-j-gallagher-to-acquire-agriserv-inc.aspx)
-
-### aflac
-**Aflac Incorporated Announces 4 . 9 % Increase in the First Quarter 2027 Dividend** — 2026-11-12 — 🔴 High — ⚪ Neutral
-
-
-
-_Trigger events:_ Earnings  
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.prnewswire.com/news-releases/aflac-incorporated-announces-4-9-increase-in-the-first-quarter-2027-dividend-302937426.html)
-
-### JACKSON NATIONAL LIFE
-**Jackson Financial Q3 Earnings Call Highlights** — 2026-11-10 — 🔴 High — ⚪ Neutral
-
-
-
-_Trigger events:_ Earnings  
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.themarketsdaily.com/2026/11/10/jackson-financial-q3-earnings-call-highlights.html)
 
 ### VERISK ANALYTICS
 **Verisk Analytics ( NASDAQ : VRSK ) Issues FY 2026 Earnings Guidance** — 2026-11-05 — 🔴 High — ⚪ Neutral
@@ -72,140 +36,113 @@ _Microsoft angle:_ Potential Fabric, Security opportunity — align outreach to 
 
 [Read →](https://www.dailypolitical.com/2026/11/05/verisk-analytics-nasdaqvrsk-issues-fy-2026-earnings-guidance.html)
 
-### AmWINS Group
-**What Kinsale Capital Group ( KNSL ) Said on Its Q3 Earnings Call** — 2026-10-24 — 🔴 High — 🟢 Positive
+### ARTHUR J GALLAGHER & CO
+**Defensive stocks analysts like as the AI trade falters** — 2026-11-29 — 🟠 Medium — ⚪ Neutral
 
 
 
-_Trigger events:_ Earnings  
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+_Solution plays:_ Azure AI  
+_Microsoft angle:_ Potential Azure AI opportunity — align outreach to this signal.
 
-[Read →](https://www.tickerreport.com/banking-finance/13635519/what-kinsale-capital-group-knsl-said-on-its-q3-earnings-call.html)
-
-### PROSPERITY LIFE GROUP
-**Partnership and interaction : The foundation of life , civilization , and sustainable development** — 2026-10-25 — 🟠 Medium — ⚪ Neutral
-
-
-
-_Trigger events:_ Product Launch  
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://capitalethiopia.com/2026/10/25/partnership-and-interaction-the-foundation-of-life-civilization-and-sustainable-development/)
+[Read →](https://www.cnbc.com/2026/11/29/ai-trade-defensive-stocks-analyst-picks.html)
 
 ### ACRISURE LLC
-**Stanford pulls away midway through the 2nd half to beat Sacramento State 78 - 65 – Winnipeg Free Press** — 2026-11-20 — 🟡 Low — 🟢 Positive
+**Sun Devil Debrief : Football , men basketball fall as volleyball prepares for postseason** — 2026-12-01 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.winnipegfreepress.com/uncategorized/2026/11/20/stanford-pulls-away-midway-through-the-2nd-half-to-beat-sacramento-state-78-65)
+[Read →](https://www.statepress.com/article/2026/12/sun-devil-debrief-13)
 
-### National Life Group
-**MINISTER EMMA HIPPOLYTE CALLS FOR SUPPORT FOR MEN AND CARING FATHERS ON INTERNATIONAL MEN DAY – HTS News 4orce** — 2026-11-20 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.htsstlucia.org/minister-emma-hippolyte-calls-for-support-for-men-and-caring-fathers-on-international-mens-day/)
-
-### MUTUAL OF OMAHA
-**Mutual of Omaha sends holiday cards overseas for deployed troops** — 2026-11-12 — 🟡 Low — ⚪ Neutral
+### AMERICAN FINANCIAL GROUP INC
+**Pan American Silver Announces Non - core Asset Divestments for Total Cash Consideration of up to US$300 Million** — 2026-12-01 — 🟡 Low — 🟢 Positive
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.ketv.com/article/mutual-of-omaha-sends-over-cards-to-deployed-troops/74404961)
+[Read →](https://nationalpost.com/press-releases/business-wire/pan-american-silver-announces-non-core-asset-divestments-for-total-cash-consideration-of-up-to-us300-million/)
 
-### Kemper Corporation
-**Air Force QB rotation could provide solution to injury , usage issue** — 2026-11-12 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://gazette.com/2026/11/11/air-force-qb-rotation-could-provide-solution-to-injury-usage-issue/)
-
-### ERIE INSURANCE GROUP
-**Volunteers Pack Thanksgiving Dinner Boxes for Neighbors** — 2026-11-10 — 🟡 Low — ⚪ Neutral
+### REINSURANCE GROUP OF AMERICA
+**Only 1 in 6 in Asia feel fully ready to pay for breakthrough treatment , as medicine outpaces financial protection** — 2026-11-30 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.erienewsnow.com/news/volunteers-pack-thanksgiving-dinner-boxes-for-neighbors/article_479dc656-03fa-4117-8f3c-f5d44e5cf2a0.html)
+[Read →](https://www.business-standard.com/content/press-releases-ani/only-1-in-6-in-asia-feel-fully-ready-to-pay-for-breakthrough-treatment-as-medicine-outpaces-financial-protection-126113000312_1.html)
 
 ### MARKEL
-**Grading the Eagles in loss to Giants , which featured the same bad offense** — 2026-11-09 — 🟡 Low — 🔴 Negative
+**Island reinsurers back new World Bank credit insurance facility** — 2026-11-30 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.inquirer.com/eagles/eagles-giants-grades-joe-milton-sean-mannion-offense-nick-sirianni-20261108.html)
+[Read →](https://www.royalgazette.com/reinsurance/business/article/20261130/island-reinsurers-back-new-world-bank-credit-insurance-facility/)
 
-### LINCOLN NATIONAL CORPORATION
-**Lincoln National Corporation $LNC Stock : Robeco Institutional Asset Management B . V . Increases Holdings** — 2026-10-25 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.themarketsdaily.com/2026/10/25/lincoln-national-corporation-lnc-stock-robeco-institutional-asset-management-b-v-increases-holdings.html)
-
-### The Hanover Insurance Group
-**The Hanover Insurance Group ( NYSE : THG ) Sets New 12 - Month High – Here What Happened** — 2026-10-24 — 🟡 Low — 🟢 Positive
+### STANDARD INSURANCE CO
+**Ruto defends Social Health Authority and 600 ‑ market plan amid opposition critique** — 2026-11-30 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.dailypolitical.com/2026/10/24/the-hanover-insurance-group-nysethg-sets-new-12-month-high-heres-what-happened.html)
+[Read →](https://kenya-today.com/report-ruto-defends-social-health-authority-and-600market-plan-amid-opposition-critique-35240/)
 
-### PROTECTIVE LIFE CORPORATION
-**New poll : Alabama Republican voters back lawsuit reform 63 % to 20 % – trial lawyers call it  civil justice restrictions** — 2026-10-23 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://yellowhammernews.com/new-poll-alabama-republican-primary-voters-back-lawsuit-reform-63-to-20-trial-lawyers-call-it-civil-justice-restrictions/)
-
-### SELECTIVE INSURANCE
-**Selective casualty reserves stabilize as it prices out weaker commercial accounts** — 2026-10-23 — 🟡 Low — ⚪ Neutral
+### FARM BUREAU FINANCIAL SERVICES
+**FFA helps put Thanksgiving dinner on 65 ! imball County tables** — 2026-11-28 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.insurancebusinessmag.com/us/news/breaking-news/selectives-casualty-reserves-stabilize-as-it-prices-out-weaker-commercial-accounts-594749.aspx)
+[Read →](https://www.westernnebraskaobserver.com/article/1562,ffa-helps-put-thanksgiving-dinner-on-65-imball-county-tables)
 
-### AMTrust Financial Services INC
-**Investors lose $228M TruPS bid despite ACP Re own debt entries** — 2026-10-21 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.insurancebusinessmag.com/us/news/risk-compliance-legal/investors-lose-228m-trups-bid-despite-acp-res-own-debt-entries-594410.aspx)
-
-### GUARDIAN LIFE INSURANCE CO
-**Berkshire Humane Society Announces Family Fun at the Shelter** — 2026-10-21 — 🟡 Low — ⚪ Neutral
+### MUTUAL OF OMAHA
+**Photos : State football Class D - 2 and Class D - 1 championships** — 2026-11-24 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.iberkshires.com/story/84242/Berkshire-Humane-Society-Announces-Family-Fun-at-the-Shelter.html)
+[Read →](https://yorknewstimes.com/news/state-regional/nebraska/collection_f2b75f63-45e6-5552-8fb4-23933c3060d9.html)
+
+### COUNTRY FINANCIAL SERVICES INC
+**MSCI Discussed Avoiding Indonesia Downgrade With Prabowo , Dalio** — 2026-11-23 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.livemint.com/market/msci-discussed-avoiding-indonesia-downgrade-with-prabowo-dalio-11795402315648.html)
+
+### Genworth
+**Genworth Financial CareScout Closes Insurance Unit ; To Focus On Ageing Care Services** — 2026-11-20 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.rttnews.com/3716619/genworth-financial-s-carescout-closes-insurance-unit-to-focus-on-ageing-care-services.aspx)
+
+### OLD REPUBLIC INTERNATIONAL
+**Critical Review : SelectQuote ( NYSE : SLQT ) and Old Republic International ( NYSE : ORI )** — 2026-11-12 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.themarketsdaily.com/2026/11/12/critical-review-selectquote-nyseslqt-and-old-republic-international-nyseori.html)
 
 ---
 
-<details><summary>Accounts with no material news this cycle (63)</summary>
+<details><summary>Accounts with no material news this cycle (69)</summary>
 
 - American National Insurance Co
 - Berkshire Hathaway Direct Insurance Company
+- PROSPERITY LIFE GROUP
 - Tokio Marine Group
 - UNITED SERVICES AUTOMOBILE ASSOCIATION (USAA)
 - AAA AUTO CLUB ENTERPRISES
@@ -214,48 +151,51 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - PACIFIC LIFE INSURANCE CO
 - SOUTHERN FARM BUREAU CASUALTY
 - Southern Farm Bureau Life Insurance Co Inc
+- aflac
+- AmWINS Group
+- ERIE INSURANCE GROUP
 - GEORGIA FARM BUREAU MUTUAL INS
 - Guard Insurance
 - NSM Insurance Group
+- PROTECTIVE LIFE CORPORATION
 - ASSURED PARTNERS
-- Genworth
+- LINCOLN NATIONAL CORPORATION
 - TIH Insurance Holdings, LLC
 - Berkshire Hathaway Specialty Insurance Company
 - HARTFORD FIRE INSURANCE COMPANY
 - RISK STRATEGIES COMPANY
+- SELECTIVE INSURANCE
 - MASSACHUSETTS MUTUAL LIFE INSURANCE COMPANY
 - SOMPO JAPAN INSURANCE COMPANY OF AMERICA YASUDA INSURANCE
+- The Hanover Insurance Group
 - USI INSURANCE
 - W R BERKLEY CORPORATION
 - Corebridge Financial
-- REINSURANCE GROUP OF AMERICA
 - Sedgwick Claims Management Services, Inc.
 - Stewart Title Guaranty Company
 - ASURION INSURANCE SERVICES INC
 - BROWN AND BROWN, Inc.
 - AAA INSURANCE GROUP
 - Milliman USA
-- STANDARD INSURANCE CO
 - AMERICAN FAMILY CORPORATION
 - TRUSTMARK INSURANCE COMPANY
 - AEGON USA
+- AMTrust Financial Services INC
 - Assurant
-- COUNTRY FINANCIAL SERVICES INC
 - AXIS SPECIALTY US SERVICES INC
 - FM GLOBAL
 - GENERAL REINSURANCE COMPANY
 - U N U M LIFE INSURANCE COMPANY
 - AAA AUTO CLUB INSURANCE ASSOCIATION
-- AMERICAN FINANCIAL GROUP INC
 - CINCINNATI INSURANCE COMPANIES
 - CNO Services, LLC
+- JACKSON NATIONAL LIFE
 - CUNA MUTUAL INSURANCE SOCIETY
 - Jewelers Mutual Insurance
 - Loews Corp
-- OLD REPUBLIC INTERNATIONAL
 - SENTRY INSURANCE A MUTUAL CO
-- FARM BUREAU FINANCIAL SERVICES
 - Hub International
+- Kemper Corporation
 - LOCKTON INSURANCE AGENCY
 - SHELTER INSURANCE COMPANY
 - AMYNTA GROUP
@@ -266,9 +206,11 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - QBE REINSURANCE SYDNEY REINSURANCE
 - TRANSATLANTIC REINSURANCE
 - EQUITABLE
+- GUARDIAN LIFE INSURANCE CO
+- National Life Group
 - TRAVELERS PROPERTY & CASUALTY
 
 </details>
 
 ---
-_Auto-generated on November 20, 2026._
+_Auto-generated on December 01, 2026._

@@ -1,8 +1,8 @@
 # Latest News — Banking Majors
 
-**Updated:** November 20, 2026  
+**Updated:** December 01, 2026  
 **Accounts tracked:** 91  
-**Accounts with news this cycle:** 13  
+**Accounts with news this cycle:** 12  
 
 ---
 
@@ -10,96 +10,113 @@
 
 | | Account | Headline | Date | Impact | Sentiment | Triggers | Solution plays | Link |
 |---|---|---|---|---|---|---|---|---|
-| ![](https://www.google.com/s2/favicons?domain=www.aol.com&sz=32) | **Texas Capital Bank** | DoubleDown ( DDI ) Q3 2026 Earnings Call Transcript | 2026-11-12 | 🔴 High | ⚪ Neutral | Earnings | — | [link](https://www.aol.com/articles/doubledown-ddi-q3-2026-earnings-022856000.html) |
-| ![](https://www.google.com/s2/favicons?domain=www.dailypolitical.com&sz=32) | **CITIZENS FINANCIAL GROUP** | WisdomTree Europe Quality Dividend Growth Fund ( NYSEARCA : EUDG ) Sees Significant Decrease in Short Interest | 2026-11-11 | 🔴 High | 🟢 Positive | Earnings, M&A | — | [link](https://www.dailypolitical.com/2026/11/10/wisdomtree-europe-quality-dividend-growth-fund-nysearcaeudg-sees-significant-decrease-in-short-interest.html) |
-| ![](https://www.google.com/s2/favicons?domain=www.fool.com&sz=32) | **Columbia Banking System, Inc.** | Columbia Banking ( COLB ) Q3 2026 Earnings Call Transcript | 2026-10-23 | 🔴 High | ⚪ Neutral | Earnings | — | [link](https://www.fool.com/earnings/call-transcripts/2026/10/22/columbia-banking-colb-q3-2026-earnings-call-transcript/?source=iedfolrf0000001) |
-| ![](https://www.google.com/s2/favicons?domain=www.bignewsnetwork.com&sz=32) | **FREDDIE MAC** | Economic Watch : U . S . housing starts rise in October , but homes remain expensive | 2026-11-20 | 🟡 Low | ⚪ Neutral | — | — | [link](http://www.bignewsnetwork.com/news/279444236/economic-watch-us-housing-starts-rise-in-october-but-homes-remain-expensive) |
-| ![](https://www.google.com/s2/favicons?domain=www.prokerala.com&sz=32) | **Jack Henry & Associates Inc.** | Sam Harper confirmed to debut in Australia T20I series opener against England | 2026-11-20 | 🟡 Low | 🟢 Positive | — | — | [link](https://www.prokerala.com/news/articles/a1838886.html) |
-| ![](https://www.google.com/s2/favicons?domain=www.businesstimes.com.sg&sz=32) | **FANNIE MAE** | US mortgage rates up for the first time in five weeks ; housing starts rise | 2026-11-20 | 🟡 Low | 🟢 Positive | — | — | [link](https://www.businesstimes.com.sg/international/us-mortgage-rates-first-time-five-weeks-housing-starts-rise) |
-| ![](https://www.google.com/s2/favicons?domain=www.mpamag.com&sz=32) | **NATIONSTAR MORTGAGE** | Ohio court reverses U . S . Bank foreclosure over defective prisoner service | 2026-11-12 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.mpamag.com/us/news/general/ohio-court-reverses-us-bank-foreclosure-over-defective-prisoner-service/597025) |
-| ![](https://www.google.com/s2/favicons?domain=keyt.com&sz=32) | **ALLY FINANCIAL** | Traveling for the holidays ? Here how to save | 2026-11-11 | 🟡 Low | ⚪ Neutral | — | — | [link](https://keyt.com/lifestyle/travel/stacker-travel/2026/11/10/traveling-for-the-holidays-heres-how-to-save/) |
+| ![](https://www.google.com/s2/favicons?domain=www.australiannews.net&sz=32) | **Datasite** | Ansarada Partners with Grata Intelligence to Accelerate Due Diligence and Deal Execution | 2026-11-25 | 🔴 High | 🔴 Negative | M&A, Product Launch | — | [link](http://www.australiannews.net/news/279452806/ansarada-partners-with-grata-intelligence-to-accelerate-due-diligence-and-deal-execution) |
+| ![](https://www.google.com/s2/favicons?domain=www.investmentnews.com&sz=32) | **Advisor360** | AI a  reckoning  for wealth management : Advisor360 CEO Milind Mehere | 2026-11-25 | 🟠 Medium | ⚪ Neutral | CxO Change | Azure AI | [link](https://www.investmentnews.com/goria/technology/ai-a-reckoning-for-wealth-management-advisor360-ceo/269162) |
+| ![](https://www.google.com/s2/favicons?domain=www.thenation.com&sz=32) | **Bloomberg LP** | The Price of Power , Revisited | 2026-12-01 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.thenation.com/article/world/democratic-foreign-policy-establishment-israel-gaza/) |
+| ![](https://www.google.com/s2/favicons?domain=www.thegazette.com&sz=32) | **HILLTOP HOLDINGS** | 2 Catholic churches attacked in the West Bank as Israeli settler violence surges | 2026-12-01 | 🟡 Low | ⚪ Neutral | — | — | [link](http://www.thegazette.com/news/world/2-catholic-churches-attacked-in-the-west-bank-as-israeli-settler-violence-surges/article_39880bf4-116b-5f8e-8168-8788d1ae2d2e.html) |
+| ![](https://www.google.com/s2/favicons?domain=www.sloughobserver.co.uk&sz=32) | **Alight** | A40 vehicle fire near Denham sees emergency crews called out | 2026-11-30 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.sloughobserver.co.uk/news/26776361.a40-vehicle-fire-near-denham-sees-emergency-crews-called/) |
+| ![](https://www.google.com/s2/favicons?domain=punchng.com&sz=32) | **Guaranteed Rate Inc** | InfraCredit backs GPC N27 . 5bn 10 - year infrastructure bond | 2026-11-28 | 🟡 Low | ⚪ Neutral | — | — | [link](https://punchng.com/infracredit-backs-gpcs-n27-5bn-10-year-infrastructure-bond/) |
+| ![](https://www.google.com/s2/favicons?domain=newsroomamerica.com&sz=32) | **Flagstar Bank** | Tag : flood _ disaster _ protection _ act | 2026-11-24 | 🟡 Low | ⚪ Neutral | — | — | [link](https://newsroomamerica.com/tag/flood_disaster_protection_act) |
+| ![](https://www.google.com/s2/favicons?domain=nypost.com&sz=32) | **Valley National Bank** | Erebor Bank blends startup energy with midwest values to win $8B assets in under a year | 2026-11-24 | 🟡 Low | 🟢 Positive | — | — | [link](https://nypost.com/2026/11/24/business/erebor-bank-blends-startup-energy-with-midwest-values-to-win-8b-assets-in-under-a-year/) |
+| ![](https://www.google.com/s2/favicons?domain=www.themarketsdaily.com&sz=32) | **FIFTH THIRD BANCORP** | Amplify High Income ETF ( NYSEARCA : YYY ) Sees Large Growth in Short Interest | 2026-11-13 | 🟡 Low | 🟢 Positive | — | — | [link](https://www.themarketsdaily.com/2026/11/13/amplify-high-income-etf-nysearcayyy-sees-large-growth-in-short-interest.html) |
+| ![](https://www.google.com/s2/favicons?domain=www.tickerreport.com&sz=32) | **KeyCorp** | Arista Networks ( NYSE : ANET ) Shares Up 9 . 2 % Following Analyst Upgrade | 2026-11-12 | 🟡 Low | 🟢 Positive | — | — | [link](https://www.tickerreport.com/banking-finance/13659976/arista-networks-nyseanet-shares-up-9-2-following-analyst-upgrade.html) |
 | ![](https://www.google.com/s2/favicons?domain=www.housingwire.com&sz=32) | **Movement Mortgage** | NRMLA speakers outline reverse mortgage sales strategies | 2026-11-11 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.housingwire.com/articles/nrmla-reverse-mortgage-strategies-2026/) |
 | ![](https://www.google.com/s2/favicons?domain=www.prnewswire.com&sz=32) | **WEBSTER BANK** | INVESTOR ALERT : Pomerantz Law Firm Investigates Claims On Behalf of Investors of Banco Santander , S . A . | 2026-11-06 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-banco-santander-sa---san-302931531.html) |
-| ![](https://www.google.com/s2/favicons?domain=www.wokv.com&sz=32) | **VYSTAR CREDIT UNION** | Woman recounts fear of man who stole from her - and residents of several senior living facilities | 2026-11-06 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.wokv.com/news/local/woman-recounts-fear-man-who-stole-her-residents-several-senior-living-facilities/34AI3ATP6FGZTL633R4ZJYJJZI/) |
-| ![](https://www.google.com/s2/favicons?domain=www.macombdaily.com&sz=32) | **United Wholesale Mortgage** | On point : Lutheran North keeps rolling up victories at fast pace on volleyball court | 2026-10-23 | 🟡 Low | 🟢 Positive | — | — | [link](https://www.macombdaily.com/2026/10/22/on-point-lutheran-north-keeps-rolling-up-victories-at-fast-pace-on-volleyball-court/) |
-| ![](https://www.google.com/s2/favicons?domain=www.themarketsdaily.com&sz=32) | **Wintrust Financial Corporation** | Investment Analyst Price Target Changes for October 21st ( AAL , ABVX , ADC , AEE , AEM , AGNC , AKAM , ALLY , AMD , APLE ) | 2026-10-21 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.themarketsdaily.com/2026/10/21/investment-analysts-price-target-changes-for-october-21st-aal-abvx-adc-aee-aem-agnc-akam-ally-amd-aple.html) |
 
 ## Detail
 
-### Texas Capital Bank
-**DoubleDown ( DDI ) Q3 2026 Earnings Call Transcript** — 2026-11-12 — 🔴 High — ⚪ Neutral
+### Datasite
+**Ansarada Partners with Grata Intelligence to Accelerate Due Diligence and Deal Execution** — 2026-11-25 — 🔴 High — 🔴 Negative
 
 
 
-_Trigger events:_ Earnings  
+_Trigger events:_ M&A, Product Launch  
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.aol.com/articles/doubledown-ddi-q3-2026-earnings-022856000.html)
+[Read →](http://www.australiannews.net/news/279452806/ansarada-partners-with-grata-intelligence-to-accelerate-due-diligence-and-deal-execution)
 
-### CITIZENS FINANCIAL GROUP
-**WisdomTree Europe Quality Dividend Growth Fund ( NYSEARCA : EUDG ) Sees Significant Decrease in Short Interest** — 2026-11-11 — 🔴 High — 🟢 Positive
-
-
-
-_Trigger events:_ Earnings, M&A  
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.dailypolitical.com/2026/11/10/wisdomtree-europe-quality-dividend-growth-fund-nysearcaeudg-sees-significant-decrease-in-short-interest.html)
-
-### Columbia Banking System, Inc.
-**Columbia Banking ( COLB ) Q3 2026 Earnings Call Transcript** — 2026-10-23 — 🔴 High — ⚪ Neutral
+### Advisor360
+**AI a  reckoning  for wealth management : Advisor360 CEO Milind Mehere** — 2026-11-25 — 🟠 Medium — ⚪ Neutral
 
 
 
-_Trigger events:_ Earnings  
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+_Trigger events:_ CxO Change  
+_Solution plays:_ Azure AI  
+_Microsoft angle:_ Potential Azure AI opportunity — align outreach to this signal.
 
-[Read →](https://www.fool.com/earnings/call-transcripts/2026/10/22/columbia-banking-colb-q3-2026-earnings-call-transcript/?source=iedfolrf0000001)
+[Read →](https://www.investmentnews.com/goria/technology/ai-a-reckoning-for-wealth-management-advisor360-ceo/269162)
 
-### FREDDIE MAC
-**Economic Watch : U . S . housing starts rise in October , but homes remain expensive** — 2026-11-20 — 🟡 Low — ⚪ Neutral
+### Bloomberg LP
+**The Price of Power , Revisited** — 2026-12-01 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](http://www.bignewsnetwork.com/news/279444236/economic-watch-us-housing-starts-rise-in-october-but-homes-remain-expensive)
+[Read →](https://www.thenation.com/article/world/democratic-foreign-policy-establishment-israel-gaza/)
 
-### Jack Henry & Associates Inc.
-**Sam Harper confirmed to debut in Australia T20I series opener against England** — 2026-11-20 — 🟡 Low — 🟢 Positive
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.prokerala.com/news/articles/a1838886.html)
-
-### FANNIE MAE
-**US mortgage rates up for the first time in five weeks ; housing starts rise** — 2026-11-20 — 🟡 Low — 🟢 Positive
+### HILLTOP HOLDINGS
+**2 Catholic churches attacked in the West Bank as Israeli settler violence surges** — 2026-12-01 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.businesstimes.com.sg/international/us-mortgage-rates-first-time-five-weeks-housing-starts-rise)
+[Read →](http://www.thegazette.com/news/world/2-catholic-churches-attacked-in-the-west-bank-as-israeli-settler-violence-surges/article_39880bf4-116b-5f8e-8168-8788d1ae2d2e.html)
 
-### NATIONSTAR MORTGAGE
-**Ohio court reverses U . S . Bank foreclosure over defective prisoner service** — 2026-11-12 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.mpamag.com/us/news/general/ohio-court-reverses-us-bank-foreclosure-over-defective-prisoner-service/597025)
-
-### ALLY FINANCIAL
-**Traveling for the holidays ? Here how to save** — 2026-11-11 — 🟡 Low — ⚪ Neutral
+### Alight
+**A40 vehicle fire near Denham sees emergency crews called out** — 2026-11-30 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://keyt.com/lifestyle/travel/stacker-travel/2026/11/10/traveling-for-the-holidays-heres-how-to-save/)
+[Read →](https://www.sloughobserver.co.uk/news/26776361.a40-vehicle-fire-near-denham-sees-emergency-crews-called/)
+
+### Guaranteed Rate Inc
+**InfraCredit backs GPC N27 . 5bn 10 - year infrastructure bond** — 2026-11-28 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://punchng.com/infracredit-backs-gpcs-n27-5bn-10-year-infrastructure-bond/)
+
+### Flagstar Bank
+**Tag : flood _ disaster _ protection _ act** — 2026-11-24 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://newsroomamerica.com/tag/flood_disaster_protection_act)
+
+### Valley National Bank
+**Erebor Bank blends startup energy with midwest values to win $8B assets in under a year** — 2026-11-24 — 🟡 Low — 🟢 Positive
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://nypost.com/2026/11/24/business/erebor-bank-blends-startup-energy-with-midwest-values-to-win-8b-assets-in-under-a-year/)
+
+### FIFTH THIRD BANCORP
+**Amplify High Income ETF ( NYSEARCA : YYY ) Sees Large Growth in Short Interest** — 2026-11-13 — 🟡 Low — 🟢 Positive
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.themarketsdaily.com/2026/11/13/amplify-high-income-etf-nysearcayyy-sees-large-growth-in-short-interest.html)
+
+### KeyCorp
+**Arista Networks ( NYSE : ANET ) Shares Up 9 . 2 % Following Analyst Upgrade** — 2026-11-12 — 🟡 Low — 🟢 Positive
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.tickerreport.com/banking-finance/13659976/arista-networks-nyseanet-shares-up-9-2-following-analyst-upgrade.html)
 
 ### Movement Mortgage
 **NRMLA speakers outline reverse mortgage sales strategies** — 2026-11-11 — 🟡 Low — ⚪ Neutral
@@ -119,58 +136,28 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 
 [Read →](https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-banco-santander-sa---san-302931531.html)
 
-### VYSTAR CREDIT UNION
-**Woman recounts fear of man who stole from her - and residents of several senior living facilities** — 2026-11-06 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.wokv.com/news/local/woman-recounts-fear-man-who-stole-her-residents-several-senior-living-facilities/34AI3ATP6FGZTL633R4ZJYJJZI/)
-
-### United Wholesale Mortgage
-**On point : Lutheran North keeps rolling up victories at fast pace on volleyball court** — 2026-10-23 — 🟡 Low — 🟢 Positive
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.macombdaily.com/2026/10/22/on-point-lutheran-north-keeps-rolling-up-victories-at-fast-pace-on-volleyball-court/)
-
-### Wintrust Financial Corporation
-**Investment Analyst Price Target Changes for October 21st ( AAL , ABVX , ADC , AEE , AEM , AGNC , AKAM , ALLY , AMD , APLE )** — 2026-10-21 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.themarketsdaily.com/2026/10/21/investment-analysts-price-target-changes-for-october-21st-aal-abvx-adc-aee-aem-agnc-akam-ally-amd-aple.html)
-
 ---
 
-<details><summary>Accounts with no material news this cycle (78)</summary>
+<details><summary>Accounts with no material news this cycle (79)</summary>
 
 - REGIONS FINANCIAL CORPORATION
 - REPUBLIC FINANCE
 - Simmons First National Bank Corporation
-- Advisor360
 - defi Auto, LLC
 - Global Payments
 - RAPID ADVANCE LLC
 - Sagent M&C, LLC
 - Versana LLC
 - APPLIED SYSTEMS INC
-- Bloomberg LP
-- Datasite
 - Insurity
 - Q2 Software
+- ALLY FINANCIAL
 - BAYVIEW FINANCIAL
 - Eastdil Secured, L.L.C.
 - FNB CORPORATION
 - South State Bank
 - State Employees Credit Union
 - SYNOVUS FINANCIAL CORP
-- Alight
 - DOVENMUEHLE MORTGAGE INC
 - OneMain Financial
 - Rock Holding Inc.
@@ -180,7 +167,8 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - Caliber Funding LLC
 - FHLB OF DALLAS
 - FROST NATIONAL BANK
-- HILLTOP HOLDINGS
+- NATIONSTAR MORTGAGE
+- Texas Capital Bank
 - WOODFOREST NATIONAL BANK
 - CARRINGTON MORTGAGE SERVICE
 - EAST WEST BANCORP INC
@@ -190,10 +178,10 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - UNITED MISSOURI BANCSHARES INC
 - WESTERN UNION
 - BCU
-- Guaranteed Rate Inc
 - MOUNTAIN AMERICA CREDIT UNION
 - Old National Bancorp
 - TRANS UNION CORPORATION
+- Wintrust Financial Corporation
 - ZIONS BANK CORPORATION
 - ARVEST BANK GROUP
 - Co-op Financial Services
@@ -206,14 +194,13 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - NORTHWEST SAVINGS BANK
 - Roundpoint Mortgage Servicing
 - AUTOBOOKS
-- Flagstar Bank
+- FREDDIE MAC
 - Synchrony Financial
 - Edfinancial Services
-- FIFTH THIRD BANCORP
 - FIRST HORIZON BANK
 - HUNTINGTON BANCSHARES INC
-- KeyCorp
 - Boeing Employees Credit Union
+- Columbia Banking System, Inc.
 - CU DIRECT LENDING (CUDL Technology Center)
 - FIRST TECHNOLOGY CREDIT UNION
 - HEALTHEQUITY INC
@@ -222,14 +209,18 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - Elevate Credit
 - FACTSET RESEARCH SYSTEMS
 - GREEN DOT CORPORATION
+- Jack Henry & Associates Inc.
+- FANNIE MAE
 - FIRST CITIZENS BANK & TRUST COMPANY
 - LENDINGTREE.COM
+- VYSTAR CREDIT UNION
 - CENLAR FSB INC
+- CITIZENS FINANCIAL GROUP
 - COMENITY SERVICES LLC
 - M & T BANK
-- Valley National Bank
+- United Wholesale Mortgage
 
 </details>
 
 ---
-_Auto-generated on November 20, 2026._
+_Auto-generated on December 01, 2026._

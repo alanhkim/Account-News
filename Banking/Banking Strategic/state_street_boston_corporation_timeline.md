@@ -1,7 +1,7 @@
 # STATE STREET BOSTON CORPORATION — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated November 20, 2026.
+Rolling history of tracked news (last 90 days). Updated December 01, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
-| 2026-08-24 | QUOTE BOX – Investor reactions to Senate hearing for Fed chair candidate Kevin Warsh | 🟡 Low | ⚪ Neutral | [link](https://mix929.com/2026/04/21/quote-box-investor-reactions-to-senate-hearing-for-fed-chair-candidate-kevin-warsh/) |
+| — | _No tracked news in the current window._ | — | — | — |

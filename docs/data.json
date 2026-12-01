@@ -1,17 +1,36 @@
 {
-  "generated": "2026-11-20",
-  "generated_human": "November 20, 2026",
+  "generated": "2026-12-01",
+  "generated_human": "December 01, 2026",
   "counts": {
     "accounts_total": 284,
-    "with_news": 4,
-    "high": 1
+    "with_news": 6,
+    "high": 3
   },
   "verticals": [
     {
       "top": "Banking",
       "sub": "Banking Majors",
-      "count": 0,
-      "items": []
+      "count": 1,
+      "items": [
+        {
+          "account": "Advisor360",
+          "title": "AI a  reckoning  for wealth management : Advisor360 CEO Milind Mehere",
+          "url": "https://www.investmentnews.com/goria/technology/ai-a-reckoning-for-wealth-management-advisor360-ceo/269162",
+          "date": "2026-11-25",
+          "level": "Medium",
+          "summary": "",
+          "impact": "Potential Azure AI opportunity — align outreach to this signal.",
+          "plays": [
+            "Azure AI"
+          ],
+          "triggers": [
+            "CxO Change"
+          ],
+          "sentiment": "Neutral",
+          "image": "https://cdn-res.keymedia.com/cms/images/in/jame_639311517062239795.png",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.investmentnews.com&sz=32"
+        }
+      ]
     },
     {
       "top": "Banking",
@@ -22,71 +41,90 @@
     {
       "top": "Capital Market",
       "sub": "Capital Market Majors",
-      "count": 3,
+      "count": 2,
       "items": [
         {
-          "account": "CARLYLE",
-          "title": "Residents in CA Agricultural Town Face Down ICE Facility and Amazon Data Center",
-          "url": "https://truthout.org/articles/residents-in-ca-agricultural-town-face-down-ice-facility-and-amazon-data-center/",
-          "date": "2026-11-14",
-          "level": "Medium",
+          "account": "WILLIAM BLAIR & COMPANY",
+          "title": "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
+          "url": "https://www.morningstar.com/news/marketwatch/2026112983/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil",
+          "date": "2026-11-29",
+          "level": "High",
+          "summary": "",
+          "impact": "Potential Azure AI opportunity — align outreach to this signal.",
+          "plays": [
+            "Azure AI"
+          ],
+          "triggers": [
+            "Earnings"
+          ],
+          "sentiment": "Neutral",
+          "image": "https://images.contentstack.io/v3/assets/blt4eb669caa7dc65b2/blta7dd42ebdd7b93b8/61899b34a3c7df383578294c/morningstar-og.png",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.morningstar.com&sz=32"
+        },
+        {
+          "account": "BAIN CAPITAL LLC",
+          "title": "Billions in data centre deals grind to a halt after chip curbs",
+          "url": "https://economictimes.indiatimes.com/news/international/business/data-center-financing-faces-crisis-as-us-chip-curbs-halt-billions-in-loans-for-asian-tech-giants/articleshow/136176811.cms",
+          "date": "2026-11-26",
+          "level": "High",
           "summary": "",
           "impact": "Potential Fabric opportunity — align outreach to this signal.",
           "plays": [
             "Fabric"
           ],
-          "triggers": [],
+          "triggers": [
+            "M&A"
+          ],
           "sentiment": "Neutral",
-          "image": "https://truthout.org/app/uploads/2026/11/INTERFAITH-ICE-OUT-OF-GILROY-44-1200x675.jpg",
-          "favicon": "https://www.google.com/s2/favicons?domain=truthout.org&sz=32"
-        },
-        {
-          "account": "LPL Financial",
-          "title": "Wait for policy , not political promises on data centres : LPL Financial Group MD on AI selloff",
-          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/wait-for-policy-not-political-promises-on-data-centres-lpl-financial-group-md-on-ai-selloff/articleshow/135745469.cms",
-          "date": "2026-11-12",
-          "level": "Medium",
-          "summary": "",
-          "impact": "Potential Azure AI, Fabric opportunity — align outreach to this signal.",
-          "plays": [
-            "Azure AI",
-            "Fabric"
-          ],
-          "triggers": [],
-          "sentiment": "Positive",
-          "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-38998,resizemode-75,msid-135745469/tech/artificial-intelligence/wait-for-policy-not-political-promises-on-data-centres-lpl-financial-group-md-on-ai-selloff.jpg",
+          "image": "https://img.etimg.com/thumb/msid-136176884,width-1200,height-900,imgsize-169414,overlay-economictimes/articleshow.jpg",
           "favicon": "https://www.google.com/s2/favicons?domain=economictimes.indiatimes.com&sz=32"
-        },
-        {
-          "account": "Balyasny Asset Management",
-          "title": "Google Expands Gemini 4 Carbon AI Access For Developers , Businesses With Advanced Coding , Cybersecurity And Research Capabilities",
-          "url": "https://www.freepressjournal.in/tech/google-expands-gemini-4-carbon-ai-access-for-developers-businesses-with-advanced-coding-cybersecurity-and-research-capabilities",
-          "date": "2026-11-11",
-          "level": "Medium",
-          "summary": "",
-          "impact": "Potential Azure AI, Security opportunity — align outreach to this signal.",
-          "plays": [
-            "Azure AI",
-            "Security"
-          ],
-          "triggers": [],
-          "sentiment": "Positive",
-          "image": "https://media.assettype.com/freepressjournal/2026-11-11/3ds8x1g3/Untitled-Design-2026-11-11T100755.632.jpg",
-          "favicon": "https://www.google.com/s2/favicons?domain=www.freepressjournal.in&sz=32"
         }
       ]
     },
     {
       "top": "Capital Market",
       "sub": "Capital Markets Strategic",
-      "count": 0,
-      "items": []
+      "count": 1,
+      "items": [
+        {
+          "account": "MORGAN STANLEY",
+          "title": "Buy These 5 Software Stocks Using AI to Thrive , Morgan Stanley Says",
+          "url": "https://www.businessinsider.com/stocks-to-buy-ai-adopters-monetization-software-saas-saaspocalypse-shopify-2026-11",
+          "date": "2026-12-01",
+          "level": "Medium",
+          "summary": "",
+          "impact": "Potential Azure AI opportunity — align outreach to this signal.",
+          "plays": [
+            "Azure AI"
+          ],
+          "triggers": [],
+          "sentiment": "Neutral",
+          "image": "https://i.insider.com/6b0dcd320b69407d788a7ec9?&format=jpeg",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.businessinsider.com&sz=32"
+        }
+      ]
     },
     {
       "top": "Insurance",
       "sub": "Insurance Majors",
-      "count": 1,
+      "count": 2,
       "items": [
+        {
+          "account": "ARTHUR J GALLAGHER & CO",
+          "title": "Defensive stocks analysts like as the AI trade falters",
+          "url": "https://www.cnbc.com/2026/11/29/ai-trade-defensive-stocks-analyst-picks.html",
+          "date": "2026-11-29",
+          "level": "Medium",
+          "summary": "",
+          "impact": "Potential Azure AI opportunity — align outreach to this signal.",
+          "plays": [
+            "Azure AI"
+          ],
+          "triggers": [],
+          "sentiment": "Neutral",
+          "image": "https://image.cnbcfm.com/api/v1/image/108238447-1765215916714-gettyimages-2250121824-US_STOCKS.jpeg?v=1765215960",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=32"
+        },
         {
           "account": "VERISK ANALYTICS",
           "title": "Verisk Analytics ( NASDAQ : VRSK ) Issues FY 2026 Earnings Guidance",

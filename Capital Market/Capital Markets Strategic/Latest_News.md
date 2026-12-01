@@ -1,8 +1,8 @@
 # Latest News — Capital Markets Strategic
 
-**Updated:** November 20, 2026  
+**Updated:** December 01, 2026  
 **Accounts tracked:** 16  
-**Accounts with news this cycle:** 5  
+**Accounts with news this cycle:** 3  
 
 ---
 
@@ -10,76 +10,59 @@
 
 | | Account | Headline | Date | Impact | Sentiment | Triggers | Solution plays | Link |
 |---|---|---|---|---|---|---|---|---|
-| ![](https://www.google.com/s2/favicons?domain=www.wnypapers.com&sz=32) | **AMERICAN EXPRESS COMPANY** | 5th annual John Madden Thanksgiving celebration on Thursday , Nov . 26 | 2026-11-20 | 🟡 Low | ⚪ Neutral | — | — | [link](http://www.wnypapers.com/news/article/current/2026/11/19/167569/5th-annual-john-madden-thanksgiving-celebration-on-thursday-nov.-26) |
-| ![](https://www.google.com/s2/favicons?domain=timesofindia.indiatimes.com&sz=32) | **Fidelity Investments** | Why solutions sometimes make the problem worse ? Experts debate at Harvard | 2026-11-20 | 🟡 Low | ⚪ Neutral | — | — | [link](https://timesofindia.indiatimes.com/world/us/why-solutions-sometimes-make-the-problem-worse-experts-debate-at-harvard/articleshow/136011417.cms) |
-| ![](https://www.google.com/s2/favicons?domain=econews.com.au&sz=32) | **S&P Global** | CORSIA EEU Volume on Xpansiv CBL and IATA ACE Surpasses 1 . 5 Million Tonnes \| Empower Stories \| Build Authority | 2026-11-20 | 🟡 Low | ⚪ Neutral | — | — | [link](https://econews.com.au/corsia-eeu-volume-on-xpansiv-cbl-and-iata-ace-surpasses-1-5-million-tonnes/) |
-| ![](https://www.google.com/s2/favicons?domain=napavalleyregister.com&sz=32) | **VANGUARD GROUP INC** | Beyond the Barrels : A tradition that moves St . Helena forward | 2026-11-20 | 🟡 Low | ⚪ Neutral | — | — | [link](https://napavalleyregister.com/star/opinion/beyond-the-barrels-a-tradition-that-moves-st-helena-forward/article_003b8be1-ffc7-4924-a359-da25ad7a1c87.html) |
-| ![](https://www.google.com/s2/favicons?domain=www.worldcasinodirectory.com&sz=32) | **Brookfield Asset Management** | Caribbean - Casino & Gambling | 2026-11-12 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.worldcasinodirectory.com/region/caribbean) |
+| ![](https://www.google.com/s2/favicons?domain=www.businessinsider.com&sz=32) | **MORGAN STANLEY** | Buy These 5 Software Stocks Using AI to Thrive , Morgan Stanley Says | 2026-12-01 | 🟠 Medium | ⚪ Neutral | — | Azure AI | [link](https://www.businessinsider.com/stocks-to-buy-ai-adopters-monetization-software-saas-saaspocalypse-shopify-2026-11) |
+| ![](https://www.google.com/s2/favicons?domain=www.fool.com&sz=32) | **Brookfield Asset Management** | Meet the Industrial Stock That Soared 18 % the Day Jensen Huang Returned | 2026-11-30 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.fool.com/investing/2026/11/29/meet-the-industrial-stock-that-soared-18-the-day-jensen-huang-returned/) |
+| ![](https://www.google.com/s2/favicons?domain=www.yourdemocracy.net.au&sz=32) | **NORTHERN TRUST CORPORATION** | dont we believe in  rome  coincidences during a game of roulette ?.... | 2026-11-30 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.yourdemocracy.net.au/drupal/node/62040) |
 
 ## Detail
 
-### AMERICAN EXPRESS COMPANY
-**5th annual John Madden Thanksgiving celebration on Thursday , Nov . 26** — 2026-11-20 — 🟡 Low — ⚪ Neutral
+### MORGAN STANLEY
+**Buy These 5 Software Stocks Using AI to Thrive , Morgan Stanley Says** — 2026-12-01 — 🟠 Medium — ⚪ Neutral
 
 
 
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+_Solution plays:_ Azure AI  
+_Microsoft angle:_ Potential Azure AI opportunity — align outreach to this signal.
 
-[Read →](http://www.wnypapers.com/news/article/current/2026/11/19/167569/5th-annual-john-madden-thanksgiving-celebration-on-thursday-nov.-26)
-
-### Fidelity Investments
-**Why solutions sometimes make the problem worse ? Experts debate at Harvard** — 2026-11-20 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://timesofindia.indiatimes.com/world/us/why-solutions-sometimes-make-the-problem-worse-experts-debate-at-harvard/articleshow/136011417.cms)
-
-### S&P Global
-**CORSIA EEU Volume on Xpansiv CBL and IATA ACE Surpasses 1 . 5 Million Tonnes | Empower Stories | Build Authority** — 2026-11-20 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://econews.com.au/corsia-eeu-volume-on-xpansiv-cbl-and-iata-ace-surpasses-1-5-million-tonnes/)
-
-### VANGUARD GROUP INC
-**Beyond the Barrels : A tradition that moves St . Helena forward** — 2026-11-20 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://napavalleyregister.com/star/opinion/beyond-the-barrels-a-tradition-that-moves-st-helena-forward/article_003b8be1-ffc7-4924-a359-da25ad7a1c87.html)
+[Read →](https://www.businessinsider.com/stocks-to-buy-ai-adopters-monetization-software-saas-saaspocalypse-shopify-2026-11)
 
 ### Brookfield Asset Management
-**Caribbean - Casino & Gambling** — 2026-11-12 — 🟡 Low — ⚪ Neutral
+**Meet the Industrial Stock That Soared 18 % the Day Jensen Huang Returned** — 2026-11-30 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.worldcasinodirectory.com/region/caribbean)
+[Read →](https://www.fool.com/investing/2026/11/29/meet-the-industrial-stock-that-soared-18-the-day-jensen-huang-returned/)
+
+### NORTHERN TRUST CORPORATION
+**dont we believe in  rome  coincidences during a game of roulette ?....** — 2026-11-30 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.yourdemocracy.net.au/drupal/node/62040)
 
 ---
 
-<details><summary>Accounts with no material news this cycle (11)</summary>
+<details><summary>Accounts with no material news this cycle (13)</summary>
 
 - CHARLES SCHWAB CORP
 - VISA U S A INC
-- NORTHERN TRUST CORPORATION
 - PayPal, Inc.
+- AMERICAN EXPRESS COMPANY
 - BRIDGEWATER ASSOCIATES
+- Fidelity Investments
 - GOLDMAN SACHS & COMPANY
 - Blackstone Inc.
 - BLACKROCK FINANCIAL MANAGEMENT
 - NASDAQ OMX
+- S&P Global
 - MasterCard International
-- MORGAN STANLEY
+- VANGUARD GROUP INC
 
 </details>
 
 ---
-_Auto-generated on November 20, 2026._
+_Auto-generated on December 01, 2026._

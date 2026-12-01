@@ -1,6 +1,6 @@
 # Progressive Corporation — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated November 20, 2026.
+Rolling history of tracked news (last 90 days). Updated December 01, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
@@ -9,7 +9,3 @@ Rolling history of tracked news (last 90 days). Updated November 20, 2026.
 | 2026-09-13 | Latin America : Patterns and Pendulum | 🟡 Low | ⚪ Neutral | [link](https://internationalviewpoint.org/Latin-America-Patterns-and-Pendulum) |
 | 2026-09-05 | After years of defying the odds , California David Valadao faces new test as Latinos turn on Trump | 🟡 Low | ⚪ Neutral | [link](https://www.khqa.com/news/nation-world/after-years-of-defying-the-odds-californias-david-valadao-faces-new-test-as-latinos-turn/article_5fc81d9d-2246-59ca-b4b8-2734bdc4df07.html) |
 | 2026-09-04 | How do coffee shops stay open in Charleston , South Carolina ? | 🟡 Low | ⚪ Neutral | [link](https://www.postandcourier.com/food/tip-jar-restaurant-questions-charleston-food/article_70428fb7-31da-4dfb-a30b-63507246aa65.html) |
-| 2026-08-31 | Jude Bellingham is back to his devastating best for Real Madrid | 🟡 Low | ⚪ Neutral | [link](https://www.managingmadrid.com/real-madrid-cf-players/112144/jude-bellingham-is-back-to-his-devastating-best-for-real-madrid) |
-| 2026-08-27 | Decodes Movement Intentions , Then Fades Away As Recovery Takes Hold | 🟡 Low | ⚪ Neutral | [link](https://www.newswise.com/articles/decodes-movement-intentions-then-fades-away-as-recovery-takes-hold) |
-| 2026-08-26 | Jewish High Holy Day Services at Congregation Bnai Harim at the Nevada County Jewish Community Center | 🟠 Medium | ⚪ Neutral | [link](https://yubanet.com/regional/jewish-high-holy-day-services-at-congregation-bnai-harim-at-the-nevada-county-jewish-community-center/) |
-| 2026-08-25 | Sandra Bullock heartbreaking revelation about navigating late partner illness | 🟠 Medium | ⚪ Neutral | [link](https://www.cairnspost.com.au/entertainment/celebrity-life/sandra-bullocks-heartbreaking-revelation-about-navigating-late-partners-illness/news-story/6a471b82960f043983c8d8258537a4f0?nk=f137374eba6c48cc2771789eb99edc9d-1787675497) |

@@ -1,7 +1,7 @@
 # Commonwealth Financial Network — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated November 20, 2026.
+Rolling history of tracked news (last 90 days). Updated December 01, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
-| 2026-08-24 | 5 AI - related steps to take before the SEC examiner knocks | 🟠 Medium | ⚪ Neutral | [link](https://www.financial-planning.com/news/5-ai-related-steps-to-take-before-the-sec-examiner-knocks) |
+| 2026-11-05 | Two LPL executives jump to competitors as 2026 comes to a close | 🟡 Low | 🔴 Negative | [link](https://www.investmentnews.com/independent-broker-dealers/two-lpl-executives-jump-to-competitors-as-2026-comes-to-a-close/268902) |
