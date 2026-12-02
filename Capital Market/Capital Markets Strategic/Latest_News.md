@@ -1,8 +1,8 @@
 # Latest News — Capital Markets Strategic
 
-**Updated:** December 01, 2026  
+**Updated:** December 02, 2026  
 **Accounts tracked:** 16  
-**Accounts with news this cycle:** 3  
+**Accounts with news this cycle:** 4  
 
 ---
 
@@ -10,59 +10,68 @@
 
 | | Account | Headline | Date | Impact | Sentiment | Triggers | Solution plays | Link |
 |---|---|---|---|---|---|---|---|---|
-| ![](https://www.google.com/s2/favicons?domain=www.businessinsider.com&sz=32) | **MORGAN STANLEY** | Buy These 5 Software Stocks Using AI to Thrive , Morgan Stanley Says | 2026-12-01 | 🟠 Medium | ⚪ Neutral | — | Azure AI | [link](https://www.businessinsider.com/stocks-to-buy-ai-adopters-monetization-software-saas-saaspocalypse-shopify-2026-11) |
-| ![](https://www.google.com/s2/favicons?domain=www.fool.com&sz=32) | **Brookfield Asset Management** | Meet the Industrial Stock That Soared 18 % the Day Jensen Huang Returned | 2026-11-30 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.fool.com/investing/2026/11/29/meet-the-industrial-stock-that-soared-18-the-day-jensen-huang-returned/) |
-| ![](https://www.google.com/s2/favicons?domain=www.yourdemocracy.net.au&sz=32) | **NORTHERN TRUST CORPORATION** | dont we believe in  rome  coincidences during a game of roulette ?.... | 2026-11-30 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.yourdemocracy.net.au/drupal/node/62040) |
+| ![](https://www.google.com/s2/favicons?domain=itbusinessnet.com&sz=32) | **NASDAQ OMX** | Tantalus Systems Holding Inc . Announces Third Quarter 2026 Results – IT Business Net | 2026-11-12 | 🔴 High | ⚪ Neutral | Earnings | — | [link](https://itbusinessnet.com/2026/11/tantalus-systems-holding-inc-announces-third-quarter-2026-results/) |
+| ![](https://www.google.com/s2/favicons?domain=tribune.com.pk&sz=32) | **AMERICAN EXPRESS COMPANY** | Warren Buffett , investing titan who appealed to the masses , dies at 96 | 2026-12-02 | 🟡 Low | ⚪ Neutral | — | — | [link](https://tribune.com.pk/story/2643472/warren-buffett-investing-titan-who-appealed-to-the-masses-dies-at-96) |
+| ![](https://www.google.com/s2/favicons?domain=www.businesstimes.com.sg&sz=32) | **S&P Global** | The trillion - dollar man and Nvidia succession void | 2026-12-02 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.businesstimes.com.sg/opinion-features/trillion-dollar-man-and-nvidias-succession-void) |
+| ![](https://www.google.com/s2/favicons?domain=www.bt.com&sz=32) | **MasterCard International** | Broadband \| Home Broadband & Line Rental | 2026-11-25 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.bt.com/broadband) |
 
 ## Detail
 
-### MORGAN STANLEY
-**Buy These 5 Software Stocks Using AI to Thrive , Morgan Stanley Says** — 2026-12-01 — 🟠 Medium — ⚪ Neutral
+### NASDAQ OMX
+**Tantalus Systems Holding Inc . Announces Third Quarter 2026 Results – IT Business Net** — 2026-11-12 — 🔴 High — ⚪ Neutral
 
 
 
-_Solution plays:_ Azure AI  
-_Microsoft angle:_ Potential Azure AI opportunity — align outreach to this signal.
+_Trigger events:_ Earnings  
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.businessinsider.com/stocks-to-buy-ai-adopters-monetization-software-saas-saaspocalypse-shopify-2026-11)
+[Read →](https://itbusinessnet.com/2026/11/tantalus-systems-holding-inc-announces-third-quarter-2026-results/)
 
-### Brookfield Asset Management
-**Meet the Industrial Stock That Soared 18 % the Day Jensen Huang Returned** — 2026-11-30 — 🟡 Low — ⚪ Neutral
+### AMERICAN EXPRESS COMPANY
+**Warren Buffett , investing titan who appealed to the masses , dies at 96** — 2026-12-02 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.fool.com/investing/2026/11/29/meet-the-industrial-stock-that-soared-18-the-day-jensen-huang-returned/)
+[Read →](https://tribune.com.pk/story/2643472/warren-buffett-investing-titan-who-appealed-to-the-masses-dies-at-96)
 
-### NORTHERN TRUST CORPORATION
-**dont we believe in  rome  coincidences during a game of roulette ?....** — 2026-11-30 — 🟡 Low — ⚪ Neutral
+### S&P Global
+**The trillion - dollar man and Nvidia succession void** — 2026-12-02 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.yourdemocracy.net.au/drupal/node/62040)
+[Read →](https://www.businesstimes.com.sg/opinion-features/trillion-dollar-man-and-nvidias-succession-void)
+
+### MasterCard International
+**Broadband | Home Broadband & Line Rental** — 2026-11-25 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.bt.com/broadband)
 
 ---
 
-<details><summary>Accounts with no material news this cycle (13)</summary>
+<details><summary>Accounts with no material news this cycle (12)</summary>
 
 - CHARLES SCHWAB CORP
 - VISA U S A INC
+- Brookfield Asset Management
+- NORTHERN TRUST CORPORATION
 - PayPal, Inc.
-- AMERICAN EXPRESS COMPANY
 - BRIDGEWATER ASSOCIATES
 - Fidelity Investments
 - GOLDMAN SACHS & COMPANY
 - Blackstone Inc.
 - BLACKROCK FINANCIAL MANAGEMENT
-- NASDAQ OMX
-- S&P Global
-- MasterCard International
+- MORGAN STANLEY
 - VANGUARD GROUP INC
 
 </details>
 
 ---
-_Auto-generated on December 01, 2026._
+_Auto-generated on December 02, 2026._

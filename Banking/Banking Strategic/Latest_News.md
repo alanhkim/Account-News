@@ -1,8 +1,8 @@
 # Latest News — Banking Strategic
 
-**Updated:** December 01, 2026  
+**Updated:** December 02, 2026  
 **Accounts tracked:** 15  
-**Accounts with news this cycle:** 5  
+**Accounts with news this cycle:** 8  
 
 ---
 
@@ -10,49 +10,82 @@
 
 | | Account | Headline | Date | Impact | Sentiment | Triggers | Solution plays | Link |
 |---|---|---|---|---|---|---|---|---|
-| ![](https://www.google.com/s2/favicons?domain=www.fool.com&sz=32) | **Bank of America** | Unlock 3 % on Dining and Much More : Best No - Annual - Fee Cards This Month , December 2026 | 2026-12-01 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.fool.com/money/credit-cards/articles/best-no-annual-fee-credit-cards-this-month-dec-2026/) |
-| ![](https://www.google.com/s2/favicons?domain=www.aol.com&sz=32) | **US BANK** | Three forces dragging global markets into the red | 2026-11-30 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.aol.com/articles/three-forces-dragging-global-markets-060000000.html) |
-| ![](https://www.google.com/s2/favicons?domain=www.thehindubusinessline.com&sz=32) | **Citigroup** | Integris Medtech IPO to open on Dec 4 ; aims to raise up to ₹1 , 113 cr | 2026-11-30 | 🟡 Low | 🟢 Positive | — | — | [link](https://www.thehindubusinessline.com/markets/stock-markets/integris-medtech-ipo-to-open-on-dec-4-aims-to-raise-up-to-1113-cr/article71759733.ece) |
-| ![](https://www.google.com/s2/favicons?domain=www.investmentwatchblog.com&sz=32) | **NAVY FEDERAL CREDIT UNION M** | Six - Figure Earners Are Getting The Surprise Of A Lifetime | 2026-11-26 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.investmentwatchblog.com/six-figure-earners-are-getting-the-surprise-of-a-lifetime/) |
+| ![](https://www.google.com/s2/favicons?domain=www.prnewswire.com&sz=32) | **FIS Global** | Third Coast Bank Names Liz Eber Chief Legal and Operating Officer | 2026-11-24 | 🟠 Medium | ⚪ Neutral | CxO Change, Regulatory | — | [link](https://www.prnewswire.com/news-releases/third-coast-bank-names-liz-eber-chief-legal-and-operating-officer-302949870.html) |
+| ![](https://www.google.com/s2/favicons?domain=www.businesstimes.com.sg&sz=32) | **US BANK** | Gold drops as greenback firms ; US jobs data in focus | 2026-12-02 | 🟠 Medium | ⚪ Neutral | — | Fabric | [link](https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-drops-greenback-firms-us-jobs-data-focus) |
+| ![](https://www.google.com/s2/favicons?domain=www.oklahomacitysun.com&sz=32) | **JPMORGAN CHASE** | OpenAI to offer USD 25 million in AWS credits to boost cybersecurity in essential services | 2026-12-02 | 🟠 Medium | 🟢 Positive | — | Azure AI, Security | [link](http://www.oklahomacitysun.com/news/279478782/openai-to-offer-usd-25-million-in-aws-credits-to-boost-cybersecurity-in-essential-services) |
+| ![](https://www.google.com/s2/favicons?domain=www.cpapracticeadvisor.com&sz=32) | **NAVY FEDERAL CREDIT UNION M** | U . S . Job Openings Rise to Highest Since 2024 , While Layoffs Drop | 2026-12-02 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.cpapracticeadvisor.com/2026/12/01/u-s-job-openings-rise-to-highest-since-2024-while-layoffs-drop/195004/) |
+| ![](https://www.google.com/s2/favicons?domain=www.fox5atlanta.com&sz=32) | **FISERV Inc** | Savannah Chrisley says Todd Chrisley  ruined  her Mar - a - Lago wedding secret | 2026-12-02 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.fox5atlanta.com/news/savannah-chrisley-says-todd-chrisley-ruined-her-mar-a-lago-wedding-secret) |
+| ![](https://www.google.com/s2/favicons?domain=abc7chicago.com&sz=32) | **Bank of America** | Burbank , Illinois Bank of America teller tells Dunkin , PNC Bank , Chase Bank robbery suspect Sean Davis  not today , FBI says | 2026-12-02 | 🟡 Low | ⚪ Neutral | — | — | [link](https://abc7chicago.com/post/burbank-illinois-bank-america-teller-tells-dunkin-pnc-chase-robbery-suspect-sean-davis-not-today-fbi-says/20108881/) |
+| ![](https://www.google.com/s2/favicons?domain=www.willitsnews.com&sz=32) | **TRUIST FINANCIAL** | Where El Niño could deliver the best snow this winter | 2026-11-29 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.willitsnews.com/2026/11/27/el-nino-where-best-snow/) |
 | ![](https://www.google.com/s2/favicons?domain=www.nationalmortgagenews.com&sz=32) | **FIDELITY NATIONAL FINANCIAL** | Title giants shrug off waiver as FHFA readies expansion | 2026-11-11 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.nationalmortgagenews.com/news/title-giants-shrug-off-waiver-as-fhfa-readies-expansion) |
 
 ## Detail
 
-### Bank of America
-**Unlock 3 % on Dining and Much More : Best No - Annual - Fee Cards This Month , December 2026** — 2026-12-01 — 🟡 Low — ⚪ Neutral
+### FIS Global
+**Third Coast Bank Names Liz Eber Chief Legal and Operating Officer** — 2026-11-24 — 🟠 Medium — ⚪ Neutral
 
 
 
+_Trigger events:_ CxO Change, Regulatory  
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.fool.com/money/credit-cards/articles/best-no-annual-fee-credit-cards-this-month-dec-2026/)
+[Read →](https://www.prnewswire.com/news-releases/third-coast-bank-names-liz-eber-chief-legal-and-operating-officer-302949870.html)
 
 ### US BANK
-**Three forces dragging global markets into the red** — 2026-11-30 — 🟡 Low — ⚪ Neutral
+**Gold drops as greenback firms ; US jobs data in focus** — 2026-12-02 — 🟠 Medium — ⚪ Neutral
 
 
 
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+_Solution plays:_ Fabric  
+_Microsoft angle:_ Potential Fabric opportunity — align outreach to this signal.
 
-[Read →](https://www.aol.com/articles/three-forces-dragging-global-markets-060000000.html)
+[Read →](https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-drops-greenback-firms-us-jobs-data-focus)
 
-### Citigroup
-**Integris Medtech IPO to open on Dec 4 ; aims to raise up to ₹1 , 113 cr** — 2026-11-30 — 🟡 Low — 🟢 Positive
+### JPMORGAN CHASE
+**OpenAI to offer USD 25 million in AWS credits to boost cybersecurity in essential services** — 2026-12-02 — 🟠 Medium — 🟢 Positive
 
 
 
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+_Solution plays:_ Azure AI, Security  
+_Microsoft angle:_ Potential Azure AI, Security opportunity — align outreach to this signal.
 
-[Read →](https://www.thehindubusinessline.com/markets/stock-markets/integris-medtech-ipo-to-open-on-dec-4-aims-to-raise-up-to-1113-cr/article71759733.ece)
+[Read →](http://www.oklahomacitysun.com/news/279478782/openai-to-offer-usd-25-million-in-aws-credits-to-boost-cybersecurity-in-essential-services)
 
 ### NAVY FEDERAL CREDIT UNION M
-**Six - Figure Earners Are Getting The Surprise Of A Lifetime** — 2026-11-26 — 🟡 Low — ⚪ Neutral
+**U . S . Job Openings Rise to Highest Since 2024 , While Layoffs Drop** — 2026-12-02 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.investmentwatchblog.com/six-figure-earners-are-getting-the-surprise-of-a-lifetime/)
+[Read →](https://www.cpapracticeadvisor.com/2026/12/01/u-s-job-openings-rise-to-highest-since-2024-while-layoffs-drop/195004/)
+
+### FISERV Inc
+**Savannah Chrisley says Todd Chrisley  ruined  her Mar - a - Lago wedding secret** — 2026-12-02 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.fox5atlanta.com/news/savannah-chrisley-says-todd-chrisley-ruined-her-mar-a-lago-wedding-secret)
+
+### Bank of America
+**Burbank , Illinois Bank of America teller tells Dunkin , PNC Bank , Chase Bank robbery suspect Sean Davis  not today , FBI says** — 2026-12-02 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://abc7chicago.com/post/burbank-illinois-bank-america-teller-tells-dunkin-pnc-chase-robbery-suspect-sean-davis-not-today-fbi-says/20108881/)
+
+### TRUIST FINANCIAL
+**Where El Niño could deliver the best snow this winter** — 2026-11-29 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.willitsnews.com/2026/11/27/el-nino-where-best-snow/)
 
 ### FIDELITY NATIONAL FINANCIAL
 **Title giants shrug off waiver as FHFA readies expansion** — 2026-11-11 — 🟡 Low — ⚪ Neutral
@@ -65,20 +98,17 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 
 ---
 
-<details><summary>Accounts with no material news this cycle (10)</summary>
+<details><summary>Accounts with no material news this cycle (7)</summary>
 
-- FIS Global
-- FISERV Inc
-- TRUIST FINANCIAL
 - Wells Fargo & Company
 - STATE STREET BOSTON CORPORATION
 - Dayforce US, Inc
 - BNY Mellon
-- JPMORGAN CHASE
 - P N C FINANCIAL CORP
+- Citigroup
 - Capital One
 
 </details>
 
 ---
-_Auto-generated on December 01, 2026._
+_Auto-generated on December 02, 2026._

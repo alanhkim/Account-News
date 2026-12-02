@@ -1,9 +1,10 @@
 # S&P Global — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 01, 2026.
+Rolling history of tracked news (last 90 days). Updated December 02, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-02 | The trillion - dollar man and Nvidia succession void | 🟡 Low | ⚪ Neutral | [link](https://www.businesstimes.com.sg/opinion-features/trillion-dollar-man-and-nvidias-succession-void) |
 | 2026-11-20 | CORSIA EEU Volume on Xpansiv CBL and IATA ACE Surpasses 1 . 5 Million Tonnes \ | Empower Stories \ | Build Authority | 🟡 Low | ⚪ Neutral | [link](https://econews.com.au/corsia-eeu-volume-on-xpansiv-cbl-and-iata-ace-surpasses-1-5-million-tonnes/) |
 | 2026-11-15 | The world is facing a new credit crunch | 🟡 Low | ⚪ Neutral | [link](https://www.aol.com/articles/world-facing-credit-crunch-060000000.html) |
 | 2026-10-06 | Thailand prepares four flood scenarios for October 12 to 18 IMF – World Bank meetings | 🟡 Low | ⚪ Neutral | [link](https://asianews.network/thailand-prepares-four-flood-scenarios-for-october-12-to-18-imf-world-bank-meetings/) |
