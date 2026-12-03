@@ -1,6 +1,6 @@
 # SOMPO JAPAN INSURANCE COMPANY OF AMERICA YASUDA INSURANCE — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 02, 2026.
+Rolling history of tracked news (last 90 days). Updated December 03, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|

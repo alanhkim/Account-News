@@ -1,10 +1,10 @@
 # Bloomberg LP — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 02, 2026.
+Rolling history of tracked news (last 90 days). Updated December 03, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
-| 2026-12-02 | Warren Buffett dies at 96 , leaves behind $160 billion : Who gets his wealth ? \| Indiablooms - First Portal on Digital News Management | 🟡 Low | ⚪ Neutral | [link](https://www.indiablooms.com/finance/warren-buffett-dies-at-96-leaves-behind-160-billion-who-gets-his-wealth/details) |
+| 2026-12-02 | Warren Buffett dies at 96 , leaves behind $160 billion : Who gets his wealth ? \ | Indiablooms - First Portal on Digital News Management | 🟡 Low | ⚪ Neutral | [link](https://www.indiablooms.com/finance/warren-buffett-dies-at-96-leaves-behind-160-billion-who-gets-his-wealth/details) |
 | 2026-12-01 | The Price of Power , Revisited | 🟡 Low | ⚪ Neutral | [link](https://www.thenation.com/article/world/democratic-foreign-policy-establishment-israel-gaza/) |
 | 2026-11-18 | AI Agents vs . Banks : Who Will Win ? Im Betting on Banks . | 🟠 Medium | ⚪ Neutral | [link](https://www.fool.com/investing/2026/11/17/ai-agents-vs-banks-who-will-win-i-m-betting-on-banks/) |
 | 2026-10-06 | Nikkei Tops 70 , 000 at Close , Hits Three - Month High as Wall Street Rally and Cheaper Oil Lift Tokyo Stocks | 🟡 Low | ⚪ Neutral | [link](https://www.ibtimes.com.au/japan-nikkei-closes-above-70000-1876319) |

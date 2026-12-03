@@ -1,57 +1,42 @@
 {
-  "generated": "2026-12-02",
-  "generated_human": "December 02, 2026",
+  "generated": "2026-12-03",
+  "generated_human": "December 03, 2026",
   "counts": {
     "accounts_total": 284,
-    "with_news": 5,
+    "with_news": 3,
     "high": 0
   },
   "verticals": [
     {
       "top": "Banking",
       "sub": "Banking Majors",
-      "count": 0,
-      "items": []
+      "count": 1,
+      "items": [
+        {
+          "account": "Advisor360",
+          "title": "AI a  reckoning  for wealth management : Advisor360 CEO Milind Mehere",
+          "url": "https://www.investmentnews.com/goria/technology/ai-a-reckoning-for-wealth-management-advisor360-ceo/269162",
+          "date": "2026-11-25",
+          "level": "Medium",
+          "summary": "",
+          "impact": "Potential Azure AI opportunity — align outreach to this signal.",
+          "plays": [
+            "Azure AI"
+          ],
+          "triggers": [
+            "CxO Change"
+          ],
+          "sentiment": "Neutral",
+          "image": "https://cdn-res.keymedia.com/cms/images/in/jame_639311517062239795.png",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.investmentnews.com&sz=32"
+        }
+      ]
     },
     {
       "top": "Banking",
       "sub": "Banking Strategic",
-      "count": 2,
-      "items": [
-        {
-          "account": "US BANK",
-          "title": "Gold drops as greenback firms ; US jobs data in focus",
-          "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-drops-greenback-firms-us-jobs-data-focus",
-          "date": "2026-12-02",
-          "level": "Medium",
-          "summary": "",
-          "impact": "Potential Fabric opportunity — align outreach to this signal.",
-          "plays": [
-            "Fabric"
-          ],
-          "triggers": [],
-          "sentiment": "Neutral",
-          "image": "https://cassette.sphdigital.com.sg/image/businesstimes/2914420306cc1d9e2c101213b01064f392f65469b92edb93dcd29159db3305a5?t=og&f=webp",
-          "favicon": "https://www.google.com/s2/favicons?domain=www.businesstimes.com.sg&sz=32"
-        },
-        {
-          "account": "JPMORGAN CHASE",
-          "title": "OpenAI to offer USD 25 million in AWS credits to boost cybersecurity in essential services",
-          "url": "http://www.oklahomacitysun.com/news/279478782/openai-to-offer-usd-25-million-in-aws-credits-to-boost-cybersecurity-in-essential-services",
-          "date": "2026-12-02",
-          "level": "Medium",
-          "summary": "",
-          "impact": "Potential Azure AI, Security opportunity — align outreach to this signal.",
-          "plays": [
-            "Azure AI",
-            "Security"
-          ],
-          "triggers": [],
-          "sentiment": "Positive",
-          "image": "https://chitra-api.kreatio.com/api/v1/wps/30e4cc7/419e51a7-0f4c-468d-a215-32100445a4b5/0/ANI-20261202045843-600x315.jpg",
-          "favicon": "https://www.google.com/s2/favicons?domain=www.oklahomacitysun.com&sz=32"
-        }
-      ]
+      "count": 0,
+      "items": []
     },
     {
       "top": "Capital Market",
@@ -59,7 +44,23 @@
       "count": 2,
       "items": [
         {
-          "account": "Apollo Management",
+          "account": "JEFFERIES & COMPANY INC",
+          "title": "Eternal shares : Jefferies says AI ventures can offer asymmetric upside ; stock up 32 % in 2026",
+          "url": "https://www.businesstoday.in/markets/stocks/story/eternal-shares-jefferies-says-ai-ventures-can-offer-asymmetric-upside-stock-up-32-in-2026-570886-2026-12-03",
+          "date": "2026-12-03",
+          "level": "Medium",
+          "summary": "",
+          "impact": "Potential Azure AI opportunity — align outreach to this signal.",
+          "plays": [
+            "Azure AI"
+          ],
+          "triggers": [],
+          "sentiment": "Positive",
+          "image": "",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.businesstoday.in&sz=32"
+        },
+        {
+          "account": "Kroll, LLC",
           "title": "AI Boom Drives Shift Towards Complex Financing as Corporate Debt Markets Face Limits",
           "url": "https://slguardian.org/ai-boom-drives-shift-towards-complex-financing-as-corporate-debt-markets-face-limits/",
           "date": "2026-12-01",
@@ -73,22 +74,6 @@
           "sentiment": "Neutral",
           "image": "https://slguardian.org/wp-content/uploads/2025/05/spacex-VBNb52J8Trk-unsplash.jpg",
           "favicon": "https://www.google.com/s2/favicons?domain=slguardian.org&sz=32"
-        },
-        {
-          "account": "D E SHAW & CO INC",
-          "title": "Monk to host Net 30 , an applied AI summit , in San Francisco",
-          "url": "https://www.manilatimes.net/2026/11/20/tmt-newswire/globenewswire/monk-to-host-net-30-an-applied-ai-summit-in-san-francisco/2474662",
-          "date": "2026-11-20",
-          "level": "Medium",
-          "summary": "",
-          "impact": "Potential Azure AI opportunity — align outreach to this signal.",
-          "plays": [
-            "Azure AI"
-          ],
-          "triggers": [],
-          "sentiment": "Neutral",
-          "image": "https://manilatimes.net/manilatimes/uploads/images/2026/11/20/1317678.png",
-          "favicon": "https://www.google.com/s2/favicons?domain=www.manilatimes.net&sz=32"
         }
       ]
     },
@@ -101,25 +86,8 @@
     {
       "top": "Insurance",
       "sub": "Insurance Majors",
-      "count": 1,
-      "items": [
-        {
-          "account": "ARTHUR J GALLAGHER & CO",
-          "title": "Defensive stocks analysts like as the AI trade falters",
-          "url": "https://www.cnbc.com/2026/11/29/ai-trade-defensive-stocks-analyst-picks.html",
-          "date": "2026-11-29",
-          "level": "Medium",
-          "summary": "",
-          "impact": "Potential Azure AI opportunity — align outreach to this signal.",
-          "plays": [
-            "Azure AI"
-          ],
-          "triggers": [],
-          "sentiment": "Neutral",
-          "image": "https://image.cnbcfm.com/api/v1/image/108238447-1765215916714-gettyimages-2250121824-US_STOCKS.jpeg?v=1765215960",
-          "favicon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=32"
-        }
-      ]
+      "count": 0,
+      "items": []
     },
     {
       "top": "Insurance",

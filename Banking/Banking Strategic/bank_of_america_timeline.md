@@ -1,9 +1,10 @@
 # Bank of America — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 02, 2026.
+Rolling history of tracked news (last 90 days). Updated December 03, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-03 | Global Market Today : Asian stocks post modest gains , oil advances | 🟡 Low | 🟢 Positive | [link](https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-post-modest-gains-oil-advances/articleshow/136396125.cms) |
 | 2026-12-02 | Burbank , Illinois Bank of America teller tells Dunkin , PNC Bank , Chase Bank robbery suspect Sean Davis  not today , FBI says | 🟡 Low | ⚪ Neutral | [link](https://abc7chicago.com/post/burbank-illinois-bank-america-teller-tells-dunkin-pnc-chase-robbery-suspect-sean-davis-not-today-fbi-says/20108881/) |
 | 2026-12-01 | Unlock 3 % on Dining and Much More : Best No - Annual - Fee Cards This Month , December 2026 | 🟡 Low | ⚪ Neutral | [link](https://www.fool.com/money/credit-cards/articles/best-no-annual-fee-credit-cards-this-month-dec-2026/) |
 | 2026-11-20 | CORSIA EEU Volume on Xpansiv CBL and IATA ACE Surpasses 1 . 5 Million Tonnes \ | Empower Stories \ | Build Authority | 🟡 Low | ⚪ Neutral | [link](https://econews.com.au/corsia-eeu-volume-on-xpansiv-cbl-and-iata-ace-surpasses-1-5-million-tonnes/) |
