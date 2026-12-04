@@ -1,8 +1,9 @@
 # Chicago mercantile Exchange — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 03, 2026.
+Rolling history of tracked news (last 90 days). Updated December 04, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-04 | Cattle futures rebound after Wednesday limit - down drop - CME | 🟡 Low | ⚪ Neutral | [link](https://www.thecattlesite.com/news/cattle-futures-rebound-after-wednesdays-limit-down-drop-cme) |
 | 2026-11-30 | Lean hogs edge up as pork cutout rises - CME | 🟡 Low | ⚪ Neutral | [link](https://www.thepigsite.com/news/2026/11/cattle-futures-turn-higher-on-light-trade-and-equity-strength-cme) |
 | 2026-11-09 | CFTC allows single - stock perpetual futures to begin trading | 🟡 Low | ⚪ Neutral | [link](http://www.baltimorestar.com/news/279409896/cftc-allows-single-stock-perpetual-futures-to-begin-trading) |

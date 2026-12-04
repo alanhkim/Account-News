@@ -1,8 +1,8 @@
 # Latest News — Banking Strategic
 
-**Updated:** December 03, 2026  
+**Updated:** December 04, 2026  
 **Accounts tracked:** 15  
-**Accounts with news this cycle:** 5  
+**Accounts with news this cycle:** 3  
 
 ---
 
@@ -10,75 +10,58 @@
 
 | | Account | Headline | Date | Impact | Sentiment | Triggers | Solution plays | Link |
 |---|---|---|---|---|---|---|---|---|
-| ![](https://www.google.com/s2/favicons?domain=www.prnewswire.com&sz=32) | **Wells Fargo & Company** | NNN REIT , Inc . Prices Offering of $450 Million of 5 . 800 % Senior Unsecured Notes Due 2036 | 2026-12-03 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.prnewswire.com/news-releases/nnn-reit-inc-prices-offering-of-450-million-of-5-800-senior-unsecured-notes-due-2036--302956052.html) |
-| ![](https://www.google.com/s2/favicons?domain=www.businessnorth.com&sz=32) | **US BANK** | Registration for 2026 Wisconsin Governor MARKETPLACE \| Press Releases | 2026-12-03 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.businessnorth.com/press_releases/registration-for-2026-wisconsin-governor-s-marketplace-conference-closes-friday/article_5c0a3f65-2bd2-4f7a-8b65-0ee4bae69beb.html) |
-| ![](https://www.google.com/s2/favicons?domain=economictimes.indiatimes.com&sz=32) | **Bank of America** | Global Market Today : Asian stocks post modest gains , oil advances | 2026-12-03 | 🟡 Low | 🟢 Positive | — | — | [link](https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-post-modest-gains-oil-advances/articleshow/136396125.cms) |
-| ![](https://www.google.com/s2/favicons?domain=www.willitsnews.com&sz=32) | **TRUIST FINANCIAL** | Where El Niño could deliver the best snow this winter | 2026-11-29 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.willitsnews.com/2026/11/27/el-nino-where-best-snow/) |
-| ![](https://www.google.com/s2/favicons?domain=www.post-gazette.com&sz=32) | **BNY Mellon** | Brandon McGinley : Pittsburgh should plan for a future without the BNY Mellon Center | 2026-11-29 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.post-gazette.com/pittsburgh/mcginley-downtown-bny-mellon-center-FMIYGPE5PVFZHHICZQFRDYDV3U/) |
+| ![](https://www.google.com/s2/favicons?domain=www.wnmufm.org&sz=32) | **Wells Fargo & Company** | AI agents can save you money but this is what you have to give up | 2026-12-04 | 🟠 Medium | 🟢 Positive | — | Azure AI | [link](https://www.wnmufm.org/2026-12-04/ai-agents-can-save-you-money-but-this-is-what-you-have-to-give-up) |
+| ![](https://www.google.com/s2/favicons?domain=www.aol.com&sz=32) | **US BANK** | Fed interest rate outlook set to test US stock market rebound | 2026-12-04 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.aol.com/articles/fed-interest-rate-outlook-set-100149000.html) |
+| ![](https://www.google.com/s2/favicons?domain=www.nationalmortgagenews.com&sz=32) | **FIDELITY NATIONAL FINANCIAL** | Title giants shrug off waiver as FHFA readies expansion | 2026-11-11 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.nationalmortgagenews.com/news/title-giants-shrug-off-waiver-as-fhfa-readies-expansion) |
 
 ## Detail
 
 ### Wells Fargo & Company
-**NNN REIT , Inc . Prices Offering of $450 Million of 5 . 800 % Senior Unsecured Notes Due 2036** — 2026-12-03 — 🟡 Low — ⚪ Neutral
+**AI agents can save you money but this is what you have to give up** — 2026-12-04 — 🟠 Medium — 🟢 Positive
 
 
 
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+_Solution plays:_ Azure AI  
+_Microsoft angle:_ Potential Azure AI opportunity — align outreach to this signal.
 
-[Read →](https://www.prnewswire.com/news-releases/nnn-reit-inc-prices-offering-of-450-million-of-5-800-senior-unsecured-notes-due-2036--302956052.html)
+[Read →](https://www.wnmufm.org/2026-12-04/ai-agents-can-save-you-money-but-this-is-what-you-have-to-give-up)
 
 ### US BANK
-**Registration for 2026 Wisconsin Governor MARKETPLACE | Press Releases** — 2026-12-03 — 🟡 Low — ⚪ Neutral
+**Fed interest rate outlook set to test US stock market rebound** — 2026-12-04 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.businessnorth.com/press_releases/registration-for-2026-wisconsin-governor-s-marketplace-conference-closes-friday/article_5c0a3f65-2bd2-4f7a-8b65-0ee4bae69beb.html)
+[Read →](https://www.aol.com/articles/fed-interest-rate-outlook-set-100149000.html)
 
-### Bank of America
-**Global Market Today : Asian stocks post modest gains , oil advances** — 2026-12-03 — 🟡 Low — 🟢 Positive
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-post-modest-gains-oil-advances/articleshow/136396125.cms)
-
-### TRUIST FINANCIAL
-**Where El Niño could deliver the best snow this winter** — 2026-11-29 — 🟡 Low — ⚪ Neutral
+### FIDELITY NATIONAL FINANCIAL
+**Title giants shrug off waiver as FHFA readies expansion** — 2026-11-11 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.willitsnews.com/2026/11/27/el-nino-where-best-snow/)
-
-### BNY Mellon
-**Brandon McGinley : Pittsburgh should plan for a future without the BNY Mellon Center** — 2026-11-29 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.post-gazette.com/pittsburgh/mcginley-downtown-bny-mellon-center-FMIYGPE5PVFZHHICZQFRDYDV3U/)
+[Read →](https://www.nationalmortgagenews.com/news/title-giants-shrug-off-waiver-as-fhfa-readies-expansion)
 
 ---
 
-<details><summary>Accounts with no material news this cycle (10)</summary>
+<details><summary>Accounts with no material news this cycle (12)</summary>
 
 - FIS Global
 - NAVY FEDERAL CREDIT UNION M
-- FIDELITY NATIONAL FINANCIAL
 - FISERV Inc
+- TRUIST FINANCIAL
 - STATE STREET BOSTON CORPORATION
 - Dayforce US, Inc
+- BNY Mellon
 - JPMORGAN CHASE
 - P N C FINANCIAL CORP
 - Citigroup
 - Capital One
+- Bank of America
 
 </details>
 
 ---
-_Auto-generated on December 03, 2026._
+_Auto-generated on December 04, 2026._

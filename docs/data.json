@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-03",
-  "generated_human": "December 03, 2026",
+  "generated": "2026-12-04",
+  "generated_human": "December 04, 2026",
   "counts": {
     "accounts_total": 284,
-    "with_news": 3,
+    "with_news": 4,
     "high": 0
   },
   "verticals": [
@@ -13,41 +13,33 @@
       "count": 1,
       "items": [
         {
-          "account": "Advisor360",
-          "title": "AI a  reckoning  for wealth management : Advisor360 CEO Milind Mehere",
-          "url": "https://www.investmentnews.com/goria/technology/ai-a-reckoning-for-wealth-management-advisor360-ceo/269162",
-          "date": "2026-11-25",
+          "account": "RAPID ADVANCE LLC",
+          "title": "Ro Khanna says US Congress must regulate , tax AI to protect jobs from America - China race",
+          "url": "https://ianslive.in/khanna-says-congress-must-regulate-and-tax-ai-to-protect-jobs-from-us-china-race--20261204074503",
+          "date": "2026-12-04",
           "level": "Medium",
           "summary": "",
           "impact": "Potential Azure AI opportunity — align outreach to this signal.",
           "plays": [
             "Azure AI"
           ],
-          "triggers": [
-            "CxO Change"
-          ],
+          "triggers": [],
           "sentiment": "Neutral",
-          "image": "https://cdn-res.keymedia.com/cms/images/in/jame_639311517062239795.png",
-          "favicon": "https://www.google.com/s2/favicons?domain=www.investmentnews.com&sz=32"
+          "image": "https://d2lnbwhcsmj8tp.cloudfront.net/ianslive_watermark/KHANNA.png",
+          "favicon": "https://www.google.com/s2/favicons?domain=ianslive.in&sz=32"
         }
       ]
     },
     {
       "top": "Banking",
       "sub": "Banking Strategic",
-      "count": 0,
-      "items": []
-    },
-    {
-      "top": "Capital Market",
-      "sub": "Capital Market Majors",
-      "count": 2,
+      "count": 1,
       "items": [
         {
-          "account": "JEFFERIES & COMPANY INC",
-          "title": "Eternal shares : Jefferies says AI ventures can offer asymmetric upside ; stock up 32 % in 2026",
-          "url": "https://www.businesstoday.in/markets/stocks/story/eternal-shares-jefferies-says-ai-ventures-can-offer-asymmetric-upside-stock-up-32-in-2026-570886-2026-12-03",
-          "date": "2026-12-03",
+          "account": "Wells Fargo & Company",
+          "title": "AI agents can save you money but this is what you have to give up",
+          "url": "https://www.wnmufm.org/2026-12-04/ai-agents-can-save-you-money-but-this-is-what-you-have-to-give-up",
+          "date": "2026-12-04",
           "level": "Medium",
           "summary": "",
           "impact": "Potential Azure AI opportunity — align outreach to this signal.",
@@ -56,14 +48,21 @@
           ],
           "triggers": [],
           "sentiment": "Positive",
-          "image": "",
-          "favicon": "https://www.google.com/s2/favicons?domain=www.businesstoday.in&sz=32"
-        },
+          "image": "https://npr-production-npr.s3.us-east-1.amazonaws.com/brightspot/59/9a/d7625ce346948e93faa9d57262b0/bob-lindsey.jpg",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.wnmufm.org&sz=32"
+        }
+      ]
+    },
+    {
+      "top": "Capital Market",
+      "sub": "Capital Market Majors",
+      "count": 1,
+      "items": [
         {
-          "account": "Kroll, LLC",
-          "title": "AI Boom Drives Shift Towards Complex Financing as Corporate Debt Markets Face Limits",
-          "url": "https://slguardian.org/ai-boom-drives-shift-towards-complex-financing-as-corporate-debt-markets-face-limits/",
-          "date": "2026-12-01",
+          "account": "TPG Capital",
+          "title": "Vistara eyes ex - Jet Airways aircraft , AI backtracks - ch - aviation",
+          "url": "https://www.ch-aviation.com/news/77717-vistara-eyes-ex-jet-airways-aircraft-ai-backtracks",
+          "date": "2026-11-12",
           "level": "Medium",
           "summary": "",
           "impact": "Potential Azure AI opportunity — align outreach to this signal.",
@@ -72,8 +71,8 @@
           ],
           "triggers": [],
           "sentiment": "Neutral",
-          "image": "https://slguardian.org/wp-content/uploads/2025/05/spacex-VBNb52J8Trk-unsplash.jpg",
-          "favicon": "https://www.google.com/s2/favicons?domain=slguardian.org&sz=32"
+          "image": "https://www.ch-aviation.com/images/stockPhotos/7191/fa9468aa809f1548c3341b01754ce07a9353a185.jpg",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.ch-aviation.com&sz=32"
         }
       ]
     },
@@ -86,8 +85,25 @@
     {
       "top": "Insurance",
       "sub": "Insurance Majors",
-      "count": 0,
-      "items": []
+      "count": 1,
+      "items": [
+        {
+          "account": "ARTHUR J GALLAGHER & CO",
+          "title": "Defensive stocks analysts like as the AI trade falters",
+          "url": "https://www.cnbc.com/2026/11/29/ai-trade-defensive-stocks-analyst-picks.html",
+          "date": "2026-11-29",
+          "level": "Medium",
+          "summary": "",
+          "impact": "Potential Azure AI opportunity — align outreach to this signal.",
+          "plays": [
+            "Azure AI"
+          ],
+          "triggers": [],
+          "sentiment": "Neutral",
+          "image": "https://image.cnbcfm.com/api/v1/image/108238447-1765215916714-gettyimages-2250121824-US_STOCKS.jpeg?v=1765215960",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=32"
+        }
+      ]
     },
     {
       "top": "Insurance",

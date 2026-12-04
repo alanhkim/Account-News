@@ -1,6 +1,6 @@
 # Latest News — Banking Majors
 
-**Updated:** December 03, 2026  
+**Updated:** December 04, 2026  
 **Accounts tracked:** 91  
 **Accounts with news this cycle:** 10  
 
@@ -10,103 +10,102 @@
 
 | | Account | Headline | Date | Impact | Sentiment | Triggers | Solution plays | Link |
 |---|---|---|---|---|---|---|---|---|
-| ![](https://www.google.com/s2/favicons?domain=seekingalpha.com&sz=32) | **HEALTHEQUITY INC** | Healthequity outlines fiscal 2027 revenue of $1 . 418B - $1 . 425B as it expands next - gen app rollout | 2026-12-02 | 🔴 High | 🟢 Positive | Earnings | — | [link](https://seekingalpha.com/news/4678442-healthequity-outlines-fiscal-2027-revenue-of-1_418b-1_425b-as-it-expands-next-gen-app-rollout) |
-| ![](https://www.google.com/s2/favicons?domain=www.themarketsdaily.com&sz=32) | **Midland Credit Management** | What Encore Capital Group ( ECPG ) Said on Its Q3 Earnings Call | 2026-11-06 | 🔴 High | 🟢 Positive | Earnings | — | [link](https://www.themarketsdaily.com/2026/11/06/what-encore-capital-group-ecpg-said-on-its-q3-earnings-call.html) |
-| ![](https://www.google.com/s2/favicons?domain=www.investmentnews.com&sz=32) | **Advisor360** | AI a  reckoning  for wealth management : Advisor360 CEO Milind Mehere | 2026-11-25 | 🟠 Medium | ⚪ Neutral | CxO Change | Azure AI | [link](https://www.investmentnews.com/goria/technology/ai-a-reckoning-for-wealth-management-advisor360-ceo/269162) |
-| ![](https://www.google.com/s2/favicons?domain=www.cairnspost.com.au&sz=32) | **HILLTOP HOLDINGS** | Spotify Wrapped 2026 : Bad Bunny breaks record no artist has matched | 2026-12-03 | 🟡 Low | 🟢 Positive | — | — | [link](https://www.cairnspost.com.au/entertainment/music/spotify-wrapped-reveals-moststreamed-artist-of-2026-with-195-billion-streams/news-story/a649536a59c4c555163108923cee7efe?nk=14959dd5235af377da44266a73968ece-1796264196) |
-| ![](https://www.google.com/s2/favicons?domain=www.baltimoresun.com&sz=32) | **M & T BANK** | U2 adds second Baltimore show in 2027 because of high demand | 2026-12-03 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.baltimoresun.com/2026/12/02/u2-adds-baltimore-show/) |
-| ![](https://www.google.com/s2/favicons?domain=punchng.com&sz=32) | **Guaranteed Rate Inc** | InfraCredit backs GPC N27 . 5bn 10 - year infrastructure bond | 2026-11-28 | 🟡 Low | ⚪ Neutral | — | — | [link](https://punchng.com/infracredit-backs-gpcs-n27-5bn-10-year-infrastructure-bond/) |
-| ![](https://www.google.com/s2/favicons?domain=www.pinstripealley.com&sz=32) | **loanDepot** | Yankees an unlikely match for NPB starting pitcher Hiromi Itoh | 2026-11-24 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.pinstripealley.com/yankees-roster/215329/yankees-free-agent-target-hiromi-itoh-rumors-npb-starting-pitcher-rotation-kaima-taira) |
-| ![](https://www.google.com/s2/favicons?domain=nypost.com&sz=32) | **Valley National Bank** | Erebor Bank blends startup energy with midwest values to win $8B assets in under a year | 2026-11-24 | 🟡 Low | 🟢 Positive | — | — | [link](https://nypost.com/2026/11/24/business/erebor-bank-blends-startup-energy-with-midwest-values-to-win-8b-assets-in-under-a-year/) |
-| ![](https://www.google.com/s2/favicons?domain=huskers.com&sz=32) | **PINNACLE BANK** | Huskers Return Home to Take on Roos Tuesday | 2026-11-23 | 🟡 Low | ⚪ Neutral | — | — | [link](https://huskers.com/news/2026/11/23/huskers-return-home-to-take-on-roos-tuesday) |
+| ![](https://www.google.com/s2/favicons?domain=www.australiannews.net&sz=32) | **Datasite** | Ansarada Partners with Grata Intelligence to Accelerate Due Diligence and Deal Execution | 2026-11-25 | 🔴 High | 🔴 Negative | M&A, Product Launch | — | [link](http://www.australiannews.net/news/279452806/ansarada-partners-with-grata-intelligence-to-accelerate-due-diligence-and-deal-execution) |
+| ![](https://www.google.com/s2/favicons?domain=www.aol.com&sz=32) | **Texas Capital Bank** | DoubleDown ( DDI ) Q3 2026 Earnings Call Transcript | 2026-11-12 | 🔴 High | ⚪ Neutral | Earnings | — | [link](https://www.aol.com/articles/doubledown-ddi-q3-2026-earnings-022856000.html) |
+| ![](https://www.google.com/s2/favicons?domain=ianslive.in&sz=32) | **RAPID ADVANCE LLC** | Ro Khanna says US Congress must regulate , tax AI to protect jobs from America - China race | 2026-12-04 | 🟠 Medium | ⚪ Neutral | — | Azure AI | [link](https://ianslive.in/khanna-says-congress-must-regulate-and-tax-ai-to-protect-jobs-from-us-china-race--20261204074503) |
+| ![](https://www.google.com/s2/favicons?domain=www.sun-sentinel.com&sz=32) | **GREEN DOT CORPORATION** | Can Hurricanes slow down Wake Forest high - powered offense ? | 2026-12-01 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.sun-sentinel.com/2026/12/01/um-wake-defense/) |
+| ![](https://www.google.com/s2/favicons?domain=www.kmbc.com&sz=32) | **ARVEST BANK GROUP** | 1 person dies in rollover crash in Independence on Friday | 2026-11-28 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.kmbc.com/article/independence-deadly-crash-jeep-rollover-noland-road/74552241) |
+| ![](https://www.google.com/s2/favicons?domain=newstodaynet.com&sz=32) | **REGIONS FINANCIAL CORPORATION** | Vijay meets alliance leaders ,   assures action on key issues - News Today | 2026-11-24 | 🟡 Low | ⚪ Neutral | — | — | [link](https://newstodaynet.com/2026/11/24/vijay-meets-alliance-leaders-assures-action-on-key-issues/) |
+| ![](https://www.google.com/s2/favicons?domain=www.idahopress.com&sz=32) | **ZIONS BANK CORPORATION** | Town Talk \| Life \| idahopress . com | 2026-11-21 | 🟡 Low | ⚪ Neutral | — | — | [link](http://www.idahopress.com/community/life/town-talk/article_01ce6a6d-94f3-44d1-a972-951fd9827523.html) |
+| ![](https://www.google.com/s2/favicons?domain=www.housingwire.com&sz=32) | **Movement Mortgage** | NRMLA speakers outline reverse mortgage sales strategies | 2026-11-11 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.housingwire.com/articles/nrmla-reverse-mortgage-strategies-2026/) |
+| ![](https://www.google.com/s2/favicons?domain=www.aol.co.uk&sz=32) | **APPLIED SYSTEMS INC** | Beef industry quietly squashes part of its own science curriculum after ranchers protest | 2026-11-08 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.aol.co.uk/articles/beef-industry-quietly-squashes-part-150043000.html) |
 | ![](https://www.google.com/s2/favicons?domain=www.wokv.com&sz=32) | **VYSTAR CREDIT UNION** | Woman recounts fear of man who stole from her - and residents of several senior living facilities | 2026-11-06 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.wokv.com/news/local/woman-recounts-fear-man-who-stole-her-residents-several-senior-living-facilities/34AI3ATP6FGZTL633R4ZJYJJZI/) |
 
 ## Detail
 
-### HEALTHEQUITY INC
-**Healthequity outlines fiscal 2027 revenue of $1 . 418B - $1 . 425B as it expands next - gen app rollout** — 2026-12-02 — 🔴 High — 🟢 Positive
+### Datasite
+**Ansarada Partners with Grata Intelligence to Accelerate Due Diligence and Deal Execution** — 2026-11-25 — 🔴 High — 🔴 Negative
+
+
+
+_Trigger events:_ M&A, Product Launch  
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](http://www.australiannews.net/news/279452806/ansarada-partners-with-grata-intelligence-to-accelerate-due-diligence-and-deal-execution)
+
+### Texas Capital Bank
+**DoubleDown ( DDI ) Q3 2026 Earnings Call Transcript** — 2026-11-12 — 🔴 High — ⚪ Neutral
 
 
 
 _Trigger events:_ Earnings  
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://seekingalpha.com/news/4678442-healthequity-outlines-fiscal-2027-revenue-of-1_418b-1_425b-as-it-expands-next-gen-app-rollout)
+[Read →](https://www.aol.com/articles/doubledown-ddi-q3-2026-earnings-022856000.html)
 
-### Midland Credit Management
-**What Encore Capital Group ( ECPG ) Said on Its Q3 Earnings Call** — 2026-11-06 — 🔴 High — 🟢 Positive
-
-
-
-_Trigger events:_ Earnings  
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.themarketsdaily.com/2026/11/06/what-encore-capital-group-ecpg-said-on-its-q3-earnings-call.html)
-
-### Advisor360
-**AI a  reckoning  for wealth management : Advisor360 CEO Milind Mehere** — 2026-11-25 — 🟠 Medium — ⚪ Neutral
+### RAPID ADVANCE LLC
+**Ro Khanna says US Congress must regulate , tax AI to protect jobs from America - China race** — 2026-12-04 — 🟠 Medium — ⚪ Neutral
 
 
 
-_Trigger events:_ CxO Change  
 _Solution plays:_ Azure AI  
 _Microsoft angle:_ Potential Azure AI opportunity — align outreach to this signal.
 
-[Read →](https://www.investmentnews.com/goria/technology/ai-a-reckoning-for-wealth-management-advisor360-ceo/269162)
+[Read →](https://ianslive.in/khanna-says-congress-must-regulate-and-tax-ai-to-protect-jobs-from-us-china-race--20261204074503)
 
-### HILLTOP HOLDINGS
-**Spotify Wrapped 2026 : Bad Bunny breaks record no artist has matched** — 2026-12-03 — 🟡 Low — 🟢 Positive
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.cairnspost.com.au/entertainment/music/spotify-wrapped-reveals-moststreamed-artist-of-2026-with-195-billion-streams/news-story/a649536a59c4c555163108923cee7efe?nk=14959dd5235af377da44266a73968ece-1796264196)
-
-### M & T BANK
-**U2 adds second Baltimore show in 2027 because of high demand** — 2026-12-03 — 🟡 Low — ⚪ Neutral
+### GREEN DOT CORPORATION
+**Can Hurricanes slow down Wake Forest high - powered offense ?** — 2026-12-01 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.baltimoresun.com/2026/12/02/u2-adds-baltimore-show/)
+[Read →](https://www.sun-sentinel.com/2026/12/01/um-wake-defense/)
 
-### Guaranteed Rate Inc
-**InfraCredit backs GPC N27 . 5bn 10 - year infrastructure bond** — 2026-11-28 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://punchng.com/infracredit-backs-gpcs-n27-5bn-10-year-infrastructure-bond/)
-
-### loanDepot
-**Yankees an unlikely match for NPB starting pitcher Hiromi Itoh** — 2026-11-24 — 🟡 Low — ⚪ Neutral
+### ARVEST BANK GROUP
+**1 person dies in rollover crash in Independence on Friday** — 2026-11-28 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.pinstripealley.com/yankees-roster/215329/yankees-free-agent-target-hiromi-itoh-rumors-npb-starting-pitcher-rotation-kaima-taira)
+[Read →](https://www.kmbc.com/article/independence-deadly-crash-jeep-rollover-noland-road/74552241)
 
-### Valley National Bank
-**Erebor Bank blends startup energy with midwest values to win $8B assets in under a year** — 2026-11-24 — 🟡 Low — 🟢 Positive
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://nypost.com/2026/11/24/business/erebor-bank-blends-startup-energy-with-midwest-values-to-win-8b-assets-in-under-a-year/)
-
-### PINNACLE BANK
-**Huskers Return Home to Take on Roos Tuesday** — 2026-11-23 — 🟡 Low — ⚪ Neutral
+### REGIONS FINANCIAL CORPORATION
+**Vijay meets alliance leaders ,   assures action on key issues - News Today** — 2026-11-24 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://huskers.com/news/2026/11/23/huskers-return-home-to-take-on-roos-tuesday)
+[Read →](https://newstodaynet.com/2026/11/24/vijay-meets-alliance-leaders-assures-action-on-key-issues/)
+
+### ZIONS BANK CORPORATION
+**Town Talk | Life | idahopress . com** — 2026-11-21 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](http://www.idahopress.com/community/life/town-talk/article_01ce6a6d-94f3-44d1-a972-951fd9827523.html)
+
+### Movement Mortgage
+**NRMLA speakers outline reverse mortgage sales strategies** — 2026-11-11 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.housingwire.com/articles/nrmla-reverse-mortgage-strategies-2026/)
+
+### APPLIED SYSTEMS INC
+**Beef industry quietly squashes part of its own science curriculum after ranchers protest** — 2026-11-08 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.aol.co.uk/articles/beef-industry-quietly-squashes-part-150043000.html)
 
 ### VYSTAR CREDIT UNION
 **Woman recounts fear of man who stole from her - and residents of several senior living facilities** — 2026-11-06 — 🟡 Low — ⚪ Neutral
@@ -121,17 +120,14 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 
 <details><summary>Accounts with no material news this cycle (81)</summary>
 
-- REGIONS FINANCIAL CORPORATION
 - REPUBLIC FINANCE
 - Simmons First National Bank Corporation
+- Advisor360
 - defi Auto, LLC
 - Global Payments
-- RAPID ADVANCE LLC
 - Sagent M&C, LLC
 - Versana LLC
-- APPLIED SYSTEMS INC
 - Bloomberg LP
-- Datasite
 - Insurity
 - Q2 Software
 - ALLY FINANCIAL
@@ -151,24 +147,24 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - Caliber Funding LLC
 - FHLB OF DALLAS
 - FROST NATIONAL BANK
+- HILLTOP HOLDINGS
 - NATIONSTAR MORTGAGE
-- Texas Capital Bank
 - WOODFOREST NATIONAL BANK
 - CARRINGTON MORTGAGE SERVICE
 - EAST WEST BANCORP INC
+- Midland Credit Management
 - MORTGAGE RESEARCH CENTER
+- PINNACLE BANK
 - UNITED MISSOURI BANCSHARES INC
 - WESTERN UNION
 - BCU
+- Guaranteed Rate Inc
 - MOUNTAIN AMERICA CREDIT UNION
 - Old National Bancorp
 - TRANS UNION CORPORATION
 - Wintrust Financial Corporation
-- ZIONS BANK CORPORATION
-- ARVEST BANK GROUP
 - Co-op Financial Services
 - EXETER FINANCE CORP
-- Movement Mortgage
 - COMERICA INC
 - FAIRWAY MORTGAGE ACCOUNT OFC
 - FREEDOM MORTGAGE CORPORATION
@@ -190,10 +186,11 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - Columbia Banking System, Inc.
 - CU DIRECT LENDING (CUDL Technology Center)
 - FIRST TECHNOLOGY CREDIT UNION
+- HEALTHEQUITY INC
+- loanDepot
 - DUCK CREEK TECHNOLOGIES INC
 - Elevate Credit
 - FACTSET RESEARCH SYSTEMS
-- GREEN DOT CORPORATION
 - Jack Henry & Associates Inc.
 - FANNIE MAE
 - FIRST CITIZENS BANK & TRUST COMPANY
@@ -201,9 +198,11 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - CENLAR FSB INC
 - CITIZENS FINANCIAL GROUP
 - COMENITY SERVICES LLC
+- M & T BANK
 - United Wholesale Mortgage
+- Valley National Bank
 
 </details>
 
 ---
-_Auto-generated on December 03, 2026._
+_Auto-generated on December 04, 2026._

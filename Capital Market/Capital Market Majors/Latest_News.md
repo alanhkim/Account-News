@@ -1,8 +1,8 @@
 # Latest News — Capital Market Majors
 
-**Updated:** December 03, 2026  
+**Updated:** December 04, 2026  
 **Accounts tracked:** 66  
-**Accounts with news this cycle:** 16  
+**Accounts with news this cycle:** 11  
 
 ---
 
@@ -10,82 +10,67 @@
 
 | | Account | Headline | Date | Impact | Sentiment | Triggers | Solution plays | Link |
 |---|---|---|---|---|---|---|---|---|
-| ![](https://www.google.com/s2/favicons?domain=economictimes.indiatimes.com&sz=32) | **INVESCO** | SoftBank offloads Rs 1 , 882 crore Meesho stake | 2026-12-03 | 🔴 High | ⚪ Neutral | M&A | — | [link](https://economictimes.indiatimes.com/markets/stocks/news/softbank-offloads-rs-1882-crore-meesho-stake/articleshow/136398154.cms) |
-| ![](https://www.google.com/s2/favicons?domain=www.investmentnews.com&sz=32) | **MORNINGSTAR INC** | SEC says proxy voting is optional for advisers with passive clients | 2026-12-02 | 🟠 Medium | ⚪ Neutral | Regulatory | — | [link](https://www.investmentnews.com/regulation-legal-compliance/sec-says-proxy-voting-is-optional-for-advisers-with-passive-clients/269296) |
-| ![](https://www.google.com/s2/favicons?domain=www.businesstoday.in&sz=32) | **JEFFERIES & COMPANY INC** | Eternal shares : Jefferies says AI ventures can offer asymmetric upside ; stock up 32 % in 2026 | 2026-12-03 | 🟠 Medium | 🟢 Positive | — | Azure AI | [link](https://www.businesstoday.in/markets/stocks/story/eternal-shares-jefferies-says-ai-ventures-can-offer-asymmetric-upside-stock-up-32-in-2026-570886-2026-12-03) |
-| ![](https://www.google.com/s2/favicons?domain=slguardian.org&sz=32) | **Kroll, LLC** | AI Boom Drives Shift Towards Complex Financing as Corporate Debt Markets Face Limits | 2026-12-01 | 🟠 Medium | ⚪ Neutral | — | Azure AI | [link](https://slguardian.org/ai-boom-drives-shift-towards-complex-financing-as-corporate-debt-markets-face-limits/) |
-| ![](https://www.google.com/s2/favicons?domain=www.wealthmanagement.com&sz=32) | **LPL Financial** | Investing Lessons from Buffett According to CIOs | 2026-12-03 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.wealthmanagement.com/investing-strategies/investing-lessons-from-buffett) |
-| ![](https://www.google.com/s2/favicons?domain=www.chicoer.com&sz=32) | **BERKSHIRE HATHAWAY INC** | For Warren Buffett , 55th and Farnam Street was home sweet home | 2026-12-03 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.chicoer.com/2026/12/02/warren-buffett-home/) |
+| ![](https://www.google.com/s2/favicons?domain=www.aol.com&sz=32) | **MORNINGSTAR INC** | At Least 50 % Below Where It Should Be : Futurum CEO Sees Nvidia Stock Soaring Past $300 if It Can Leave China Chaos Behind | 2026-12-04 | 🟠 Medium | ⚪ Neutral | CxO Change | — | [link](https://www.aol.com/articles/least-50-below-where-futurum-094124000.html) |
+| ![](https://www.google.com/s2/favicons?domain=economictimes.indiatimes.com&sz=32) | **PRINCIPAL FINANCIAL GROUP** | Soil degradation as a systemic risk : Why India must make soil restoration a value chain obligation | 2026-12-04 | 🟠 Medium | ⚪ Neutral | — | Security | [link](https://economictimes.indiatimes.com/news/economy/agriculture/soil-degradation-as-a-systemic-risk-why-india-must-make-soil-restoration-a-value-chain-obligation/articleshow/136441600.cms) |
+| ![](https://www.google.com/s2/favicons?domain=www.ch-aviation.com&sz=32) | **TPG Capital** | Vistara eyes ex - Jet Airways aircraft , AI backtracks - ch - aviation | 2026-11-12 | 🟠 Medium | ⚪ Neutral | — | Azure AI | [link](https://www.ch-aviation.com/news/77717-vistara-eyes-ex-jet-airways-aircraft-ai-backtracks) |
+| ![](https://www.google.com/s2/favicons?domain=www.thecattlesite.com&sz=32) | **Chicago mercantile Exchange** | Cattle futures rebound after Wednesday limit - down drop - CME | 2026-12-04 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.thecattlesite.com/news/cattle-futures-rebound-after-wednesdays-limit-down-drop-cme) |
+| ![](https://www.google.com/s2/favicons?domain=www.wivk.com&sz=32) | **ROCKEFELLER AND COMPANY** | Star - Studded Lineup Celebrates Annual  Christmas in Rockefeller Center  Tree Lighting | 2026-12-04 | 🟡 Low | 🟢 Positive | — | — | [link](https://www.wivk.com/2026/12/04/star-studded-lineup-celebrates-annual-christmas-in-rockefeller-center-tree-lighting/) |
 | ![](https://www.google.com/s2/favicons?domain=www.insidermonkey.com&sz=32) | **CITADEL INVESTMENT GROUP** | 10 Best Alcohol Stocks to Buy for 2027 - Insider Monkey | 2026-12-02 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.insidermonkey.com/news/10-best-alcohol-stocks-to-buy-for-2027-1872890/) |
 | ![](https://www.google.com/s2/favicons?domain=www.aol.com&sz=32) | **BAIN CAPITAL LLC** | Analysis - Japan low - return supermarkets are tantalising to private equity | 2026-12-02 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.aol.com/articles/analysis-japans-low-return-supermarkets-022811000.html) |
-| ![](https://www.google.com/s2/favicons?domain=www.standardmedia.co.ke&sz=32) | **First Advantage Corporation** | Rethinking strategy when business advantage is fleeting | 2026-12-02 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.standardmedia.co.ke/business/opinion/article/2001563475/rethinking-strategy-when-business-advantage-is-fleeting) |
-| ![](https://www.google.com/s2/favicons?domain=www.southpeacenews.com&sz=32) | **KOHLBERG KRAVIS ROBERTS & CO LLC** | Today Happenings : November 30 , 2026 \| South Peace News | 2026-12-01 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.southpeacenews.com/todays-happenings-november-30-2026/) |
-| ![](https://www.google.com/s2/favicons?domain=www.thepigsite.com&sz=32) | **Chicago mercantile Exchange** | Lean hogs edge up as pork cutout rises - CME | 2026-11-30 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.thepigsite.com/news/2026/11/cattle-futures-turn-higher-on-light-trade-and-equity-strength-cme) |
-| ![](https://www.google.com/s2/favicons?domain=www.yourdemocracy.net.au&sz=32) | **LAZARD FRERES AND COMPANY** | dont we believe in  rome  coincidences during a game of roulette ?.... | 2026-11-30 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.yourdemocracy.net.au/drupal/node/62040) |
-| ![](https://www.google.com/s2/favicons?domain=www.fool.com&sz=32) | **JANUS HENDERSON GROUP** | These 5 ETFs Can Pay Retirees Thousands in Passive Income Every Year | 2026-11-29 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.fool.com/investing/2026/11/29/5-etfs-pay-retirees-thousands-passive-income-every-year/?source=iedfolrf0000001) |
-| ![](https://www.google.com/s2/favicons?domain=commercialobserver.com&sz=32) | **Fortress Investment Group** | Netflix Buys Historic Radford Studio Center in L . A . for $380M | 2026-11-24 | 🟡 Low | ⚪ Neutral | — | — | [link](https://commercialobserver.com/2026/11/netflix-radford-studio-center-la-hackman-hollywood/) |
-| ![](https://www.google.com/s2/favicons?domain=www.tickerreport.com&sz=32) | **WELLINGTON MANAGEMENT COMPANY LLC** | Gilat Satellite Networks ( NASDAQ : GILT ) Hits New 1 - Year Low on Analyst Downgrade | 2026-11-11 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.tickerreport.com/banking-finance/13658308/gilat-satellite-networks-nasdaqgilt-hits-new-1-year-low-on-analyst-downgrade.html) |
-| ![](https://www.google.com/s2/favicons?domain=www.kolotv.com&sz=32) | **AMERIPRISE FINANCIAL INC** | Ameriprise Financial to match Red Cross donations up to $100 , 000 on Veterans Day | 2026-11-11 | 🟡 Low | 🟢 Positive | — | — | [link](https://www.kolotv.com/2026/11/10/ameriprise-financial-match-red-cross-donations-up-100000-veterans-day/) |
+| ![](https://www.google.com/s2/favicons?domain=english.ckgsb.edu.cn&sz=32) | **The Capital Group Companies, Inc.** | China in the New World - CKGSB Knowledge | 2026-12-02 | 🟡 Low | ⚪ Neutral | — | — | [link](https://english.ckgsb.edu.cn/knowledge/report/china-in-the-new-world-edward-tse/) |
+| ![](https://www.google.com/s2/favicons?domain=www.yourdemocracy.net.au&sz=32) | **BROWN BROTHERS HARRIMAN AND COMPANY** | dont we believe in  rome  coincidences during a game of roulette ?.... | 2026-11-30 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.yourdemocracy.net.au/drupal/node/62040) |
+| ![](https://www.google.com/s2/favicons?domain=www.dailymail.com&sz=32) | **ROBERT W. BAIRD & CO INC** | Nvidia loses £400bn in a week as boss quits after  the most expensive affair ever … denting united kingdom investor pots | 2026-11-13 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.dailymail.com/money/markets/article-16288711/Nvidia-loses-400bn-week-boss-quits-expensive-affair-denting-UK-investors-pots.html) |
+| ![](https://www.google.com/s2/favicons?domain=www.investmentnews.com&sz=32) | **Commonwealth Financial Network** | Two LPL executives jump to competitors as 2026 comes to a close | 2026-11-05 | 🟡 Low | 🔴 Negative | — | — | [link](https://www.investmentnews.com/independent-broker-dealers/two-lpl-executives-jump-to-competitors-as-2026-comes-to-a-close/268902) |
 
 ## Detail
 
-### INVESCO
-**SoftBank offloads Rs 1 , 882 crore Meesho stake** — 2026-12-03 — 🔴 High — ⚪ Neutral
-
-
-
-_Trigger events:_ M&A  
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://economictimes.indiatimes.com/markets/stocks/news/softbank-offloads-rs-1882-crore-meesho-stake/articleshow/136398154.cms)
-
 ### MORNINGSTAR INC
-**SEC says proxy voting is optional for advisers with passive clients** — 2026-12-02 — 🟠 Medium — ⚪ Neutral
+**At Least 50 % Below Where It Should Be : Futurum CEO Sees Nvidia Stock Soaring Past $300 if It Can Leave China Chaos Behind** — 2026-12-04 — 🟠 Medium — ⚪ Neutral
 
 
 
-_Trigger events:_ Regulatory  
+_Trigger events:_ CxO Change  
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.investmentnews.com/regulation-legal-compliance/sec-says-proxy-voting-is-optional-for-advisers-with-passive-clients/269296)
+[Read →](https://www.aol.com/articles/least-50-below-where-futurum-094124000.html)
 
-### JEFFERIES & COMPANY INC
-**Eternal shares : Jefferies says AI ventures can offer asymmetric upside ; stock up 32 % in 2026** — 2026-12-03 — 🟠 Medium — 🟢 Positive
+### PRINCIPAL FINANCIAL GROUP
+**Soil degradation as a systemic risk : Why India must make soil restoration a value chain obligation** — 2026-12-04 — 🟠 Medium — ⚪ Neutral
+
+
+
+_Solution plays:_ Security  
+_Microsoft angle:_ Potential Security opportunity — align outreach to this signal.
+
+[Read →](https://economictimes.indiatimes.com/news/economy/agriculture/soil-degradation-as-a-systemic-risk-why-india-must-make-soil-restoration-a-value-chain-obligation/articleshow/136441600.cms)
+
+### TPG Capital
+**Vistara eyes ex - Jet Airways aircraft , AI backtracks - ch - aviation** — 2026-11-12 — 🟠 Medium — ⚪ Neutral
 
 
 
 _Solution plays:_ Azure AI  
 _Microsoft angle:_ Potential Azure AI opportunity — align outreach to this signal.
 
-[Read →](https://www.businesstoday.in/markets/stocks/story/eternal-shares-jefferies-says-ai-ventures-can-offer-asymmetric-upside-stock-up-32-in-2026-570886-2026-12-03)
+[Read →](https://www.ch-aviation.com/news/77717-vistara-eyes-ex-jet-airways-aircraft-ai-backtracks)
 
-### Kroll, LLC
-**AI Boom Drives Shift Towards Complex Financing as Corporate Debt Markets Face Limits** — 2026-12-01 — 🟠 Medium — ⚪ Neutral
-
-
-
-_Solution plays:_ Azure AI  
-_Microsoft angle:_ Potential Azure AI opportunity — align outreach to this signal.
-
-[Read →](https://slguardian.org/ai-boom-drives-shift-towards-complex-financing-as-corporate-debt-markets-face-limits/)
-
-### LPL Financial
-**Investing Lessons from Buffett According to CIOs** — 2026-12-03 — 🟡 Low — ⚪ Neutral
+### Chicago mercantile Exchange
+**Cattle futures rebound after Wednesday limit - down drop - CME** — 2026-12-04 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.wealthmanagement.com/investing-strategies/investing-lessons-from-buffett)
+[Read →](https://www.thecattlesite.com/news/cattle-futures-rebound-after-wednesdays-limit-down-drop-cme)
 
-### BERKSHIRE HATHAWAY INC
-**For Warren Buffett , 55th and Farnam Street was home sweet home** — 2026-12-03 — 🟡 Low — ⚪ Neutral
+### ROCKEFELLER AND COMPANY
+**Star - Studded Lineup Celebrates Annual  Christmas in Rockefeller Center  Tree Lighting** — 2026-12-04 — 🟡 Low — 🟢 Positive
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.chicoer.com/2026/12/02/warren-buffett-home/)
+[Read →](https://www.wivk.com/2026/12/04/star-studded-lineup-celebrates-annual-christmas-in-rockefeller-center-tree-lighting/)
 
 ### CITADEL INVESTMENT GROUP
 **10 Best Alcohol Stocks to Buy for 2027 - Insider Monkey** — 2026-12-02 — 🟡 Low — ⚪ Neutral
@@ -105,34 +90,16 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 
 [Read →](https://www.aol.com/articles/analysis-japans-low-return-supermarkets-022811000.html)
 
-### First Advantage Corporation
-**Rethinking strategy when business advantage is fleeting** — 2026-12-02 — 🟡 Low — ⚪ Neutral
+### The Capital Group Companies, Inc.
+**China in the New World - CKGSB Knowledge** — 2026-12-02 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.standardmedia.co.ke/business/opinion/article/2001563475/rethinking-strategy-when-business-advantage-is-fleeting)
+[Read →](https://english.ckgsb.edu.cn/knowledge/report/china-in-the-new-world-edward-tse/)
 
-### KOHLBERG KRAVIS ROBERTS & CO LLC
-**Today Happenings : November 30 , 2026 | South Peace News** — 2026-12-01 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.southpeacenews.com/todays-happenings-november-30-2026/)
-
-### Chicago mercantile Exchange
-**Lean hogs edge up as pork cutout rises - CME** — 2026-11-30 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.thepigsite.com/news/2026/11/cattle-futures-turn-higher-on-light-trade-and-equity-strength-cme)
-
-### LAZARD FRERES AND COMPANY
+### BROWN BROTHERS HARRIMAN AND COMPANY
 **dont we believe in  rome  coincidences during a game of roulette ?....** — 2026-11-30 — 🟡 Low — ⚪ Neutral
 
 
@@ -141,93 +108,80 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 
 [Read →](https://www.yourdemocracy.net.au/drupal/node/62040)
 
-### JANUS HENDERSON GROUP
-**These 5 ETFs Can Pay Retirees Thousands in Passive Income Every Year** — 2026-11-29 — 🟡 Low — ⚪ Neutral
+### ROBERT W. BAIRD & CO INC
+**Nvidia loses £400bn in a week as boss quits after  the most expensive affair ever … denting united kingdom investor pots** — 2026-11-13 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.fool.com/investing/2026/11/29/5-etfs-pay-retirees-thousands-passive-income-every-year/?source=iedfolrf0000001)
+[Read →](https://www.dailymail.com/money/markets/article-16288711/Nvidia-loses-400bn-week-boss-quits-expensive-affair-denting-UK-investors-pots.html)
 
-### Fortress Investment Group
-**Netflix Buys Historic Radford Studio Center in L . A . for $380M** — 2026-11-24 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://commercialobserver.com/2026/11/netflix-radford-studio-center-la-hackman-hollywood/)
-
-### WELLINGTON MANAGEMENT COMPANY LLC
-**Gilat Satellite Networks ( NASDAQ : GILT ) Hits New 1 - Year Low on Analyst Downgrade** — 2026-11-11 — 🟡 Low — ⚪ Neutral
+### Commonwealth Financial Network
+**Two LPL executives jump to competitors as 2026 comes to a close** — 2026-11-05 — 🟡 Low — 🔴 Negative
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.tickerreport.com/banking-finance/13658308/gilat-satellite-networks-nasdaqgilt-hits-new-1-year-low-on-analyst-downgrade.html)
-
-### AMERIPRISE FINANCIAL INC
-**Ameriprise Financial to match Red Cross donations up to $100 , 000 on Veterans Day** — 2026-11-11 — 🟡 Low — 🟢 Positive
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.kolotv.com/2026/11/10/ameriprise-financial-match-red-cross-donations-up-100000-veterans-day/)
+[Read →](https://www.investmentnews.com/independent-broker-dealers/two-lpl-executives-jump-to-competitors-as-2026-comes-to-a-close/268902)
 
 ---
 
-<details><summary>Accounts with no material news this cycle (50)</summary>
+<details><summary>Accounts with no material news this cycle (55)</summary>
 
 - EDWARD D JONES AND COMPANY
 - S A C CAPITAL ADVISORS LLC
 - TIAA CREF
 - Apollo Management
+- KOHLBERG KRAVIS ROBERTS & CO LLC
 - PLATINUM EQUITY LLC
 - Dun & Bradstreet Corporation
+- INVESCO
 - Raymond James and Associates Inc
 - Resurgent Capital Services
 - CITCO TECHNOLOGY MANAGEMENT INC
 - Federated Investors
 - Intercontinentalexchange
+- LPL Financial
 - D E SHAW & CO INC
 - gmo
 - Ion Trading
+- JEFFERIES & COMPANY INC
 - MSCI Inc
 - NEUBERGER BERMAN
 - Ascensus, Inc.
 - FINRA
 - SUSQUEHANNA PARTNERS G P
 - T ROWE PRICE ASSOCIATES
+- WELLINGTON MANAGEMENT COMPANY LLC
 - BGC PARTNERS,Trading Group, LLC
 - STIFEL NICHOLAS & CO INC
 - Toppan Merrill LLC
 - DEPOSITORY TRUST CLEARING CORPORATION
 - DISCOVER FINANCIAL
+- Fortress Investment Group
 - Securian
 - TWO SIGMA INVESTMENTS
 - Balyasny Asset Management
-- BROWN BROTHERS HARRIMAN AND COMPANY
-- Commonwealth Financial Network
 - HARBOURVEST PARTNERS LLC
+- JANUS HENDERSON GROUP
 - ANTARES CAPITAL
 - CARLYLE
 - CERBERUS CAPITAL MANAGEMENT LP
-- TPG Capital
 - Berkshire Hathaway Energy
+- BERKSHIRE HATHAWAY INC
 - DAVIDSON KEMPNER
 - Guggenheim Partners
+- Kroll, LLC
 - MOODYS INVESTORS SERVICE
-- ROCKEFELLER AND COMPANY
+- First Advantage Corporation
 - FISHER INVESTMENTS
 - FRANKLIN ADMINISTRATIVE SERVICES
-- The Capital Group Companies, Inc.
 - Voya Services Company
-- PRINCIPAL FINANCIAL GROUP
-- ROBERT W. BAIRD & CO INC
+- AMERIPRISE FINANCIAL INC
 - WILLIAM BLAIR & COMPANY
+- LAZARD FRERES AND COMPANY
 - LOUIS DREYFUS CORP
 - SEI CORP
 - Stone X
@@ -235,4 +189,4 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 </details>
 
 ---
-_Auto-generated on December 03, 2026._
+_Auto-generated on December 04, 2026._
