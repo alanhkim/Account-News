@@ -1,8 +1,8 @@
 # Latest News — Insurance Majors
 
-**Updated:** December 04, 2026  
+**Updated:** December 10, 2026  
 **Accounts tracked:** 81  
-**Accounts with news this cycle:** 12  
+**Accounts with news this cycle:** 10  
 
 ---
 
@@ -10,40 +10,18 @@
 
 | | Account | Headline | Date | Impact | Sentiment | Triggers | Solution plays | Link |
 |---|---|---|---|---|---|---|---|---|
-| ![](https://www.google.com/s2/favicons?domain=www.zerohedge.com&sz=32) | **AMERICAN FINANCIAL GROUP INC** | Warren Buffett Mastered And Outlived The Age Of Fundamental Investing | 2026-12-03 | 🔴 High | ⚪ Neutral | M&A | — | [link](https://www.zerohedge.com/markets/warren-buffett-mastered-and-outlived-age-fundamental-investing) |
-| ![](https://www.google.com/s2/favicons?domain=www.wyomingnews.com&sz=32) | **LINCOLN NATIONAL CORPORATION** | USDA names Jacqueline Buchanan chief of U . S . Forest Service | 2026-12-04 | 🟠 Medium | ⚪ Neutral | CxO Change | — | [link](http://www.wyomingnews.com/news/local_news/usda-names-jacqueline-buchanan-chief-of-u-s-forest-service/article_3b0c6999-55a4-4171-9198-71018d2c9c8f.html) |
 | ![](https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=32) | **ARTHUR J GALLAGHER & CO** | Defensive stocks analysts like as the AI trade falters | 2026-11-29 | 🟠 Medium | ⚪ Neutral | — | Azure AI | [link](https://www.cnbc.com/2026/11/29/ai-trade-defensive-stocks-analyst-picks.html) |
-| ![](https://www.google.com/s2/favicons?domain=www.camdencourier.com.au&sz=32) | **Hub International** | Best airports in Australia 2026 : why these smaller hubs won \| Camden Haven Courier | 2026-12-04 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.camdencourier.com.au/story/9402891/best-airports-in-australia-2026-why-these-smaller-hubs-won/) |
+| ![](https://www.google.com/s2/favicons?domain=www.manilatimes.net&sz=32) | **Hub International** | VinFuture 2026 honors four breakthroughs driving global prosperity | 2026-12-06 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.manilatimes.net/2026/12/06/business/%20/vinfuture-2026-honors-four-breakthroughs-driving-global-prosperity/2484391) |
+| ![](https://www.google.com/s2/favicons?domain=247wallst.com&sz=32) | **Genworth** | He Will Choose a $129 , 575 - a - Year Nursing Home for His Wife Because It Feels Like Home . It Doesnt Take Medicaid , So When Their Savings Run Out , She Can Be Told to Leave | 2026-12-05 | 🟡 Low | ⚪ Neutral | — | — | [link](https://247wallst.com/personal-finance/2026/12/05/he-will-choose-a-129575-a-year-nursing-home-for-his-wife-because-it-feels-like-home-it-doesnt-take-medicaid-so-when-their-savings-run-out-she-can-be-told-to-leave/) |
+| ![](https://www.google.com/s2/favicons?domain=www.knau.org&sz=32) | **STANDARD INSURANCE CO** | Mudslides , rafts and 10 inches of rain : Thousand Oaks mayor discusses storm recovery | 2026-12-04 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.knau.org/2026-12-03/mudslides-rafts-and-10-inches-of-rain-thousand-oaks-mayor-discusses-storm-recovery) |
 | ![](https://www.google.com/s2/favicons?domain=www.wltx.com&sz=32) | **aflac** | Columbia police headquarters move nears completion as city weighs future of municipal court | 2026-12-03 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.wltx.com/article/news/local/columbia-police-headquarters-municipal-court/101-8b2e092f-1a45-436e-9978-2b2565da92da) |
-| ![](https://www.google.com/s2/favicons?domain=blueprint.ng&sz=32) | **ASSURED PARTNERS** | NPF takes delivery of field habitation units from UNOC , US Government - Blueprint Newspapers Limited | 2026-12-03 | 🟡 Low | ⚪ Neutral | — | — | [link](https://blueprint.ng/npf-takes-delivery-of-field-habitation-units-from-unoc-us-government/) |
-| ![](https://www.google.com/s2/favicons?domain=collider.com&sz=32) | **Loews Corp** | The 10 Best Epic Movies in Film History , Ranked | 2026-12-03 | 🟡 Low | ⚪ Neutral | — | — | [link](https://collider.com/best-epic-movies-film-history/) |
-| ![](https://www.google.com/s2/favicons?domain=promptnewsonline.com&sz=32) | **National Life Group** | Nigeria Takes the Coal Route As Enugu 660MW Project Breaks New Ground , By Adesanya Adejokun | 2026-12-03 | 🟡 Low | ⚪ Neutral | — | — | [link](https://promptnewsonline.com/nigeria-takes-the-coal-route-as-enugus-660mw-project-breaks-new-ground-by-adesanya-adejokun/) |
 | ![](https://www.google.com/s2/favicons?domain=openthemagazine.com&sz=32) | **Tokio Marine Group** | Why Warren Buffett Never Made His Big Bet in India : A Deep Dive | 2026-12-02 | 🟡 Low | ⚪ Neutral | — | — | [link](https://openthemagazine.com/business/warren-buffett-wanted-one-big-bet-in-india-why-didnt-he-make-it) |
-| ![](https://www.google.com/s2/favicons?domain=navarrepress.com&sz=32) | **Kemper Corporation** | HNWS issues precautionary boil water notice for part of Navarre | 2026-12-02 | 🟡 Low | ⚪ Neutral | — | — | [link](https://navarrepress.com/hnws-issues-precautionary-boil-water-notice-for-part-of-navarre/) |
-| ![](https://www.google.com/s2/favicons?domain=www.westernnebraskaobserver.com&sz=32) | **FARM BUREAU FINANCIAL SERVICES** | FFA helps put Thanksgiving dinner on 65 ! imball County tables | 2026-11-28 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.westernnebraskaobserver.com/article/1562,ffa-helps-put-thanksgiving-dinner-on-65-imball-county-tables) |
+| ![](https://www.google.com/s2/favicons?domain=www.business-standard.com&sz=32) | **REINSURANCE GROUP OF AMERICA** | Only 1 in 6 in Asia feel fully ready to pay for breakthrough treatment , as medicine outpaces financial protection | 2026-11-30 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.business-standard.com/content/press-releases-ani/only-1-in-6-in-asia-feel-fully-ready-to-pay-for-breakthrough-treatment-as-medicine-outpaces-financial-protection-126113000312_1.html) |
+| ![](https://www.google.com/s2/favicons?domain=247wallst.com&sz=32) | **JACKSON NATIONAL LIFE** | Jackson Financial ( JXN ) Stock Price , News & Analysis | 2026-11-27 | 🟡 Low | ⚪ Neutral | — | — | [link](https://247wallst.com/companies/jxn/) |
 | ![](https://www.google.com/s2/favicons?domain=www.claytodayonline.com&sz=32) | **MERCURY INSURANCE COMPANY** | Are you covered if a guest gets hurt at your Thanksgiving dinner ? | 2026-11-24 | 🟡 Low | ⚪ Neutral | — | — | [link](http://www.claytodayonline.com/premium/stacker/stories/are-you-covered-if-a-guest-gets-hurt-at-your-thanksgiving-dinner,223617) |
+| ![](https://www.google.com/s2/favicons?domain=www.fool.com&sz=32) | **Assurant** | Assurant : 3 Key Takeaways for Long - Term Investors | 2026-11-24 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.fool.com/earnings/takeaways/2026/11/23/assurant-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001) |
 
 ## Detail
-
-### AMERICAN FINANCIAL GROUP INC
-**Warren Buffett Mastered And Outlived The Age Of Fundamental Investing** — 2026-12-03 — 🔴 High — ⚪ Neutral
-
-
-
-_Trigger events:_ M&A  
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.zerohedge.com/markets/warren-buffett-mastered-and-outlived-age-fundamental-investing)
-
-### LINCOLN NATIONAL CORPORATION
-**USDA names Jacqueline Buchanan chief of U . S . Forest Service** — 2026-12-04 — 🟠 Medium — ⚪ Neutral
-
-
-
-_Trigger events:_ CxO Change  
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](http://www.wyomingnews.com/news/local_news/usda-names-jacqueline-buchanan-chief-of-u-s-forest-service/article_3b0c6999-55a4-4171-9198-71018d2c9c8f.html)
 
 ### ARTHUR J GALLAGHER & CO
 **Defensive stocks analysts like as the AI trade falters** — 2026-11-29 — 🟠 Medium — ⚪ Neutral
@@ -56,13 +34,31 @@ _Microsoft angle:_ Potential Azure AI opportunity — align outreach to this sig
 [Read →](https://www.cnbc.com/2026/11/29/ai-trade-defensive-stocks-analyst-picks.html)
 
 ### Hub International
-**Best airports in Australia 2026 : why these smaller hubs won | Camden Haven Courier** — 2026-12-04 — 🟡 Low — ⚪ Neutral
+**VinFuture 2026 honors four breakthroughs driving global prosperity** — 2026-12-06 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.camdencourier.com.au/story/9402891/best-airports-in-australia-2026-why-these-smaller-hubs-won/)
+[Read →](https://www.manilatimes.net/2026/12/06/business/%20/vinfuture-2026-honors-four-breakthroughs-driving-global-prosperity/2484391)
+
+### Genworth
+**He Will Choose a $129 , 575 - a - Year Nursing Home for His Wife Because It Feels Like Home . It Doesnt Take Medicaid , So When Their Savings Run Out , She Can Be Told to Leave** — 2026-12-05 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://247wallst.com/personal-finance/2026/12/05/he-will-choose-a-129575-a-year-nursing-home-for-his-wife-because-it-feels-like-home-it-doesnt-take-medicaid-so-when-their-savings-run-out-she-can-be-told-to-leave/)
+
+### STANDARD INSURANCE CO
+**Mudslides , rafts and 10 inches of rain : Thousand Oaks mayor discusses storm recovery** — 2026-12-04 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.knau.org/2026-12-03/mudslides-rafts-and-10-inches-of-rain-thousand-oaks-mayor-discusses-storm-recovery)
 
 ### aflac
 **Columbia police headquarters move nears completion as city weighs future of municipal court** — 2026-12-03 — 🟡 Low — ⚪ Neutral
@@ -73,33 +69,6 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 
 [Read →](https://www.wltx.com/article/news/local/columbia-police-headquarters-municipal-court/101-8b2e092f-1a45-436e-9978-2b2565da92da)
 
-### ASSURED PARTNERS
-**NPF takes delivery of field habitation units from UNOC , US Government - Blueprint Newspapers Limited** — 2026-12-03 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://blueprint.ng/npf-takes-delivery-of-field-habitation-units-from-unoc-us-government/)
-
-### Loews Corp
-**The 10 Best Epic Movies in Film History , Ranked** — 2026-12-03 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://collider.com/best-epic-movies-film-history/)
-
-### National Life Group
-**Nigeria Takes the Coal Route As Enugu 660MW Project Breaks New Ground , By Adesanya Adejokun** — 2026-12-03 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://promptnewsonline.com/nigeria-takes-the-coal-route-as-enugus-660mw-project-breaks-new-ground-by-adesanya-adejokun/)
-
 ### Tokio Marine Group
 **Why Warren Buffett Never Made His Big Bet in India : A Deep Dive** — 2026-12-02 — 🟡 Low — ⚪ Neutral
 
@@ -109,23 +78,23 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 
 [Read →](https://openthemagazine.com/business/warren-buffett-wanted-one-big-bet-in-india-why-didnt-he-make-it)
 
-### Kemper Corporation
-**HNWS issues precautionary boil water notice for part of Navarre** — 2026-12-02 — 🟡 Low — ⚪ Neutral
+### REINSURANCE GROUP OF AMERICA
+**Only 1 in 6 in Asia feel fully ready to pay for breakthrough treatment , as medicine outpaces financial protection** — 2026-11-30 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://navarrepress.com/hnws-issues-precautionary-boil-water-notice-for-part-of-navarre/)
+[Read →](https://www.business-standard.com/content/press-releases-ani/only-1-in-6-in-asia-feel-fully-ready-to-pay-for-breakthrough-treatment-as-medicine-outpaces-financial-protection-126113000312_1.html)
 
-### FARM BUREAU FINANCIAL SERVICES
-**FFA helps put Thanksgiving dinner on 65 ! imball County tables** — 2026-11-28 — 🟡 Low — ⚪ Neutral
+### JACKSON NATIONAL LIFE
+**Jackson Financial ( JXN ) Stock Price , News & Analysis** — 2026-11-27 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.westernnebraskaobserver.com/article/1562,ffa-helps-put-thanksgiving-dinner-on-65-imball-county-tables)
+[Read →](https://247wallst.com/companies/jxn/)
 
 ### MERCURY INSURANCE COMPANY
 **Are you covered if a guest gets hurt at your Thanksgiving dinner ?** — 2026-11-24 — 🟡 Low — ⚪ Neutral
@@ -136,9 +105,18 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 
 [Read →](http://www.claytodayonline.com/premium/stacker/stories/are-you-covered-if-a-guest-gets-hurt-at-your-thanksgiving-dinner,223617)
 
+### Assurant
+**Assurant : 3 Key Takeaways for Long - Term Investors** — 2026-11-24 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.fool.com/earnings/takeaways/2026/11/23/assurant-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001)
+
 ---
 
-<details><summary>Accounts with no material news this cycle (69)</summary>
+<details><summary>Accounts with no material news this cycle (71)</summary>
 
 - American National Insurance Co
 - Berkshire Hathaway Direct Insurance Company
@@ -156,7 +134,8 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - Guard Insurance
 - NSM Insurance Group
 - PROTECTIVE LIFE CORPORATION
-- Genworth
+- ASSURED PARTNERS
+- LINCOLN NATIONAL CORPORATION
 - TIH Insurance Holdings, LLC
 - Berkshire Hathaway Specialty Insurance Company
 - HARTFORD FIRE INSURANCE COMPANY
@@ -169,7 +148,6 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - USI INSURANCE
 - W R BERKLEY CORPORATION
 - Corebridge Financial
-- REINSURANCE GROUP OF AMERICA
 - Sedgwick Claims Management Services, Inc.
 - Stewart Title Guaranty Company
 - ASURION INSURANCE SERVICES INC
@@ -177,12 +155,10 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - MARKEL
 - AAA INSURANCE GROUP
 - Milliman USA
-- STANDARD INSURANCE CO
 - AMERICAN FAMILY CORPORATION
 - TRUSTMARK INSURANCE COMPANY
 - AEGON USA
 - AMTrust Financial Services INC
-- Assurant
 - COUNTRY FINANCIAL SERVICES INC
 - AXIS SPECIALTY US SERVICES INC
 - FM GLOBAL
@@ -190,13 +166,16 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - U N U M LIFE INSURANCE COMPANY
 - AAA AUTO CLUB INSURANCE ASSOCIATION
 - ACRISURE LLC
+- AMERICAN FINANCIAL GROUP INC
 - CINCINNATI INSURANCE COMPANIES
 - CNO Services, LLC
-- JACKSON NATIONAL LIFE
 - CUNA MUTUAL INSURANCE SOCIETY
 - Jewelers Mutual Insurance
+- Loews Corp
 - OLD REPUBLIC INTERNATIONAL
 - SENTRY INSURANCE A MUTUAL CO
+- FARM BUREAU FINANCIAL SERVICES
+- Kemper Corporation
 - LOCKTON INSURANCE AGENCY
 - SHELTER INSURANCE COMPANY
 - AMYNTA GROUP
@@ -208,9 +187,10 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - TRANSATLANTIC REINSURANCE
 - EQUITABLE
 - GUARDIAN LIFE INSURANCE CO
+- National Life Group
 - TRAVELERS PROPERTY & CASUALTY
 
 </details>
 
 ---
-_Auto-generated on December 04, 2026._
+_Auto-generated on December 10, 2026._

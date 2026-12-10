@@ -1,8 +1,8 @@
 # Latest News — Banking Strategic
 
-**Updated:** December 04, 2026  
+**Updated:** December 10, 2026  
 **Accounts tracked:** 15  
-**Accounts with news this cycle:** 3  
+**Accounts with news this cycle:** 4  
 
 ---
 
@@ -10,58 +10,69 @@
 
 | | Account | Headline | Date | Impact | Sentiment | Triggers | Solution plays | Link |
 |---|---|---|---|---|---|---|---|---|
-| ![](https://www.google.com/s2/favicons?domain=www.wnmufm.org&sz=32) | **Wells Fargo & Company** | AI agents can save you money but this is what you have to give up | 2026-12-04 | 🟠 Medium | 🟢 Positive | — | Azure AI | [link](https://www.wnmufm.org/2026-12-04/ai-agents-can-save-you-money-but-this-is-what-you-have-to-give-up) |
-| ![](https://www.google.com/s2/favicons?domain=www.aol.com&sz=32) | **US BANK** | Fed interest rate outlook set to test US stock market rebound | 2026-12-04 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.aol.com/articles/fed-interest-rate-outlook-set-100149000.html) |
-| ![](https://www.google.com/s2/favicons?domain=www.nationalmortgagenews.com&sz=32) | **FIDELITY NATIONAL FINANCIAL** | Title giants shrug off waiver as FHFA readies expansion | 2026-11-11 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.nationalmortgagenews.com/news/title-giants-shrug-off-waiver-as-fhfa-readies-expansion) |
+| ![](https://www.google.com/s2/favicons?domain=gfmag.com&sz=32) | **JPMORGAN CHASE** | EU Merger Rules Shift Power Toward Big Buyers | 2026-12-09 | 🔴 High | ⚪ Neutral | M&A | — | [link](https://gfmag.com/capital-raising-corporate-finance/eu-merger-rules-shift-power-toward-big-buyers/) |
+| ![](https://www.google.com/s2/favicons?domain=www.aol.com&sz=32) | **Capital One** | Casey ( CASY ) Q2 2027 Earnings Call Transcript | 2026-12-09 | 🔴 High | ⚪ Neutral | Earnings | — | [link](https://www.aol.com/articles/caseys-casy-q2-2027-earnings-222801000.html) |
+| ![](https://www.google.com/s2/favicons?domain=www.prnewswire.com&sz=32) | **FIS Global** | Third Coast Bank Names Liz Eber Chief Legal and Operating Officer | 2026-11-24 | 🟠 Medium | ⚪ Neutral | CxO Change, Regulatory | — | [link](https://www.prnewswire.com/news-releases/third-coast-bank-names-liz-eber-chief-legal-and-operating-officer-302949870.html) |
+| ![](https://www.google.com/s2/favicons?domain=www.texarkanagazette.com&sz=32) | **Citigroup** | Yemen Iran - backed Houthi rebels strike a second skyscraper in the Saudi capital | 2026-12-10 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.texarkanagazette.com/news/2026/dec/10/yemens-iran-backed-houthi-rebels-strike-a-second/) |
 
 ## Detail
 
-### Wells Fargo & Company
-**AI agents can save you money but this is what you have to give up** — 2026-12-04 — 🟠 Medium — 🟢 Positive
+### JPMORGAN CHASE
+**EU Merger Rules Shift Power Toward Big Buyers** — 2026-12-09 — 🔴 High — ⚪ Neutral
 
 
 
-_Solution plays:_ Azure AI  
-_Microsoft angle:_ Potential Azure AI opportunity — align outreach to this signal.
+_Trigger events:_ M&A  
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.wnmufm.org/2026-12-04/ai-agents-can-save-you-money-but-this-is-what-you-have-to-give-up)
+[Read →](https://gfmag.com/capital-raising-corporate-finance/eu-merger-rules-shift-power-toward-big-buyers/)
 
-### US BANK
-**Fed interest rate outlook set to test US stock market rebound** — 2026-12-04 — 🟡 Low — ⚪ Neutral
+### Capital One
+**Casey ( CASY ) Q2 2027 Earnings Call Transcript** — 2026-12-09 — 🔴 High — ⚪ Neutral
+
+
+
+_Trigger events:_ Earnings  
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.aol.com/articles/caseys-casy-q2-2027-earnings-222801000.html)
+
+### FIS Global
+**Third Coast Bank Names Liz Eber Chief Legal and Operating Officer** — 2026-11-24 — 🟠 Medium — ⚪ Neutral
+
+
+
+_Trigger events:_ CxO Change, Regulatory  
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.prnewswire.com/news-releases/third-coast-bank-names-liz-eber-chief-legal-and-operating-officer-302949870.html)
+
+### Citigroup
+**Yemen Iran - backed Houthi rebels strike a second skyscraper in the Saudi capital** — 2026-12-10 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.aol.com/articles/fed-interest-rate-outlook-set-100149000.html)
-
-### FIDELITY NATIONAL FINANCIAL
-**Title giants shrug off waiver as FHFA readies expansion** — 2026-11-11 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.nationalmortgagenews.com/news/title-giants-shrug-off-waiver-as-fhfa-readies-expansion)
+[Read →](https://www.texarkanagazette.com/news/2026/dec/10/yemens-iran-backed-houthi-rebels-strike-a-second/)
 
 ---
 
-<details><summary>Accounts with no material news this cycle (12)</summary>
+<details><summary>Accounts with no material news this cycle (11)</summary>
 
-- FIS Global
 - NAVY FEDERAL CREDIT UNION M
+- FIDELITY NATIONAL FINANCIAL
 - FISERV Inc
 - TRUIST FINANCIAL
+- Wells Fargo & Company
+- US BANK
 - STATE STREET BOSTON CORPORATION
 - Dayforce US, Inc
 - BNY Mellon
-- JPMORGAN CHASE
 - P N C FINANCIAL CORP
-- Citigroup
-- Capital One
 - Bank of America
 
 </details>
 
 ---
-_Auto-generated on December 04, 2026._
+_Auto-generated on December 10, 2026._

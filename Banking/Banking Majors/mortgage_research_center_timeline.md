@@ -1,7 +1,7 @@
 # MORTGAGE RESEARCH CENTER — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 04, 2026.
+Rolling history of tracked news (last 90 days). Updated December 10, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
-| 2026-09-09 | Current ARM mortgage rates report for Sept . 9 , 2026 | 🟡 Low | ⚪ Neutral | [link](https://fortune.com/article/current-arm-mortgage-rates-09-09-2026/) |
+| — | _No tracked news in the current window._ | — | — | — |

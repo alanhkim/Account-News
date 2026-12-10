@@ -1,8 +1,8 @@
 # Latest News — Banking Majors
 
-**Updated:** December 04, 2026  
+**Updated:** December 10, 2026  
 **Accounts tracked:** 91  
-**Accounts with news this cycle:** 10  
+**Accounts with news this cycle:** 12  
 
 ---
 
@@ -10,28 +10,20 @@
 
 | | Account | Headline | Date | Impact | Sentiment | Triggers | Solution plays | Link |
 |---|---|---|---|---|---|---|---|---|
-| ![](https://www.google.com/s2/favicons?domain=www.australiannews.net&sz=32) | **Datasite** | Ansarada Partners with Grata Intelligence to Accelerate Due Diligence and Deal Execution | 2026-11-25 | 🔴 High | 🔴 Negative | M&A, Product Launch | — | [link](http://www.australiannews.net/news/279452806/ansarada-partners-with-grata-intelligence-to-accelerate-due-diligence-and-deal-execution) |
 | ![](https://www.google.com/s2/favicons?domain=www.aol.com&sz=32) | **Texas Capital Bank** | DoubleDown ( DDI ) Q3 2026 Earnings Call Transcript | 2026-11-12 | 🔴 High | ⚪ Neutral | Earnings | — | [link](https://www.aol.com/articles/doubledown-ddi-q3-2026-earnings-022856000.html) |
-| ![](https://www.google.com/s2/favicons?domain=ianslive.in&sz=32) | **RAPID ADVANCE LLC** | Ro Khanna says US Congress must regulate , tax AI to protect jobs from America - China race | 2026-12-04 | 🟠 Medium | ⚪ Neutral | — | Azure AI | [link](https://ianslive.in/khanna-says-congress-must-regulate-and-tax-ai-to-protect-jobs-from-us-china-race--20261204074503) |
-| ![](https://www.google.com/s2/favicons?domain=www.sun-sentinel.com&sz=32) | **GREEN DOT CORPORATION** | Can Hurricanes slow down Wake Forest high - powered offense ? | 2026-12-01 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.sun-sentinel.com/2026/12/01/um-wake-defense/) |
-| ![](https://www.google.com/s2/favicons?domain=www.kmbc.com&sz=32) | **ARVEST BANK GROUP** | 1 person dies in rollover crash in Independence on Friday | 2026-11-28 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.kmbc.com/article/independence-deadly-crash-jeep-rollover-noland-road/74552241) |
-| ![](https://www.google.com/s2/favicons?domain=newstodaynet.com&sz=32) | **REGIONS FINANCIAL CORPORATION** | Vijay meets alliance leaders ,   assures action on key issues - News Today | 2026-11-24 | 🟡 Low | ⚪ Neutral | — | — | [link](https://newstodaynet.com/2026/11/24/vijay-meets-alliance-leaders-assures-action-on-key-issues/) |
-| ![](https://www.google.com/s2/favicons?domain=www.idahopress.com&sz=32) | **ZIONS BANK CORPORATION** | Town Talk \| Life \| idahopress . com | 2026-11-21 | 🟡 Low | ⚪ Neutral | — | — | [link](http://www.idahopress.com/community/life/town-talk/article_01ce6a6d-94f3-44d1-a972-951fd9827523.html) |
+| ![](https://www.google.com/s2/favicons?domain=www.investmentnews.com&sz=32) | **Advisor360** | AI a  reckoning  for wealth management : Advisor360 CEO Milind Mehere | 2026-11-25 | 🟠 Medium | ⚪ Neutral | CxO Change | Azure AI | [link](https://www.investmentnews.com/goria/technology/ai-a-reckoning-for-wealth-management-advisor360-ceo/269162) |
+| ![](https://www.google.com/s2/favicons?domain=openthemagazine.com&sz=32) | **HILLTOP HOLDINGS** | Karthigai Deepam Controversy : Ram Madhav Slams Vijay Government for Ignoring Supreme Court Order | 2026-12-09 | 🟠 Medium | ⚪ Neutral | — | Azure AI | [link](https://openthemagazine.com/politics/karthigai-deepam-row-ram-madhav-accuses-vijay-government-of-defying-supreme-court-order) |
+| ![](https://www.google.com/s2/favicons?domain=www.northernnews.ca&sz=32) | **Insurity** | FFVA Mutual Named Automation Champion at Insurity 2026 Excellence in AI & Insurance Awards Ceremony | 2026-11-19 | 🟠 Medium | ⚪ Neutral | — | Azure AI | [link](https://www.northernnews.ca/press-releases/business-wire/ffva-mutual-named-automation-champion-at-insuritys-2026-excellence-in-ai-insurance-awards-ceremony/) |
+| ![](https://www.google.com/s2/favicons?domain=www.tomshardware.com&sz=32) | **Bloomberg LP** | ASML warns of  unintended consequence if US passes tighter export controls Dutch officials vow  whatever it take to kill US - proposed DUV and servicing bans | 2026-12-09 | 🟡 Low | 🔴 Negative | — | — | [link](https://www.tomshardware.com/tech-industry/policy/asml-warns-of-unintended-consequences-if-us-passes-tighter-export-controls-proposed-rules-threaten-16-percent-of-companys-revenue-from-china) |
+| ![](https://www.google.com/s2/favicons?domain=www.1011now.com&sz=32) | **PINNACLE BANK** | Nebraska volleyball players join Jonas Brothers on  Hey Jonas ! podcast | 2026-12-09 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.1011now.com/2026/12/09/nebraska-volleyball-players-join-jonas-brothers-hey-jonas-podcast/) |
+| ![](https://www.google.com/s2/favicons?domain=www.mpamag.com&sz=32) | **NATIONSTAR MORTGAGE** | Homeowner sues Mr . Cooper over two ignored loan modifications | 2026-12-01 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.mpamag.com/us/mortgage-industry/market-updates/homeowner-sues-mr-cooper-over-two-ignored-loan-modifications/599472) |
+| ![](https://www.google.com/s2/favicons?domain=msbusiness.com&sz=32) | **HUNTINGTON BANCSHARES INC** | Huntington Investing in Tupelo Operations to Renovate Centers | 2026-11-30 | 🟡 Low | ⚪ Neutral | — | — | [link](http://msbusiness.com/huntington-investing-in-tupelo-operations-to-renovate-centers/) |
+| ![](https://www.google.com/s2/favicons?domain=www.pinstripealley.com&sz=32) | **loanDepot** | Yankees an unlikely match for NPB starting pitcher Hiromi Itoh | 2026-11-24 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.pinstripealley.com/yankees-roster/215329/yankees-free-agent-target-hiromi-itoh-rumors-npb-starting-pitcher-rotation-kaima-taira) |
+| ![](https://www.google.com/s2/favicons?domain=www.prokerala.com&sz=32) | **Jack Henry & Associates Inc.** | Sam Harper confirmed to debut in Australia T20I series opener against England | 2026-11-20 | 🟡 Low | 🟢 Positive | — | — | [link](https://www.prokerala.com/news/articles/a1838886.html) |
+| ![](https://www.google.com/s2/favicons?domain=keyt.com&sz=32) | **ALLY FINANCIAL** | Traveling for the holidays ? Here how to save | 2026-11-11 | 🟡 Low | ⚪ Neutral | — | — | [link](https://keyt.com/lifestyle/travel/stacker-travel/2026/11/10/traveling-for-the-holidays-heres-how-to-save/) |
 | ![](https://www.google.com/s2/favicons?domain=www.housingwire.com&sz=32) | **Movement Mortgage** | NRMLA speakers outline reverse mortgage sales strategies | 2026-11-11 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.housingwire.com/articles/nrmla-reverse-mortgage-strategies-2026/) |
-| ![](https://www.google.com/s2/favicons?domain=www.aol.co.uk&sz=32) | **APPLIED SYSTEMS INC** | Beef industry quietly squashes part of its own science curriculum after ranchers protest | 2026-11-08 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.aol.co.uk/articles/beef-industry-quietly-squashes-part-150043000.html) |
-| ![](https://www.google.com/s2/favicons?domain=www.wokv.com&sz=32) | **VYSTAR CREDIT UNION** | Woman recounts fear of man who stole from her - and residents of several senior living facilities | 2026-11-06 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.wokv.com/news/local/woman-recounts-fear-man-who-stole-her-residents-several-senior-living-facilities/34AI3ATP6FGZTL633R4ZJYJJZI/) |
 
 ## Detail
-
-### Datasite
-**Ansarada Partners with Grata Intelligence to Accelerate Due Diligence and Deal Execution** — 2026-11-25 — 🔴 High — 🔴 Negative
-
-
-
-_Trigger events:_ M&A, Product Launch  
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](http://www.australiannews.net/news/279452806/ansarada-partners-with-grata-intelligence-to-accelerate-due-diligence-and-deal-execution)
 
 ### Texas Capital Bank
 **DoubleDown ( DDI ) Q3 2026 Earnings Call Transcript** — 2026-11-12 — 🔴 High — ⚪ Neutral
@@ -43,51 +35,99 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 
 [Read →](https://www.aol.com/articles/doubledown-ddi-q3-2026-earnings-022856000.html)
 
-### RAPID ADVANCE LLC
-**Ro Khanna says US Congress must regulate , tax AI to protect jobs from America - China race** — 2026-12-04 — 🟠 Medium — ⚪ Neutral
+### Advisor360
+**AI a  reckoning  for wealth management : Advisor360 CEO Milind Mehere** — 2026-11-25 — 🟠 Medium — ⚪ Neutral
+
+
+
+_Trigger events:_ CxO Change  
+_Solution plays:_ Azure AI  
+_Microsoft angle:_ Potential Azure AI opportunity — align outreach to this signal.
+
+[Read →](https://www.investmentnews.com/goria/technology/ai-a-reckoning-for-wealth-management-advisor360-ceo/269162)
+
+### HILLTOP HOLDINGS
+**Karthigai Deepam Controversy : Ram Madhav Slams Vijay Government for Ignoring Supreme Court Order** — 2026-12-09 — 🟠 Medium — ⚪ Neutral
 
 
 
 _Solution plays:_ Azure AI  
 _Microsoft angle:_ Potential Azure AI opportunity — align outreach to this signal.
 
-[Read →](https://ianslive.in/khanna-says-congress-must-regulate-and-tax-ai-to-protect-jobs-from-us-china-race--20261204074503)
+[Read →](https://openthemagazine.com/politics/karthigai-deepam-row-ram-madhav-accuses-vijay-government-of-defying-supreme-court-order)
 
-### GREEN DOT CORPORATION
-**Can Hurricanes slow down Wake Forest high - powered offense ?** — 2026-12-01 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.sun-sentinel.com/2026/12/01/um-wake-defense/)
-
-### ARVEST BANK GROUP
-**1 person dies in rollover crash in Independence on Friday** — 2026-11-28 — 🟡 Low — ⚪ Neutral
+### Insurity
+**FFVA Mutual Named Automation Champion at Insurity 2026 Excellence in AI & Insurance Awards Ceremony** — 2026-11-19 — 🟠 Medium — ⚪ Neutral
 
 
 
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+_Solution plays:_ Azure AI  
+_Microsoft angle:_ Potential Azure AI opportunity — align outreach to this signal.
 
-[Read →](https://www.kmbc.com/article/independence-deadly-crash-jeep-rollover-noland-road/74552241)
+[Read →](https://www.northernnews.ca/press-releases/business-wire/ffva-mutual-named-automation-champion-at-insuritys-2026-excellence-in-ai-insurance-awards-ceremony/)
 
-### REGIONS FINANCIAL CORPORATION
-**Vijay meets alliance leaders ,   assures action on key issues - News Today** — 2026-11-24 — 🟡 Low — ⚪ Neutral
+### Bloomberg LP
+**ASML warns of  unintended consequence if US passes tighter export controls Dutch officials vow  whatever it take to kill US - proposed DUV and servicing bans** — 2026-12-09 — 🟡 Low — 🔴 Negative
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://newstodaynet.com/2026/11/24/vijay-meets-alliance-leaders-assures-action-on-key-issues/)
+[Read →](https://www.tomshardware.com/tech-industry/policy/asml-warns-of-unintended-consequences-if-us-passes-tighter-export-controls-proposed-rules-threaten-16-percent-of-companys-revenue-from-china)
 
-### ZIONS BANK CORPORATION
-**Town Talk | Life | idahopress . com** — 2026-11-21 — 🟡 Low — ⚪ Neutral
+### PINNACLE BANK
+**Nebraska volleyball players join Jonas Brothers on  Hey Jonas ! podcast** — 2026-12-09 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](http://www.idahopress.com/community/life/town-talk/article_01ce6a6d-94f3-44d1-a972-951fd9827523.html)
+[Read →](https://www.1011now.com/2026/12/09/nebraska-volleyball-players-join-jonas-brothers-hey-jonas-podcast/)
+
+### NATIONSTAR MORTGAGE
+**Homeowner sues Mr . Cooper over two ignored loan modifications** — 2026-12-01 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.mpamag.com/us/mortgage-industry/market-updates/homeowner-sues-mr-cooper-over-two-ignored-loan-modifications/599472)
+
+### HUNTINGTON BANCSHARES INC
+**Huntington Investing in Tupelo Operations to Renovate Centers** — 2026-11-30 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](http://msbusiness.com/huntington-investing-in-tupelo-operations-to-renovate-centers/)
+
+### loanDepot
+**Yankees an unlikely match for NPB starting pitcher Hiromi Itoh** — 2026-11-24 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.pinstripealley.com/yankees-roster/215329/yankees-free-agent-target-hiromi-itoh-rumors-npb-starting-pitcher-rotation-kaima-taira)
+
+### Jack Henry & Associates Inc.
+**Sam Harper confirmed to debut in Australia T20I series opener against England** — 2026-11-20 — 🟡 Low — 🟢 Positive
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.prokerala.com/news/articles/a1838886.html)
+
+### ALLY FINANCIAL
+**Traveling for the holidays ? Here how to save** — 2026-11-11 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://keyt.com/lifestyle/travel/stacker-travel/2026/11/10/traveling-for-the-holidays-heres-how-to-save/)
 
 ### Movement Mortgage
 **NRMLA speakers outline reverse mortgage sales strategies** — 2026-11-11 — 🟡 Low — ⚪ Neutral
@@ -98,39 +138,21 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 
 [Read →](https://www.housingwire.com/articles/nrmla-reverse-mortgage-strategies-2026/)
 
-### APPLIED SYSTEMS INC
-**Beef industry quietly squashes part of its own science curriculum after ranchers protest** — 2026-11-08 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.aol.co.uk/articles/beef-industry-quietly-squashes-part-150043000.html)
-
-### VYSTAR CREDIT UNION
-**Woman recounts fear of man who stole from her - and residents of several senior living facilities** — 2026-11-06 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.wokv.com/news/local/woman-recounts-fear-man-who-stole-her-residents-several-senior-living-facilities/34AI3ATP6FGZTL633R4ZJYJJZI/)
-
 ---
 
-<details><summary>Accounts with no material news this cycle (81)</summary>
+<details><summary>Accounts with no material news this cycle (79)</summary>
 
+- REGIONS FINANCIAL CORPORATION
 - REPUBLIC FINANCE
 - Simmons First National Bank Corporation
-- Advisor360
 - defi Auto, LLC
 - Global Payments
+- RAPID ADVANCE LLC
 - Sagent M&C, LLC
 - Versana LLC
-- Bloomberg LP
-- Insurity
+- APPLIED SYSTEMS INC
+- Datasite
 - Q2 Software
-- ALLY FINANCIAL
 - BAYVIEW FINANCIAL
 - Eastdil Secured, L.L.C.
 - FNB CORPORATION
@@ -147,14 +169,11 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - Caliber Funding LLC
 - FHLB OF DALLAS
 - FROST NATIONAL BANK
-- HILLTOP HOLDINGS
-- NATIONSTAR MORTGAGE
 - WOODFOREST NATIONAL BANK
 - CARRINGTON MORTGAGE SERVICE
 - EAST WEST BANCORP INC
 - Midland Credit Management
 - MORTGAGE RESEARCH CENTER
-- PINNACLE BANK
 - UNITED MISSOURI BANCSHARES INC
 - WESTERN UNION
 - BCU
@@ -163,6 +182,8 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - Old National Bancorp
 - TRANS UNION CORPORATION
 - Wintrust Financial Corporation
+- ZIONS BANK CORPORATION
+- ARVEST BANK GROUP
 - Co-op Financial Services
 - EXETER FINANCE CORP
 - COMERICA INC
@@ -180,21 +201,20 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - Edfinancial Services
 - FIFTH THIRD BANCORP
 - FIRST HORIZON BANK
-- HUNTINGTON BANCSHARES INC
 - KeyCorp
 - Boeing Employees Credit Union
 - Columbia Banking System, Inc.
 - CU DIRECT LENDING (CUDL Technology Center)
 - FIRST TECHNOLOGY CREDIT UNION
 - HEALTHEQUITY INC
-- loanDepot
 - DUCK CREEK TECHNOLOGIES INC
 - Elevate Credit
 - FACTSET RESEARCH SYSTEMS
-- Jack Henry & Associates Inc.
+- GREEN DOT CORPORATION
 - FANNIE MAE
 - FIRST CITIZENS BANK & TRUST COMPANY
 - LENDINGTREE.COM
+- VYSTAR CREDIT UNION
 - CENLAR FSB INC
 - CITIZENS FINANCIAL GROUP
 - COMENITY SERVICES LLC
@@ -205,4 +225,4 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 </details>
 
 ---
-_Auto-generated on December 04, 2026._
+_Auto-generated on December 10, 2026._

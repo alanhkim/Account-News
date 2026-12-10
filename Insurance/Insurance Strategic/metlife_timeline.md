@@ -1,9 +1,10 @@
 # Metlife — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 04, 2026.
+Rolling history of tracked news (last 90 days). Updated December 10, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-10 | ðŸ  ¥ MDY Announces Massive Siyum HaShas At UBS Arena One Week After Agudahâ€™s Siyum At MetLife Stadium – The Yeshiva World | 🟡 Low | ⚪ Neutral | [link](https://www.theyeshivaworld.com/news/general/2635039/%F0%9F%94%A5-mdy-announces-massive-siyum-hashas-at-ubs-arena-one-week-after-agudahs-siyum-at-metlife-stadium.html) |
 | 2026-12-04 | Jets News Roundup for December 3 , 2026 | 🟡 Low | 🟢 Positive | [link](https://www.jetnation.com/2026/12/03/jets-news-roundup-december-3-2026/) |
 | 2026-12-03 | Jets Bye Week : Five Games Left to Build on Two Straight Wins | 🟡 Low | ⚪ Neutral | [link](https://www.jetnation.com/2026/12/02/jets-bye-week-remaining-schedule-2026/) |
 | 2026-12-02 | Govt Mule Two - Night Stand At Capitol Theatre December 28 - 29 | 🟡 Low | ⚪ Neutral | [link](https://i95rock.com/ixp/79/p/govt-mule-capitol-theatre-2026/) |

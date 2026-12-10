@@ -1,7 +1,7 @@
 # State Employees Credit Union — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 04, 2026.
+Rolling history of tracked news (last 90 days). Updated December 10, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
-| 2026-09-09 | LCT Launches New CUSO with One Washington Financial , AKUVO Jay Mossman and SWBC to Bring Compliance Solutions to Credit Unions | 🟠 Medium | ⚪ Neutral | [link](https://www.aol.com/articles/lct-launches-cuso-one-washington-110000000.html) |
+| — | _No tracked news in the current window._ | — | — | — |

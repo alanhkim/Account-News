@@ -1,22 +1,22 @@
 {
-  "generated": "2026-12-04",
-  "generated_human": "December 04, 2026",
+  "generated": "2026-12-10",
+  "generated_human": "December 10, 2026",
   "counts": {
     "accounts_total": 284,
-    "with_news": 4,
+    "with_news": 5,
     "high": 0
   },
   "verticals": [
     {
       "top": "Banking",
       "sub": "Banking Majors",
-      "count": 1,
+      "count": 3,
       "items": [
         {
-          "account": "RAPID ADVANCE LLC",
-          "title": "Ro Khanna says US Congress must regulate , tax AI to protect jobs from America - China race",
-          "url": "https://ianslive.in/khanna-says-congress-must-regulate-and-tax-ai-to-protect-jobs-from-us-china-race--20261204074503",
-          "date": "2026-12-04",
+          "account": "HILLTOP HOLDINGS",
+          "title": "Karthigai Deepam Controversy : Ram Madhav Slams Vijay Government for Ignoring Supreme Court Order",
+          "url": "https://openthemagazine.com/politics/karthigai-deepam-row-ram-madhav-accuses-vijay-government-of-defying-supreme-court-order",
+          "date": "2026-12-09",
           "level": "Medium",
           "summary": "",
           "impact": "Potential Azure AI opportunity — align outreach to this signal.",
@@ -25,21 +25,32 @@
           ],
           "triggers": [],
           "sentiment": "Neutral",
-          "image": "https://d2lnbwhcsmj8tp.cloudfront.net/ianslive_watermark/KHANNA.png",
-          "favicon": "https://www.google.com/s2/favicons?domain=ianslive.in&sz=32"
-        }
-      ]
-    },
-    {
-      "top": "Banking",
-      "sub": "Banking Strategic",
-      "count": 1,
-      "items": [
+          "image": "https://media.openthemagazine.com/openthemagazine/2025-12-19/gjq0dli8/Stalin1.jpg?&ar=40:21&auto=format,compress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+          "favicon": "https://www.google.com/s2/favicons?domain=openthemagazine.com&sz=32"
+        },
         {
-          "account": "Wells Fargo & Company",
-          "title": "AI agents can save you money but this is what you have to give up",
-          "url": "https://www.wnmufm.org/2026-12-04/ai-agents-can-save-you-money-but-this-is-what-you-have-to-give-up",
-          "date": "2026-12-04",
+          "account": "Advisor360",
+          "title": "AI a  reckoning  for wealth management : Advisor360 CEO Milind Mehere",
+          "url": "https://www.investmentnews.com/goria/technology/ai-a-reckoning-for-wealth-management-advisor360-ceo/269162",
+          "date": "2026-11-25",
+          "level": "Medium",
+          "summary": "",
+          "impact": "Potential Azure AI opportunity — align outreach to this signal.",
+          "plays": [
+            "Azure AI"
+          ],
+          "triggers": [
+            "CxO Change"
+          ],
+          "sentiment": "Neutral",
+          "image": "https://cdn-res.keymedia.com/cms/images/in/jame_639311517062239795.png",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.investmentnews.com&sz=32"
+        },
+        {
+          "account": "Insurity",
+          "title": "FFVA Mutual Named Automation Champion at Insurity 2026 Excellence in AI & Insurance Awards Ceremony",
+          "url": "https://www.northernnews.ca/press-releases/business-wire/ffva-mutual-named-automation-champion-at-insuritys-2026-excellence-in-ai-insurance-awards-ceremony/",
+          "date": "2026-11-19",
           "level": "Medium",
           "summary": "",
           "impact": "Potential Azure AI opportunity — align outreach to this signal.",
@@ -47,11 +58,17 @@
             "Azure AI"
           ],
           "triggers": [],
-          "sentiment": "Positive",
-          "image": "https://npr-production-npr.s3.us-east-1.amazonaws.com/brightspot/59/9a/d7625ce346948e93faa9d57262b0/bob-lindsey.jpg",
-          "favicon": "https://www.google.com/s2/favicons?domain=www.wnmufm.org&sz=32"
+          "sentiment": "Neutral",
+          "image": "https://cts.businesswire.com/ct/CT?id=bwnews&sty=20261119955478r1&sid=cnpm5&distro=ftp",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.northernnews.ca&sz=32"
         }
       ]
+    },
+    {
+      "top": "Banking",
+      "sub": "Banking Strategic",
+      "count": 0,
+      "items": []
     },
     {
       "top": "Capital Market",
