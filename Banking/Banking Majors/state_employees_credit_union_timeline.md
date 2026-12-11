@@ -1,6 +1,6 @@
 # State Employees Credit Union — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 10, 2026.
+Rolling history of tracked news (last 90 days). Updated December 11, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|

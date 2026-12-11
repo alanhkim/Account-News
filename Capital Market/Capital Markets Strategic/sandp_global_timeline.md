@@ -1,9 +1,10 @@
 # S&P Global — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 10, 2026.
+Rolling history of tracked news (last 90 days). Updated December 11, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-10 | 2 Growth Stocks to Buy Before They Soar in 2027 Thanks to This $1 . 5 Trillion Opportunity | 🟡 Low | 🟢 Positive | [link](https://www.aol.com/articles/2-growth-stocks-buy-soar-143501000.html) |
 | 2026-12-02 | The trillion - dollar man and Nvidia succession void | 🟡 Low | ⚪ Neutral | [link](https://www.businesstimes.com.sg/opinion-features/trillion-dollar-man-and-nvidias-succession-void) |
 | 2026-11-20 | CORSIA EEU Volume on Xpansiv CBL and IATA ACE Surpasses 1 . 5 Million Tonnes \ | Empower Stories \ | Build Authority | 🟡 Low | ⚪ Neutral | [link](https://econews.com.au/corsia-eeu-volume-on-xpansiv-cbl-and-iata-ace-surpasses-1-5-million-tonnes/) |
 | 2026-11-15 | The world is facing a new credit crunch | 🟡 Low | ⚪ Neutral | [link](https://www.aol.com/articles/world-facing-credit-crunch-060000000.html) |

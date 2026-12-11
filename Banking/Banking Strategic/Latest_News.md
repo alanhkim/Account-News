@@ -1,8 +1,8 @@
 # Latest News — Banking Strategic
 
-**Updated:** December 10, 2026  
+**Updated:** December 11, 2026  
 **Accounts tracked:** 15  
-**Accounts with news this cycle:** 4  
+**Accounts with news this cycle:** 3  
 
 ---
 
@@ -10,32 +10,11 @@
 
 | | Account | Headline | Date | Impact | Sentiment | Triggers | Solution plays | Link |
 |---|---|---|---|---|---|---|---|---|
-| ![](https://www.google.com/s2/favicons?domain=gfmag.com&sz=32) | **JPMORGAN CHASE** | EU Merger Rules Shift Power Toward Big Buyers | 2026-12-09 | 🔴 High | ⚪ Neutral | M&A | — | [link](https://gfmag.com/capital-raising-corporate-finance/eu-merger-rules-shift-power-toward-big-buyers/) |
-| ![](https://www.google.com/s2/favicons?domain=www.aol.com&sz=32) | **Capital One** | Casey ( CASY ) Q2 2027 Earnings Call Transcript | 2026-12-09 | 🔴 High | ⚪ Neutral | Earnings | — | [link](https://www.aol.com/articles/caseys-casy-q2-2027-earnings-222801000.html) |
 | ![](https://www.google.com/s2/favicons?domain=www.prnewswire.com&sz=32) | **FIS Global** | Third Coast Bank Names Liz Eber Chief Legal and Operating Officer | 2026-11-24 | 🟠 Medium | ⚪ Neutral | CxO Change, Regulatory | — | [link](https://www.prnewswire.com/news-releases/third-coast-bank-names-liz-eber-chief-legal-and-operating-officer-302949870.html) |
-| ![](https://www.google.com/s2/favicons?domain=www.texarkanagazette.com&sz=32) | **Citigroup** | Yemen Iran - backed Houthi rebels strike a second skyscraper in the Saudi capital | 2026-12-10 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.texarkanagazette.com/news/2026/dec/10/yemens-iran-backed-houthi-rebels-strike-a-second/) |
+| ![](https://www.google.com/s2/favicons?domain=www.aol.com&sz=32) | **Wells Fargo & Company** | A 60 - Year - Old Who Bought 1 , 000 Broadcom Shares at $63 Just Watched Citi Name It Its Top Compute Chip Pick for 2027 . Here How Much His Gain Has Grown | 2026-12-10 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.aol.com/articles/60-old-bought-1-000-141039000.html) |
+| ![](https://www.google.com/s2/favicons?domain=www.post-gazette.com&sz=32) | **BNY Mellon** | Brandon McGinley : Pittsburgh should plan for a future without the BNY Mellon Center | 2026-11-29 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.post-gazette.com/pittsburgh/mcginley-downtown-bny-mellon-center-FMIYGPE5PVFZHHICZQFRDYDV3U/) |
 
 ## Detail
-
-### JPMORGAN CHASE
-**EU Merger Rules Shift Power Toward Big Buyers** — 2026-12-09 — 🔴 High — ⚪ Neutral
-
-
-
-_Trigger events:_ M&A  
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://gfmag.com/capital-raising-corporate-finance/eu-merger-rules-shift-power-toward-big-buyers/)
-
-### Capital One
-**Casey ( CASY ) Q2 2027 Earnings Call Transcript** — 2026-12-09 — 🔴 High — ⚪ Neutral
-
-
-
-_Trigger events:_ Earnings  
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.aol.com/articles/caseys-casy-q2-2027-earnings-222801000.html)
 
 ### FIS Global
 **Third Coast Bank Names Liz Eber Chief Legal and Operating Officer** — 2026-11-24 — 🟠 Medium — ⚪ Neutral
@@ -47,32 +26,42 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 
 [Read →](https://www.prnewswire.com/news-releases/third-coast-bank-names-liz-eber-chief-legal-and-operating-officer-302949870.html)
 
-### Citigroup
-**Yemen Iran - backed Houthi rebels strike a second skyscraper in the Saudi capital** — 2026-12-10 — 🟡 Low — ⚪ Neutral
+### Wells Fargo & Company
+**A 60 - Year - Old Who Bought 1 , 000 Broadcom Shares at $63 Just Watched Citi Name It Its Top Compute Chip Pick for 2027 . Here How Much His Gain Has Grown** — 2026-12-10 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.texarkanagazette.com/news/2026/dec/10/yemens-iran-backed-houthi-rebels-strike-a-second/)
+[Read →](https://www.aol.com/articles/60-old-bought-1-000-141039000.html)
+
+### BNY Mellon
+**Brandon McGinley : Pittsburgh should plan for a future without the BNY Mellon Center** — 2026-11-29 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.post-gazette.com/pittsburgh/mcginley-downtown-bny-mellon-center-FMIYGPE5PVFZHHICZQFRDYDV3U/)
 
 ---
 
-<details><summary>Accounts with no material news this cycle (11)</summary>
+<details><summary>Accounts with no material news this cycle (12)</summary>
 
 - NAVY FEDERAL CREDIT UNION M
 - FIDELITY NATIONAL FINANCIAL
 - FISERV Inc
 - TRUIST FINANCIAL
-- Wells Fargo & Company
 - US BANK
 - STATE STREET BOSTON CORPORATION
 - Dayforce US, Inc
-- BNY Mellon
+- JPMORGAN CHASE
 - P N C FINANCIAL CORP
+- Citigroup
+- Capital One
 - Bank of America
 
 </details>
 
 ---
-_Auto-generated on December 10, 2026._
+_Auto-generated on December 11, 2026._

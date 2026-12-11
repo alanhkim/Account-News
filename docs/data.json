@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10",
-  "generated_human": "December 10, 2026",
+  "generated": "2026-12-11",
+  "generated_human": "December 11, 2026",
   "counts": {
     "accounts_total": 284,
     "with_news": 5,
@@ -10,8 +10,24 @@
     {
       "top": "Banking",
       "sub": "Banking Majors",
-      "count": 3,
+      "count": 4,
       "items": [
+        {
+          "account": "Bloomberg LP",
+          "title": "Amazon confirms a bunch of mobile AI devices are coming next year , and it looking at glasses , too .",
+          "url": "https://www.digitaltrends.com/computing/amazon-alexa-mobile-ai-devices-2027/",
+          "date": "2026-12-10",
+          "level": "Medium",
+          "summary": "",
+          "impact": "Potential Azure AI opportunity — align outreach to this signal.",
+          "plays": [
+            "Azure AI"
+          ],
+          "triggers": [],
+          "sentiment": "Neutral",
+          "image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2023/12/amazon-echo-frames-charger-1.jpg",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.digitaltrends.com&sz=32"
+        },
         {
           "account": "HILLTOP HOLDINGS",
           "title": "Karthigai Deepam Controversy : Ram Madhav Slams Vijay Government for Ignoring Supreme Court Order",
@@ -27,6 +43,22 @@
           "sentiment": "Neutral",
           "image": "https://media.openthemagazine.com/openthemagazine/2025-12-19/gjq0dli8/Stalin1.jpg?&ar=40:21&auto=format,compress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
           "favicon": "https://www.google.com/s2/favicons?domain=openthemagazine.com&sz=32"
+        },
+        {
+          "account": "RAPID ADVANCE LLC",
+          "title": "Ro Khanna says US Congress must regulate , tax AI to protect jobs from America - China race",
+          "url": "https://ianslive.in/khanna-says-congress-must-regulate-and-tax-ai-to-protect-jobs-from-us-china-race--20261204074503",
+          "date": "2026-12-04",
+          "level": "Medium",
+          "summary": "",
+          "impact": "Potential Azure AI opportunity — align outreach to this signal.",
+          "plays": [
+            "Azure AI"
+          ],
+          "triggers": [],
+          "sentiment": "Neutral",
+          "image": "https://d2lnbwhcsmj8tp.cloudfront.net/ianslive_watermark/KHANNA.png",
+          "favicon": "https://www.google.com/s2/favicons?domain=ianslive.in&sz=32"
         },
         {
           "account": "Advisor360",
@@ -45,22 +77,6 @@
           "sentiment": "Neutral",
           "image": "https://cdn-res.keymedia.com/cms/images/in/jame_639311517062239795.png",
           "favicon": "https://www.google.com/s2/favicons?domain=www.investmentnews.com&sz=32"
-        },
-        {
-          "account": "Insurity",
-          "title": "FFVA Mutual Named Automation Champion at Insurity 2026 Excellence in AI & Insurance Awards Ceremony",
-          "url": "https://www.northernnews.ca/press-releases/business-wire/ffva-mutual-named-automation-champion-at-insuritys-2026-excellence-in-ai-insurance-awards-ceremony/",
-          "date": "2026-11-19",
-          "level": "Medium",
-          "summary": "",
-          "impact": "Potential Azure AI opportunity — align outreach to this signal.",
-          "plays": [
-            "Azure AI"
-          ],
-          "triggers": [],
-          "sentiment": "Neutral",
-          "image": "https://cts.businesswire.com/ct/CT?id=bwnews&sty=20261119955478r1&sid=cnpm5&distro=ftp",
-          "favicon": "https://www.google.com/s2/favicons?domain=www.northernnews.ca&sz=32"
         }
       ]
     },
@@ -102,25 +118,8 @@
     {
       "top": "Insurance",
       "sub": "Insurance Majors",
-      "count": 1,
-      "items": [
-        {
-          "account": "ARTHUR J GALLAGHER & CO",
-          "title": "Defensive stocks analysts like as the AI trade falters",
-          "url": "https://www.cnbc.com/2026/11/29/ai-trade-defensive-stocks-analyst-picks.html",
-          "date": "2026-11-29",
-          "level": "Medium",
-          "summary": "",
-          "impact": "Potential Azure AI opportunity — align outreach to this signal.",
-          "plays": [
-            "Azure AI"
-          ],
-          "triggers": [],
-          "sentiment": "Neutral",
-          "image": "https://image.cnbcfm.com/api/v1/image/108238447-1765215916714-gettyimages-2250121824-US_STOCKS.jpeg?v=1765215960",
-          "favicon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=32"
-        }
-      ]
+      "count": 0,
+      "items": []
     },
     {
       "top": "Insurance",

@@ -1,8 +1,8 @@
 # Latest News — Capital Market Majors
 
-**Updated:** December 10, 2026  
+**Updated:** December 11, 2026  
 **Accounts tracked:** 66  
-**Accounts with news this cycle:** 11  
+**Accounts with news this cycle:** 10  
 
 ---
 
@@ -10,39 +10,18 @@
 
 | | Account | Headline | Date | Impact | Sentiment | Triggers | Solution plays | Link |
 |---|---|---|---|---|---|---|---|---|
-| ![](https://www.google.com/s2/favicons?domain=www.aol.com&sz=32) | **Raymond James and Associates Inc** | Casey ( CASY ) Q2 2027 Earnings Call Transcript | 2026-12-09 | 🔴 High | ⚪ Neutral | Earnings | — | [link](https://www.aol.com/articles/caseys-casy-q2-2027-earnings-222801000.html) |
-| ![](https://www.google.com/s2/favicons?domain=techcrunch.com&sz=32) | **T ROWE PRICE ASSOCIATES** | T . Rowe Price raises $880M for late - stage startups | 2026-12-04 | 🔴 High | 🟢 Positive | M&A | — | [link](https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/) |
 | ![](https://www.google.com/s2/favicons?domain=www.investmentnews.com&sz=32) | **LPL Financial** | Wells Fargo RIA Solutions bets custody can keep breakaways close | 2026-12-08 | 🟠 Medium | ⚪ Neutral | — | Security | [link](https://www.investmentnews.com/wirehouses/wells-fargo-ria-solutions-bets-custody-can-keep-breakaways-close/269364) |
 | ![](https://www.google.com/s2/favicons?domain=www.ch-aviation.com&sz=32) | **TPG Capital** | Vistara eyes ex - Jet Airways aircraft , AI backtracks - ch - aviation | 2026-11-12 | 🟠 Medium | ⚪ Neutral | — | Azure AI | [link](https://www.ch-aviation.com/news/77717-vistara-eyes-ex-jet-airways-aircraft-ai-backtracks) |
-| ![](https://www.google.com/s2/favicons?domain=www.highsnobiety.com&sz=32) | **CARLYLE** | Are Luxury Jazz Clubs the New Luxury Book Clubs ? | 2026-12-09 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.highsnobiety.com/p/jazz-luxury-miu-miu-new/) |
-| ![](https://www.google.com/s2/favicons?domain=www.aol.com&sz=32) | **Apollo Management** | The CIO at $1 . 6 trillion TIAA shares 4 top market opportunities to capitalize on in 2027 | 2026-12-07 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.aol.com/articles/cio-1-6-trillion-tiaa-101501000.html) |
+| ![](https://www.google.com/s2/favicons?domain=q1057.com&sz=32) | **ROCKEFELLER AND COMPANY** | Hudson Valley Farm Named Third Best Holiday Lights | 2026-12-10 | 🟡 Low | ⚪ Neutral | — | — | [link](https://q1057.com/best-holiday-lights-new-york/) |
 | ![](https://www.google.com/s2/favicons?domain=www.thecattlesite.com&sz=32) | **Chicago mercantile Exchange** | Cattle futures rebound after Wednesday limit - down drop - CME | 2026-12-04 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.thecattlesite.com/news/cattle-futures-rebound-after-wednesdays-limit-down-drop-cme) |
+| ![](https://www.google.com/s2/favicons?domain=247wallst.com&sz=32) | **WILLIAM BLAIR & COMPANY** | Moderna Stock Went From $29 to $252 in 11 Months . Should You Sell ? | 2026-12-03 | 🟡 Low | ⚪ Neutral | — | — | [link](https://247wallst.com/investing/2026/12/03/moderna-stock-went-from-29-to-252-in-11-months-should-you-sell/) |
 | ![](https://www.google.com/s2/favicons?domain=timesofindia.indiatimes.com&sz=32) | **Berkshire Hathaway Energy** | From struggling textile business to trillion dollar Berkshire Hathaway : Warren Buffett success story | 2026-12-02 | 🟡 Low | ⚪ Neutral | — | — | [link](https://timesofindia.indiatimes.com/business/international-business/from-struggling-textile-business-to-trillion-dollar-berkshire-hathaway-warren-buffetts-success-story/articleshow/136355644.cms) |
-| ![](https://www.google.com/s2/favicons?domain=www.southpeacenews.com&sz=32) | **KOHLBERG KRAVIS ROBERTS & CO LLC** | Today Happenings : November 30 , 2026 \| South Peace News | 2026-12-01 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.southpeacenews.com/todays-happenings-november-30-2026/) |
-| ![](https://www.google.com/s2/favicons?domain=www.yourdemocracy.net.au&sz=32) | **BROWN BROTHERS HARRIMAN AND COMPANY** | dont we believe in  rome  coincidences during a game of roulette ?.... | 2026-11-30 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.yourdemocracy.net.au/drupal/node/62040) |
-| ![](https://www.google.com/s2/favicons?domain=www.tickerreport.com&sz=32) | **WELLINGTON MANAGEMENT COMPANY LLC** | Gilat Satellite Networks ( NASDAQ : GILT ) Hits New 1 - Year Low on Analyst Downgrade | 2026-11-11 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.tickerreport.com/banking-finance/13658308/gilat-satellite-networks-nasdaqgilt-hits-new-1-year-low-on-analyst-downgrade.html) |
+| ![](https://www.google.com/s2/favicons?domain=www.yourdemocracy.net.au&sz=32) | **LAZARD FRERES AND COMPANY** | dont we believe in  rome  coincidences during a game of roulette ?.... | 2026-11-30 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.yourdemocracy.net.au/drupal/node/62040) |
+| ![](https://www.google.com/s2/favicons?domain=www.fool.com&sz=32) | **JANUS HENDERSON GROUP** | These 5 ETFs Can Pay Retirees Thousands in Passive Income Every Year | 2026-11-29 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.fool.com/investing/2026/11/29/5-etfs-pay-retirees-thousands-passive-income-every-year/?source=iedfolrf0000001) |
+| ![](https://www.google.com/s2/favicons?domain=commercialobserver.com&sz=32) | **Fortress Investment Group** | Netflix Buys Historic Radford Studio Center in L . A . for $380M | 2026-11-24 | 🟡 Low | ⚪ Neutral | — | — | [link](https://commercialobserver.com/2026/11/netflix-radford-studio-center-la-hackman-hollywood/) |
+| ![](https://www.google.com/s2/favicons?domain=www.theconstructionindex.co.uk&sz=32) | **Dun & Bradstreet Corporation** | Contractor Services Framework Agreement : \| Construction Tenders | 2026-11-20 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.theconstructionindex.co.uk/tenders/view/43358) |
 
 ## Detail
-
-### Raymond James and Associates Inc
-**Casey ( CASY ) Q2 2027 Earnings Call Transcript** — 2026-12-09 — 🔴 High — ⚪ Neutral
-
-
-
-_Trigger events:_ Earnings  
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.aol.com/articles/caseys-casy-q2-2027-earnings-222801000.html)
-
-### T ROWE PRICE ASSOCIATES
-**T . Rowe Price raises $880M for late - stage startups** — 2026-12-04 — 🔴 High — 🟢 Positive
-
-
-
-_Trigger events:_ M&A  
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/)
 
 ### LPL Financial
 **Wells Fargo RIA Solutions bets custody can keep breakaways close** — 2026-12-08 — 🟠 Medium — ⚪ Neutral
@@ -64,23 +43,14 @@ _Microsoft angle:_ Potential Azure AI opportunity — align outreach to this sig
 
 [Read →](https://www.ch-aviation.com/news/77717-vistara-eyes-ex-jet-airways-aircraft-ai-backtracks)
 
-### CARLYLE
-**Are Luxury Jazz Clubs the New Luxury Book Clubs ?** — 2026-12-09 — 🟡 Low — ⚪ Neutral
+### ROCKEFELLER AND COMPANY
+**Hudson Valley Farm Named Third Best Holiday Lights** — 2026-12-10 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.highsnobiety.com/p/jazz-luxury-miu-miu-new/)
-
-### Apollo Management
-**The CIO at $1 . 6 trillion TIAA shares 4 top market opportunities to capitalize on in 2027** — 2026-12-07 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.aol.com/articles/cio-1-6-trillion-tiaa-101501000.html)
+[Read →](https://q1057.com/best-holiday-lights-new-york/)
 
 ### Chicago mercantile Exchange
 **Cattle futures rebound after Wednesday limit - down drop - CME** — 2026-12-04 — 🟡 Low — ⚪ Neutral
@@ -91,6 +61,15 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 
 [Read →](https://www.thecattlesite.com/news/cattle-futures-rebound-after-wednesdays-limit-down-drop-cme)
 
+### WILLIAM BLAIR & COMPANY
+**Moderna Stock Went From $29 to $252 in 11 Months . Should You Sell ?** — 2026-12-03 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://247wallst.com/investing/2026/12/03/moderna-stock-went-from-29-to-252-in-11-months-should-you-sell/)
+
 ### Berkshire Hathaway Energy
 **From struggling textile business to trillion dollar Berkshire Hathaway : Warren Buffett success story** — 2026-12-02 — 🟡 Low — ⚪ Neutral
 
@@ -100,16 +79,7 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 
 [Read →](https://timesofindia.indiatimes.com/business/international-business/from-struggling-textile-business-to-trillion-dollar-berkshire-hathaway-warren-buffetts-success-story/articleshow/136355644.cms)
 
-### KOHLBERG KRAVIS ROBERTS & CO LLC
-**Today Happenings : November 30 , 2026 | South Peace News** — 2026-12-01 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.southpeacenews.com/todays-happenings-november-30-2026/)
-
-### BROWN BROTHERS HARRIMAN AND COMPANY
+### LAZARD FRERES AND COMPANY
 **dont we believe in  rome  coincidences during a game of roulette ?....** — 2026-11-30 — 🟡 Low — ⚪ Neutral
 
 
@@ -118,27 +88,47 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 
 [Read →](https://www.yourdemocracy.net.au/drupal/node/62040)
 
-### WELLINGTON MANAGEMENT COMPANY LLC
-**Gilat Satellite Networks ( NASDAQ : GILT ) Hits New 1 - Year Low on Analyst Downgrade** — 2026-11-11 — 🟡 Low — ⚪ Neutral
+### JANUS HENDERSON GROUP
+**These 5 ETFs Can Pay Retirees Thousands in Passive Income Every Year** — 2026-11-29 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.tickerreport.com/banking-finance/13658308/gilat-satellite-networks-nasdaqgilt-hits-new-1-year-low-on-analyst-downgrade.html)
+[Read →](https://www.fool.com/investing/2026/11/29/5-etfs-pay-retirees-thousands-passive-income-every-year/?source=iedfolrf0000001)
+
+### Fortress Investment Group
+**Netflix Buys Historic Radford Studio Center in L . A . for $380M** — 2026-11-24 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://commercialobserver.com/2026/11/netflix-radford-studio-center-la-hackman-hollywood/)
+
+### Dun & Bradstreet Corporation
+**Contractor Services Framework Agreement : | Construction Tenders** — 2026-11-20 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.theconstructionindex.co.uk/tenders/view/43358)
 
 ---
 
-<details><summary>Accounts with no material news this cycle (55)</summary>
+<details><summary>Accounts with no material news this cycle (56)</summary>
 
 - CITADEL INVESTMENT GROUP
 - EDWARD D JONES AND COMPANY
 - S A C CAPITAL ADVISORS LLC
 - TIAA CREF
+- Apollo Management
 - BAIN CAPITAL LLC
+- KOHLBERG KRAVIS ROBERTS & CO LLC
 - PLATINUM EQUITY LLC
-- Dun & Bradstreet Corporation
 - INVESCO
+- Raymond James and Associates Inc
 - Resurgent Capital Services
 - CITCO TECHNOLOGY MANAGEMENT INC
 - Federated Investors
@@ -152,27 +142,28 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - Ascensus, Inc.
 - FINRA
 - SUSQUEHANNA PARTNERS G P
+- T ROWE PRICE ASSOCIATES
+- WELLINGTON MANAGEMENT COMPANY LLC
 - BGC PARTNERS,Trading Group, LLC
 - MORNINGSTAR INC
 - STIFEL NICHOLAS & CO INC
 - Toppan Merrill LLC
 - DEPOSITORY TRUST CLEARING CORPORATION
 - DISCOVER FINANCIAL
-- Fortress Investment Group
 - Securian
 - TWO SIGMA INVESTMENTS
 - Balyasny Asset Management
+- BROWN BROTHERS HARRIMAN AND COMPANY
 - Commonwealth Financial Network
 - HARBOURVEST PARTNERS LLC
-- JANUS HENDERSON GROUP
 - ANTARES CAPITAL
+- CARLYLE
 - CERBERUS CAPITAL MANAGEMENT LP
 - BERKSHIRE HATHAWAY INC
 - DAVIDSON KEMPNER
 - Guggenheim Partners
 - Kroll, LLC
 - MOODYS INVESTORS SERVICE
-- ROCKEFELLER AND COMPANY
 - First Advantage Corporation
 - FISHER INVESTMENTS
 - FRANKLIN ADMINISTRATIVE SERVICES
@@ -181,8 +172,6 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - AMERIPRISE FINANCIAL INC
 - PRINCIPAL FINANCIAL GROUP
 - ROBERT W. BAIRD & CO INC
-- WILLIAM BLAIR & COMPANY
-- LAZARD FRERES AND COMPANY
 - LOUIS DREYFUS CORP
 - SEI CORP
 - Stone X
@@ -190,4 +179,4 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 </details>
 
 ---
-_Auto-generated on December 10, 2026._
+_Auto-generated on December 11, 2026._
