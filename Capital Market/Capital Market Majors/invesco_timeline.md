@@ -1,9 +1,10 @@
 # INVESCO — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 11, 2026.
+Rolling history of tracked news (last 90 days). Updated December 12, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-09 | Here Are My Top ETFs to Buy in 2027 and Hold for Decades | 🟡 Low | ⚪ Neutral | [link](https://www.aol.com/articles/top-etfs-buy-2027-hold-224301000.html) |
 | 2026-12-03 | SoftBank offloads Rs 1 , 882 crore Meesho stake | 🔴 High | ⚪ Neutral | [link](https://economictimes.indiatimes.com/markets/stocks/news/softbank-offloads-rs-1882-crore-meesho-stake/articleshow/136398154.cms) |
 | 2026-12-02 | DES Monthly Check Fell Nearly 20 % After the 2020 Crash . SPHD Holders Barely Noticed | 🟡 Low | ⚪ Neutral | [link](https://247wallst.com/investing/etf/2026/12/01/dess-monthly-check-fell-nearly-20-after-the-2020-crash-sphd-holders-barely-noticed/) |
 | 2026-11-30 | I Used to Panic When Markets Dropped . Here the 1 Mindset Shift That Changed My Outlook . | 🟡 Low | ⚪ Neutral | [link](https://www.fool.com/investing/2026/11/30/i-used-to-panic-when-markets-dropped-heres-the-1-mindset-shift-that-changed-my-outlook/?source=iedfolrf0000001) |

@@ -1,7 +1,7 @@
 # American National Insurance Co — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 11, 2026.
+Rolling history of tracked news (last 90 days). Updated December 12, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
-| — | _No tracked news in the current window._ | — | — | — |
+| 2026-11-29 | Camp Hope is on Anderson mind \| The Arkansas Democrat - Gazette - Arkansa Best News Source | 🟡 Low | ⚪ Neutral | [link](https://www.arkansasonline.com/news/2026/nov/29/camp-hope-is-on-andersons-mind/) |

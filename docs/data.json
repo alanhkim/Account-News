@@ -1,33 +1,17 @@
 {
-  "generated": "2026-12-11",
-  "generated_human": "December 11, 2026",
+  "generated": "2026-12-12",
+  "generated_human": "December 12, 2026",
   "counts": {
     "accounts_total": 284,
-    "with_news": 5,
+    "with_news": 3,
     "high": 0
   },
   "verticals": [
     {
       "top": "Banking",
       "sub": "Banking Majors",
-      "count": 4,
+      "count": 1,
       "items": [
-        {
-          "account": "Bloomberg LP",
-          "title": "Amazon confirms a bunch of mobile AI devices are coming next year , and it looking at glasses , too .",
-          "url": "https://www.digitaltrends.com/computing/amazon-alexa-mobile-ai-devices-2027/",
-          "date": "2026-12-10",
-          "level": "Medium",
-          "summary": "",
-          "impact": "Potential Azure AI opportunity — align outreach to this signal.",
-          "plays": [
-            "Azure AI"
-          ],
-          "triggers": [],
-          "sentiment": "Neutral",
-          "image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2023/12/amazon-echo-frames-charger-1.jpg",
-          "favicon": "https://www.google.com/s2/favicons?domain=www.digitaltrends.com&sz=32"
-        },
         {
           "account": "HILLTOP HOLDINGS",
           "title": "Karthigai Deepam Controversy : Ram Madhav Slams Vijay Government for Ignoring Supreme Court Order",
@@ -43,40 +27,6 @@
           "sentiment": "Neutral",
           "image": "https://media.openthemagazine.com/openthemagazine/2025-12-19/gjq0dli8/Stalin1.jpg?&ar=40:21&auto=format,compress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
           "favicon": "https://www.google.com/s2/favicons?domain=openthemagazine.com&sz=32"
-        },
-        {
-          "account": "RAPID ADVANCE LLC",
-          "title": "Ro Khanna says US Congress must regulate , tax AI to protect jobs from America - China race",
-          "url": "https://ianslive.in/khanna-says-congress-must-regulate-and-tax-ai-to-protect-jobs-from-us-china-race--20261204074503",
-          "date": "2026-12-04",
-          "level": "Medium",
-          "summary": "",
-          "impact": "Potential Azure AI opportunity — align outreach to this signal.",
-          "plays": [
-            "Azure AI"
-          ],
-          "triggers": [],
-          "sentiment": "Neutral",
-          "image": "https://d2lnbwhcsmj8tp.cloudfront.net/ianslive_watermark/KHANNA.png",
-          "favicon": "https://www.google.com/s2/favicons?domain=ianslive.in&sz=32"
-        },
-        {
-          "account": "Advisor360",
-          "title": "AI a  reckoning  for wealth management : Advisor360 CEO Milind Mehere",
-          "url": "https://www.investmentnews.com/goria/technology/ai-a-reckoning-for-wealth-management-advisor360-ceo/269162",
-          "date": "2026-11-25",
-          "level": "Medium",
-          "summary": "",
-          "impact": "Potential Azure AI opportunity — align outreach to this signal.",
-          "plays": [
-            "Azure AI"
-          ],
-          "triggers": [
-            "CxO Change"
-          ],
-          "sentiment": "Neutral",
-          "image": "https://cdn-res.keymedia.com/cms/images/in/jame_639311517062239795.png",
-          "favicon": "https://www.google.com/s2/favicons?domain=www.investmentnews.com&sz=32"
         }
       ]
     },
@@ -89,13 +39,29 @@
     {
       "top": "Capital Market",
       "sub": "Capital Market Majors",
-      "count": 1,
+      "count": 2,
       "items": [
         {
-          "account": "TPG Capital",
-          "title": "Vistara eyes ex - Jet Airways aircraft , AI backtracks - ch - aviation",
-          "url": "https://www.ch-aviation.com/news/77717-vistara-eyes-ex-jet-airways-aircraft-ai-backtracks",
-          "date": "2026-11-12",
+          "account": "Kroll, LLC",
+          "title": "Why New Orleans planners rejected data center zoning rules | Local Politics",
+          "url": "https://www.nola.com/news/politics/data-center-council-ban-city-planning-commission/article_af785034-f745-4b08-8d58-1d2965c4d3f7.html",
+          "date": "2026-12-04",
+          "level": "Medium",
+          "summary": "",
+          "impact": "Potential Fabric opportunity — align outreach to this signal.",
+          "plays": [
+            "Fabric"
+          ],
+          "triggers": [],
+          "sentiment": "Neutral",
+          "image": "https://bloximages.newyork1.vip.townnews.com/nola.com/content/tncms/assets/v3/editorial/7/1d/71d52c42-103d-5915-8947-6a65ad64d925/6ac3f4fa476e3.image.jpg?crop=1763%2C926%2C0%2C124",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.nola.com&sz=32"
+        },
+        {
+          "account": "D E SHAW & CO INC",
+          "title": "Monk to host Net 30 , an applied AI summit , in San Francisco",
+          "url": "https://www.manilatimes.net/2026/11/20/tmt-newswire/globenewswire/monk-to-host-net-30-an-applied-ai-summit-in-san-francisco/2474662",
+          "date": "2026-11-20",
           "level": "Medium",
           "summary": "",
           "impact": "Potential Azure AI opportunity — align outreach to this signal.",
@@ -104,8 +70,8 @@
           ],
           "triggers": [],
           "sentiment": "Neutral",
-          "image": "https://www.ch-aviation.com/images/stockPhotos/7191/fa9468aa809f1548c3341b01754ce07a9353a185.jpg",
-          "favicon": "https://www.google.com/s2/favicons?domain=www.ch-aviation.com&sz=32"
+          "image": "https://manilatimes.net/manilatimes/uploads/images/2026/11/20/1317678.png",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.manilatimes.net&sz=32"
         }
       ]
     },

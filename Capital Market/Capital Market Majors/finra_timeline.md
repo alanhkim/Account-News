@@ -1,10 +1,10 @@
 # FINRA — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 11, 2026.
+Rolling history of tracked news (last 90 days). Updated December 12, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-08 | She Can Name a Trusted Contact on Her Brokerage Account . That Person Cant Touch the Money , but the Firm Can Call Them if Something Looks Wrong | 🟡 Low | ⚪ Neutral | [link](https://247wallst.com/personal-finance/2026/12/08/she-can-name-a-trusted-contact-on-her-brokerage-account-that-person-cant-touch-the-money-but-the-firm-can-call-them-if-something-looks-wrong/) |
 | 2026-11-20 | How poorly planned record transfers can create compliance headaches for regulated firms | 🟠 Medium | 🟢 Positive | [link](https://marketbusinessnews.com/how-poorly-planned-record-transfers-can-create-compliance-headaches-for-regulated-firms/457090/) |
 | 2026-10-02 | RTX Raytheon wins $24 . 4bn Navy contract for SM - 6 missiles | 🟡 Low | ⚪ Neutral | [link](https://www.financial-news.co.uk/rtxs-raytheon-wins-24-4bn-navy-contract-for-sm-6-missiles/) |
 | 2026-09-21 | Jane Street hired Morgan Stanley head of US rates sales | 🟡 Low | ⚪ Neutral | [link](https://www.efinancialcareers.com/news/jane-street-hired-morgan-stanley-s-head-of-us-rates-sales) |
-| 2026-09-12 | Trump brushes off AI doomsaying to guard US lead over China | 🟠 Medium | ⚪ Neutral | [link](https://www.union-bulletin.com/news/national/trump-brushes-off-ai-doomsaying-to-guard-us-lead-over-china/article_dea94b4c-f025-5737-aebf-da896c9e54af.html) |

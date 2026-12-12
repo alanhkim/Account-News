@@ -1,8 +1,9 @@
 # FANNIE MAE — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 11, 2026.
+Rolling history of tracked news (last 90 days). Updated December 12, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-08 | Argyle launches integration with Visra to bring income , employment and asset verification to mortgage applications completed over text , email or the web | 🟠 Medium | ⚪ Neutral | [link](https://www.nvdaily.com/associated_press_national/argyle-launches-integration-with-visra-to-bring-income-employment-and-asset-verification-to-mortgage-applications/article_c07bd340-1fe5-5ee1-a3d3-19208e08b2e7.html) |
 | 2026-11-20 | US mortgage rates up for the first time in five weeks ; housing starts rise | 🟡 Low | 🟢 Positive | [link](https://www.businesstimes.com.sg/international/us-mortgage-rates-first-time-five-weeks-housing-starts-rise) |
 | 2026-11-12 | Mortgage rates fall again , offering borrowers mild relief | 🟡 Low | ⚪ Neutral | [link](https://www.mpamag.com/us/mortgage-industry/market-updates/mortgage-rates-fall-again-offering-borrowers-mild-relief/597050) |

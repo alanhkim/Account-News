@@ -1,6 +1,6 @@
 # Latest News — Capital Markets Strategic
 
-**Updated:** December 11, 2026  
+**Updated:** December 12, 2026  
 **Accounts tracked:** 16  
 **Accounts with news this cycle:** 3  
 
@@ -10,39 +10,39 @@
 
 | | Account | Headline | Date | Impact | Sentiment | Triggers | Solution plays | Link |
 |---|---|---|---|---|---|---|---|---|
-| ![](https://www.google.com/s2/favicons?domain=gfmag.com&sz=32) | **MORGAN STANLEY** | EU Merger Rules Shift Power Toward Big Buyers | 2026-12-09 | 🔴 High | ⚪ Neutral | M&A | — | [link](https://gfmag.com/capital-raising-corporate-finance/eu-merger-rules-shift-power-toward-big-buyers/) |
-| ![](https://www.google.com/s2/favicons?domain=www.aol.com&sz=32) | **S&P Global** | 2 Growth Stocks to Buy Before They Soar in 2027 Thanks to This $1 . 5 Trillion Opportunity | 2026-12-10 | 🟡 Low | 🟢 Positive | — | — | [link](https://www.aol.com/articles/2-growth-stocks-buy-soar-143501000.html) |
-| ![](https://www.google.com/s2/favicons?domain=dissentmagazine.org&sz=32) | **VANGUARD GROUP INC** | A Break With Netanyahu ? - Dissent Magazine | 2026-12-10 | 🟡 Low | ⚪ Neutral | — | — | [link](https://dissentmagazine.org/online_articles/a-break-with-netanyahu/) |
+| ![](https://www.google.com/s2/favicons?domain=americanisraelite.com&sz=32) | **Brookfield Asset Management** | Two Senate Democrats push last - ditch effort to block Saudi nuclear deal – The American Israelite Newspaper | 2026-12-10 | 🔴 High | ⚪ Neutral | M&A | — | [link](https://americanisraelite.com/two-senate-democrats-push-last-ditch-effort-to-block-saudi-nuclear-deal/) |
+| ![](https://www.google.com/s2/favicons?domain=www.atlantanewsfirst.com&sz=32) | **PayPal, Inc.** | Dont let holiday shopping debt follow you into the new year | 2026-12-12 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.atlantanewsfirst.com/2026/12/11/dont-let-holiday-shopping-debt-follow-you-into-new-year/) |
+| ![](https://www.google.com/s2/favicons?domain=www.yourdemocracy.net.au&sz=32) | **NORTHERN TRUST CORPORATION** | dont we believe in  rome  coincidences during a game of roulette ?.... | 2026-11-30 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.yourdemocracy.net.au/drupal/node/62040) |
 
 ## Detail
 
-### MORGAN STANLEY
-**EU Merger Rules Shift Power Toward Big Buyers** — 2026-12-09 — 🔴 High — ⚪ Neutral
+### Brookfield Asset Management
+**Two Senate Democrats push last - ditch effort to block Saudi nuclear deal – The American Israelite Newspaper** — 2026-12-10 — 🔴 High — ⚪ Neutral
 
 
 
 _Trigger events:_ M&A  
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://gfmag.com/capital-raising-corporate-finance/eu-merger-rules-shift-power-toward-big-buyers/)
+[Read →](https://americanisraelite.com/two-senate-democrats-push-last-ditch-effort-to-block-saudi-nuclear-deal/)
 
-### S&P Global
-**2 Growth Stocks to Buy Before They Soar in 2027 Thanks to This $1 . 5 Trillion Opportunity** — 2026-12-10 — 🟡 Low — 🟢 Positive
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.aol.com/articles/2-growth-stocks-buy-soar-143501000.html)
-
-### VANGUARD GROUP INC
-**A Break With Netanyahu ? - Dissent Magazine** — 2026-12-10 — 🟡 Low — ⚪ Neutral
+### PayPal, Inc.
+**Dont let holiday shopping debt follow you into the new year** — 2026-12-12 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://dissentmagazine.org/online_articles/a-break-with-netanyahu/)
+[Read →](https://www.atlantanewsfirst.com/2026/12/11/dont-let-holiday-shopping-debt-follow-you-into-new-year/)
+
+### NORTHERN TRUST CORPORATION
+**dont we believe in  rome  coincidences during a game of roulette ?....** — 2026-11-30 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.yourdemocracy.net.au/drupal/node/62040)
 
 ---
 
@@ -50,9 +50,6 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 
 - CHARLES SCHWAB CORP
 - VISA U S A INC
-- Brookfield Asset Management
-- NORTHERN TRUST CORPORATION
-- PayPal, Inc.
 - AMERICAN EXPRESS COMPANY
 - BRIDGEWATER ASSOCIATES
 - Fidelity Investments
@@ -60,9 +57,12 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - Blackstone Inc.
 - BLACKROCK FINANCIAL MANAGEMENT
 - NASDAQ OMX
+- S&P Global
 - MasterCard International
+- MORGAN STANLEY
+- VANGUARD GROUP INC
 
 </details>
 
 ---
-_Auto-generated on December 11, 2026._
+_Auto-generated on December 12, 2026._

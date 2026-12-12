@@ -1,9 +1,10 @@
 # Nationwide — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 11, 2026.
+Rolling history of tracked news (last 90 days). Updated December 12, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-12 | The Full Monty full cast revealed ahead of Malvern tour finale | 🟡 Low | ⚪ Neutral | [link](https://www.malverngazette.co.uk/news/26804576.full-monty-full-cast-revealed-ahead-malvern-tour-finale/) |
 | 2026-12-10 | November Inflation Holds at 3 . 7 % as Cheaper Gas Pulls Prices Down | 🟡 Low | ⚪ Neutral | [link](https://www.aol.com/articles/november-inflation-holds-3-7-135407000.html) |
 | 2026-12-02 | Editors Pick Delimitation Bill passes the Lok Sabha test | 🟡 Low | ⚪ Neutral | [link](https://www.thehindu.com/newsletter/editors-pick-delimitation-bill-passes-the-lok-sabha-test/article71766085.ece) |
 | 2026-11-20 | Kennards Hire Teams Up with Surfing Queensland \ | Empower Stories \ | Build Authority | 🟡 Low | 🟢 Positive | [link](https://econews.com.au/kennards-hire-teams-up-with-surfing-queensland/) |

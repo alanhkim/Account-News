@@ -1,7 +1,7 @@
 # MASSACHUSETTS MUTUAL LIFE INSURANCE COMPANY — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 11, 2026.
+Rolling history of tracked news (last 90 days). Updated December 12, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
-| 2026-09-12 | Why Your Long - Term Care Insurance Premium Has Soared | 🟡 Low | ⚪ Neutral | [link](https://www.theepochtimes.com/bright/why-your-long-term-care-insurance-premium-has-soared-6084036) |
+| — | _No tracked news in the current window._ | — | — | — |

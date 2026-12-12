@@ -1,7 +1,7 @@
 # UNITED SERVICES AUTOMOBILE ASSOCIATION (USAA) — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 11, 2026.
+Rolling history of tracked news (last 90 days). Updated December 12, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
-| 2026-09-12 | Federal appeals court steers insurance dispute to state Supreme Court | 🟡 Low | ⚪ Neutral | [link](https://www.eastbaytimes.com/2026/09/12/federal-appeals-court-steers-san-diego-insurance-dispute-to-california-supreme-court/) |
+| — | _No tracked news in the current window._ | — | — | — |
