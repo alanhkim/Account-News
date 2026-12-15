@@ -1,8 +1,8 @@
 # Latest News — Capital Market Majors
 
-**Updated:** December 12, 2026  
+**Updated:** December 15, 2026  
 **Accounts tracked:** 66  
-**Accounts with news this cycle:** 11  
+**Accounts with news this cycle:** 8  
 
 ---
 
@@ -10,29 +10,36 @@
 
 | | Account | Headline | Date | Impact | Sentiment | Triggers | Solution plays | Link |
 |---|---|---|---|---|---|---|---|---|
-| ![](https://www.google.com/s2/favicons?domain=www.investmentnews.com&sz=32) | **LPL Financial** | Wells Fargo RIA Solutions bets custody can keep breakaways close | 2026-12-08 | 🟠 Medium | ⚪ Neutral | — | Security | [link](https://www.investmentnews.com/wirehouses/wells-fargo-ria-solutions-bets-custody-can-keep-breakaways-close/269364) |
+| ![](https://www.google.com/s2/favicons?domain=infotechlead.com&sz=32) | **T ROWE PRICE ASSOCIATES** | VC funding deals : ClickHouse , NetBox Labs , Constl | 2026-12-15 | 🔴 High | ⚪ Neutral | M&A | — | [link](https://infotechlead.com/tech/vc-funding-deals-clickhouse-netbox-labs-constl-100274) |
+| ![](https://www.google.com/s2/favicons?domain=www.thenews.com.pk&sz=32) | **BERKSHIRE HATHAWAY INC** | Warren Buffett leaves millions to longtime employees in his will | 2026-12-15 | 🟠 Medium | ⚪ Neutral | — | Copilot | [link](https://www.thenews.com.pk/latest/1427729-warren-buffett-leaves-millions-to-longtime-employees-in-his-will) |
 | ![](https://www.google.com/s2/favicons?domain=www.nola.com&sz=32) | **Kroll, LLC** | Why New Orleans planners rejected data center zoning rules \| Local Politics | 2026-12-04 | 🟠 Medium | ⚪ Neutral | — | Fabric | [link](https://www.nola.com/news/politics/data-center-council-ban-city-planning-commission/article_af785034-f745-4b08-8d58-1d2965c4d3f7.html) |
-| ![](https://www.google.com/s2/favicons?domain=www.manilatimes.net&sz=32) | **D E SHAW & CO INC** | Monk to host Net 30 , an applied AI summit , in San Francisco | 2026-11-20 | 🟠 Medium | ⚪ Neutral | — | Azure AI | [link](https://www.manilatimes.net/2026/11/20/tmt-newswire/globenewswire/monk-to-host-net-30-an-applied-ai-summit-in-san-francisco/2474662) |
-| ![](https://www.google.com/s2/favicons?domain=www.aol.com&sz=32) | **FISHER INVESTMENTS** | A 60 - Year - Old Who Bought 1 , 000 Broadcom Shares at $63 Just Watched Citi Name It Its Top Compute Chip Pick for 2027 . Here How Much His Gain Has Grown | 2026-12-10 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.aol.com/articles/60-old-bought-1-000-141039000.html) |
-| ![](https://www.google.com/s2/favicons?domain=www.aol.com&sz=32) | **INVESCO** | Here Are My Top ETFs to Buy in 2027 and Hold for Decades | 2026-12-09 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.aol.com/articles/top-etfs-buy-2027-hold-224301000.html) |
-| ![](https://www.google.com/s2/favicons?domain=247wallst.com&sz=32) | **FINRA** | She Can Name a Trusted Contact on Her Brokerage Account . That Person Cant Touch the Money , but the Firm Can Call Them if Something Looks Wrong | 2026-12-08 | 🟡 Low | ⚪ Neutral | — | — | [link](https://247wallst.com/personal-finance/2026/12/08/she-can-name-a-trusted-contact-on-her-brokerage-account-that-person-cant-touch-the-money-but-the-firm-can-call-them-if-something-looks-wrong/) |
-| ![](https://www.google.com/s2/favicons?domain=www.thecattlesite.com&sz=32) | **Chicago mercantile Exchange** | Cattle futures rebound after Wednesday limit - down drop - CME | 2026-12-04 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.thecattlesite.com/news/cattle-futures-rebound-after-wednesdays-limit-down-drop-cme) |
-| ![](https://www.google.com/s2/favicons?domain=www.standardmedia.co.ke&sz=32) | **First Advantage Corporation** | Rethinking strategy when business advantage is fleeting | 2026-12-02 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.standardmedia.co.ke/business/opinion/article/2001563475/rethinking-strategy-when-business-advantage-is-fleeting) |
-| ![](https://www.google.com/s2/favicons?domain=www.slashgear.com&sz=32) | **PLATINUM EQUITY LLC** | Who Makes Lombardini Diesel Engines And Where Are They Manufactured ? | 2026-11-30 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.slashgear.com/2325822/who-makes-lombardini-diesel-engines-where-manufactured/) |
-| ![](https://www.google.com/s2/favicons?domain=www.yourdemocracy.net.au&sz=32) | **BROWN BROTHERS HARRIMAN AND COMPANY** | dont we believe in  rome  coincidences during a game of roulette ?.... | 2026-11-30 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.yourdemocracy.net.au/drupal/node/62040) |
-| ![](https://www.google.com/s2/favicons?domain=www.theconstructionindex.co.uk&sz=32) | **Dun & Bradstreet Corporation** | Contractor Services Framework Agreement : \| Construction Tenders | 2026-11-20 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.theconstructionindex.co.uk/tenders/view/43358) |
+| ![](https://www.google.com/s2/favicons?domain=www.ucb.co.uk&sz=32) | **ROCKEFELLER AND COMPANY** | United Christian Broadcasters \| Christian Media Charity | 2026-12-15 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.ucb.co.uk/word-for-today/207448) |
+| ![](https://www.google.com/s2/favicons?domain=standardbredcanada.ca&sz=32) | **NEUBERGER BERMAN** | SOANY Board Meetings And Elections Conducted | 2026-12-09 | 🟡 Low | ⚪ Neutral | — | — | [link](https://standardbredcanada.ca/news/12-9-26/soany-board-meetings-and-elections-conducted.html) |
+| ![](https://www.google.com/s2/favicons?domain=www.businessworld.in&sz=32) | **CERBERUS CAPITAL MANAGEMENT LP** | Nashik Worker Union Seeks Fadnavi Help To Restart HNG Plant | 2026-12-09 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.businessworld.in/article/nashik-workers-union-seeks-fadnavis-help-to-restart-hng-plant-637328) |
+| ![](https://www.google.com/s2/favicons?domain=www.insidermonkey.com&sz=32) | **CITADEL INVESTMENT GROUP** | 10 Best Alcohol Stocks to Buy for 2027 - Insider Monkey | 2026-12-02 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.insidermonkey.com/news/10-best-alcohol-stocks-to-buy-for-2027-1872890/) |
+| ![](https://www.google.com/s2/favicons?domain=dailyreckoning.com&sz=32) | **TIAA CREF** | A Better Banking Experience \| Daily Reckoning | 2026-11-26 | 🟡 Low | ⚪ Neutral | — | — | [link](http://dailyreckoning.com/post/a-better-banking-experience) |
 
 ## Detail
 
-### LPL Financial
-**Wells Fargo RIA Solutions bets custody can keep breakaways close** — 2026-12-08 — 🟠 Medium — ⚪ Neutral
+### T ROWE PRICE ASSOCIATES
+**VC funding deals : ClickHouse , NetBox Labs , Constl** — 2026-12-15 — 🔴 High — ⚪ Neutral
 
 
 
-_Solution plays:_ Security  
-_Microsoft angle:_ Potential Security opportunity — align outreach to this signal.
+_Trigger events:_ M&A  
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.investmentnews.com/wirehouses/wells-fargo-ria-solutions-bets-custody-can-keep-breakaways-close/269364)
+[Read →](https://infotechlead.com/tech/vc-funding-deals-clickhouse-netbox-labs-constl-100274)
+
+### BERKSHIRE HATHAWAY INC
+**Warren Buffett leaves millions to longtime employees in his will** — 2026-12-15 — 🟠 Medium — ⚪ Neutral
+
+
+
+_Solution plays:_ Copilot  
+_Microsoft angle:_ Potential Copilot opportunity — align outreach to this signal.
+
+[Read →](https://www.thenews.com.pk/latest/1427729-warren-buffett-leaves-millions-to-longtime-employees-in-his-will)
 
 ### Kroll, LLC
 **Why New Orleans planners rejected data center zoning rules | Local Politics** — 2026-12-04 — 🟠 Medium — ⚪ Neutral
@@ -44,112 +51,77 @@ _Microsoft angle:_ Potential Fabric opportunity — align outreach to this signa
 
 [Read →](https://www.nola.com/news/politics/data-center-council-ban-city-planning-commission/article_af785034-f745-4b08-8d58-1d2965c4d3f7.html)
 
-### D E SHAW & CO INC
-**Monk to host Net 30 , an applied AI summit , in San Francisco** — 2026-11-20 — 🟠 Medium — ⚪ Neutral
-
-
-
-_Solution plays:_ Azure AI  
-_Microsoft angle:_ Potential Azure AI opportunity — align outreach to this signal.
-
-[Read →](https://www.manilatimes.net/2026/11/20/tmt-newswire/globenewswire/monk-to-host-net-30-an-applied-ai-summit-in-san-francisco/2474662)
-
-### FISHER INVESTMENTS
-**A 60 - Year - Old Who Bought 1 , 000 Broadcom Shares at $63 Just Watched Citi Name It Its Top Compute Chip Pick for 2027 . Here How Much His Gain Has Grown** — 2026-12-10 — 🟡 Low — ⚪ Neutral
+### ROCKEFELLER AND COMPANY
+**United Christian Broadcasters | Christian Media Charity** — 2026-12-15 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.aol.com/articles/60-old-bought-1-000-141039000.html)
+[Read →](https://www.ucb.co.uk/word-for-today/207448)
 
-### INVESCO
-**Here Are My Top ETFs to Buy in 2027 and Hold for Decades** — 2026-12-09 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.aol.com/articles/top-etfs-buy-2027-hold-224301000.html)
-
-### FINRA
-**She Can Name a Trusted Contact on Her Brokerage Account . That Person Cant Touch the Money , but the Firm Can Call Them if Something Looks Wrong** — 2026-12-08 — 🟡 Low — ⚪ Neutral
+### NEUBERGER BERMAN
+**SOANY Board Meetings And Elections Conducted** — 2026-12-09 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://247wallst.com/personal-finance/2026/12/08/she-can-name-a-trusted-contact-on-her-brokerage-account-that-person-cant-touch-the-money-but-the-firm-can-call-them-if-something-looks-wrong/)
+[Read →](https://standardbredcanada.ca/news/12-9-26/soany-board-meetings-and-elections-conducted.html)
 
-### Chicago mercantile Exchange
-**Cattle futures rebound after Wednesday limit - down drop - CME** — 2026-12-04 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.thecattlesite.com/news/cattle-futures-rebound-after-wednesdays-limit-down-drop-cme)
-
-### First Advantage Corporation
-**Rethinking strategy when business advantage is fleeting** — 2026-12-02 — 🟡 Low — ⚪ Neutral
+### CERBERUS CAPITAL MANAGEMENT LP
+**Nashik Worker Union Seeks Fadnavi Help To Restart HNG Plant** — 2026-12-09 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.standardmedia.co.ke/business/opinion/article/2001563475/rethinking-strategy-when-business-advantage-is-fleeting)
+[Read →](https://www.businessworld.in/article/nashik-workers-union-seeks-fadnavis-help-to-restart-hng-plant-637328)
 
-### PLATINUM EQUITY LLC
-**Who Makes Lombardini Diesel Engines And Where Are They Manufactured ?** — 2026-11-30 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.slashgear.com/2325822/who-makes-lombardini-diesel-engines-where-manufactured/)
-
-### BROWN BROTHERS HARRIMAN AND COMPANY
-**dont we believe in  rome  coincidences during a game of roulette ?....** — 2026-11-30 — 🟡 Low — ⚪ Neutral
+### CITADEL INVESTMENT GROUP
+**10 Best Alcohol Stocks to Buy for 2027 - Insider Monkey** — 2026-12-02 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.yourdemocracy.net.au/drupal/node/62040)
+[Read →](https://www.insidermonkey.com/news/10-best-alcohol-stocks-to-buy-for-2027-1872890/)
 
-### Dun & Bradstreet Corporation
-**Contractor Services Framework Agreement : | Construction Tenders** — 2026-11-20 — 🟡 Low — ⚪ Neutral
+### TIAA CREF
+**A Better Banking Experience | Daily Reckoning** — 2026-11-26 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.theconstructionindex.co.uk/tenders/view/43358)
+[Read →](http://dailyreckoning.com/post/a-better-banking-experience)
 
 ---
 
-<details><summary>Accounts with no material news this cycle (55)</summary>
+<details><summary>Accounts with no material news this cycle (58)</summary>
 
-- CITADEL INVESTMENT GROUP
 - EDWARD D JONES AND COMPANY
 - S A C CAPITAL ADVISORS LLC
-- TIAA CREF
 - Apollo Management
 - BAIN CAPITAL LLC
 - KOHLBERG KRAVIS ROBERTS & CO LLC
+- PLATINUM EQUITY LLC
+- Dun & Bradstreet Corporation
+- INVESCO
 - Raymond James and Associates Inc
 - Resurgent Capital Services
 - CITCO TECHNOLOGY MANAGEMENT INC
 - Federated Investors
 - Intercontinentalexchange
+- LPL Financial
+- D E SHAW & CO INC
 - gmo
 - Ion Trading
 - JEFFERIES & COMPANY INC
 - MSCI Inc
-- NEUBERGER BERMAN
 - Ascensus, Inc.
+- FINRA
 - SUSQUEHANNA PARTNERS G P
-- T ROWE PRICE ASSOCIATES
 - WELLINGTON MANAGEMENT COMPANY LLC
 - BGC PARTNERS,Trading Group, LLC
 - MORNINGSTAR INC
@@ -161,19 +133,20 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - Securian
 - TWO SIGMA INVESTMENTS
 - Balyasny Asset Management
+- BROWN BROTHERS HARRIMAN AND COMPANY
+- Chicago mercantile Exchange
 - Commonwealth Financial Network
 - HARBOURVEST PARTNERS LLC
 - JANUS HENDERSON GROUP
 - ANTARES CAPITAL
 - CARLYLE
-- CERBERUS CAPITAL MANAGEMENT LP
 - TPG Capital
 - Berkshire Hathaway Energy
-- BERKSHIRE HATHAWAY INC
 - DAVIDSON KEMPNER
 - Guggenheim Partners
 - MOODYS INVESTORS SERVICE
-- ROCKEFELLER AND COMPANY
+- First Advantage Corporation
+- FISHER INVESTMENTS
 - FRANKLIN ADMINISTRATIVE SERVICES
 - The Capital Group Companies, Inc.
 - Voya Services Company
@@ -189,4 +162,4 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 </details>
 
 ---
-_Auto-generated on December 12, 2026._
+_Auto-generated on December 15, 2026._

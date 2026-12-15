@@ -1,9 +1,10 @@
 # BERKSHIRE HATHAWAY INC — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 12, 2026.
+Rolling history of tracked news (last 90 days). Updated December 15, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-15 | Warren Buffett leaves millions to longtime employees in his will | 🟠 Medium | ⚪ Neutral | [link](https://www.thenews.com.pk/latest/1427729-warren-buffett-leaves-millions-to-longtime-employees-in-his-will) |
 | 2026-12-03 | For Warren Buffett , 55th and Farnam Street was home sweet home | 🟡 Low | ⚪ Neutral | [link](https://www.chicoer.com/2026/12/02/warren-buffett-home/) |
 | 2026-12-02 | Warren Buffett dies at 96 , leaves behind $160 billion : Who gets his wealth ? \ | Indiablooms - First Portal on Digital News Management | 🟡 Low | ⚪ Neutral | [link](https://www.indiablooms.com/finance/warren-buffett-dies-at-96-leaves-behind-160-billion-who-gets-his-wealth/details) |
 | 2026-11-13 | Miami Contractor Charged with Underreporting Payroll to NorGuard by $1 Million | 🟠 Medium | ⚪ Neutral | [link](https://www.insurancejournal.com/news/southeast/2026/11/13/892599.htm) |

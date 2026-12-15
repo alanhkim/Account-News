@@ -1,8 +1,8 @@
 # Latest News — Banking Majors
 
-**Updated:** December 12, 2026  
+**Updated:** December 15, 2026  
 **Accounts tracked:** 91  
-**Accounts with news this cycle:** 15  
+**Accounts with news this cycle:** 13  
 
 ---
 
@@ -12,19 +12,17 @@
 |---|---|---|---|---|---|---|---|---|
 | ![](https://www.google.com/s2/favicons?domain=www.australiannews.net&sz=32) | **Datasite** | Ansarada Partners with Grata Intelligence to Accelerate Due Diligence and Deal Execution | 2026-11-25 | 🔴 High | 🔴 Negative | M&A, Product Launch | — | [link](http://www.australiannews.net/news/279452806/ansarada-partners-with-grata-intelligence-to-accelerate-due-diligence-and-deal-execution) |
 | ![](https://www.google.com/s2/favicons?domain=www.nvdaily.com&sz=32) | **FANNIE MAE** | Argyle launches integration with Visra to bring income , employment and asset verification to mortgage applications completed over text , email or the web | 2026-12-08 | 🟠 Medium | ⚪ Neutral | Product Launch | — | [link](https://www.nvdaily.com/associated_press_national/argyle-launches-integration-with-visra-to-bring-income-employment-and-asset-verification-to-mortgage-applications/article_c07bd340-1fe5-5ee1-a3d3-19208e08b2e7.html) |
-| ![](https://www.google.com/s2/favicons?domain=openthemagazine.com&sz=32) | **HILLTOP HOLDINGS** | Karthigai Deepam Controversy : Ram Madhav Slams Vijay Government for Ignoring Supreme Court Order | 2026-12-09 | 🟠 Medium | ⚪ Neutral | — | Azure AI | [link](https://openthemagazine.com/politics/karthigai-deepam-row-ram-madhav-accuses-vijay-government-of-defying-supreme-court-order) |
+| ![](https://www.google.com/s2/favicons?domain=www.aol.com&sz=32) | **HILLTOP HOLDINGS** | The Best Scenic Short Hike in Every State - Is Your Favorite on the List ? | 2026-12-15 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.aol.com/articles/best-scenic-short-hike-every-020000000.html) |
+| ![](https://www.google.com/s2/favicons?domain=talkingpointsmemo.com&sz=32) | **Alight** | Netanyahu Says Hell  Light the Streets on Fire  - TPM – Talking Points Memo | 2026-12-14 | 🟡 Low | ⚪ Neutral | — | — | [link](https://talkingpointsmemo.com/edblog/the-backchannel/netanyahu-says-hell-light-the-streets-on-fire) |
+| ![](https://www.google.com/s2/favicons?domain=www.aol.com&sz=32) | **FREDDIE MAC** | Today mortgage rates : 30 - year fixed 6 . 75 %– 7 . 5 % as posted lender rates hold across the board | 2026-12-14 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.aol.com/articles/today-mortgage-rates-30-fixed-171023000.html) |
 | ![](https://www.google.com/s2/favicons?domain=ecfr.eu&sz=32) | **WESTERN UNION** | The jungle playbook : How the EU can adapt to survive – European Council on Foreign Relations | 2026-12-08 | 🟡 Low | ⚪ Neutral | — | — | [link](https://ecfr.eu/publication/the-jungle-playbook-how-the-eu-can-adapt-to-survive/) |
-| ![](https://www.google.com/s2/favicons?domain=www.eyeonannapolis.net&sz=32) | **FREEDOM MORTGAGE CORPORATION** | Daily News Brief \| December 7 , 2026 | 2026-12-07 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.eyeonannapolis.net/2026/12/daily-news-brief-december-7-2026/) |
-| ![](https://www.google.com/s2/favicons?domain=www.baltimoresun.com&sz=32) | **M & T BANK** | U2 adds second Baltimore show in 2027 because of high demand | 2026-12-03 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.baltimoresun.com/2026/12/02/u2-adds-baltimore-show/) |
 | ![](https://www.google.com/s2/favicons?domain=www.mpamag.com&sz=32) | **NATIONSTAR MORTGAGE** | Homeowner sues Mr . Cooper over two ignored loan modifications | 2026-12-01 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.mpamag.com/us/mortgage-industry/market-updates/homeowner-sues-mr-cooper-over-two-ignored-loan-modifications/599472) |
-| ![](https://www.google.com/s2/favicons?domain=highlandcountypress.com&sz=32) | **FIRST CITIZENS BANK & TRUST COMPANY** | Indiana based United Fidelity Bank assets assumed by First - Citizens Bank | 2026-11-29 | 🟡 Low | ⚪ Neutral | — | — | [link](https://highlandcountypress.com/index.php/news/indiana-based-united-fidelity-bank-assets-assumed-first-citizens-bank) |
+| ![](https://www.google.com/s2/favicons?domain=www.sun-sentinel.com&sz=32) | **GREEN DOT CORPORATION** | Can Hurricanes slow down Wake Forest high - powered offense ? | 2026-12-01 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.sun-sentinel.com/2026/12/01/um-wake-defense/) |
 | ![](https://www.google.com/s2/favicons?domain=www.kmbc.com&sz=32) | **ARVEST BANK GROUP** | 1 person dies in rollover crash in Independence on Friday | 2026-11-28 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.kmbc.com/article/independence-deadly-crash-jeep-rollover-noland-road/74552241) |
-| ![](https://www.google.com/s2/favicons?domain=newstodaynet.com&sz=32) | **REGIONS FINANCIAL CORPORATION** | Vijay meets alliance leaders ,   assures action on key issues - News Today | 2026-11-24 | 🟡 Low | ⚪ Neutral | — | — | [link](https://newstodaynet.com/2026/11/24/vijay-meets-alliance-leaders-assures-action-on-key-issues/) |
+| ![](https://www.google.com/s2/favicons?domain=www.arkansasonline.com&sz=32) | **CITIZENS FINANCIAL GROUP** | Letters \| The Arkansas Democrat - Gazette - Arkansa Best News Source | 2026-11-28 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.arkansasonline.com/news/2026/nov/28/letters/) |
 | ![](https://www.google.com/s2/favicons?domain=newsroomamerica.com&sz=32) | **Flagstar Bank** | Tag : flood _ disaster _ protection _ act | 2026-11-24 | 🟡 Low | ⚪ Neutral | — | — | [link](https://newsroomamerica.com/tag/flood_disaster_protection_act) |
 | ![](https://www.google.com/s2/favicons?domain=www.pinstripealley.com&sz=32) | **loanDepot** | Yankees an unlikely match for NPB starting pitcher Hiromi Itoh | 2026-11-24 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.pinstripealley.com/yankees-roster/215329/yankees-free-agent-target-hiromi-itoh-rumors-npb-starting-pitcher-rotation-kaima-taira) |
-| ![](https://www.google.com/s2/favicons?domain=www.idahopress.com&sz=32) | **ZIONS BANK CORPORATION** | Town Talk \| Life \| idahopress . com | 2026-11-21 | 🟡 Low | ⚪ Neutral | — | — | [link](http://www.idahopress.com/community/life/town-talk/article_01ce6a6d-94f3-44d1-a972-951fd9827523.html) |
-| ![](https://www.google.com/s2/favicons?domain=www.wgal.com&sz=32) | **WOODFOREST NATIONAL BANK** | Mechanicsburg , Pa ., woman accused of embezzling $16 , 000 from bank | 2026-11-20 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.wgal.com/article/pa-mechanicsburg-woman-accused-of-embezzling-woodforest-national-bank/74481156) |
-| ![](https://www.google.com/s2/favicons?domain=www.prokerala.com&sz=32) | **Jack Henry & Associates Inc.** | Sam Harper confirmed to debut in Australia T20I series opener against England | 2026-11-20 | 🟡 Low | 🟢 Positive | — | — | [link](https://www.prokerala.com/news/articles/a1838886.html) |
+| ![](https://www.google.com/s2/favicons?domain=nypost.com&sz=32) | **Valley National Bank** | Erebor Bank blends startup energy with midwest values to win $8B assets in under a year | 2026-11-24 | 🟡 Low | 🟢 Positive | — | — | [link](https://nypost.com/2026/11/24/business/erebor-bank-blends-startup-energy-with-midwest-values-to-win-8b-assets-in-under-a-year/) |
 
 ## Detail
 
@@ -49,14 +47,31 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 [Read →](https://www.nvdaily.com/associated_press_national/argyle-launches-integration-with-visra-to-bring-income-employment-and-asset-verification-to-mortgage-applications/article_c07bd340-1fe5-5ee1-a3d3-19208e08b2e7.html)
 
 ### HILLTOP HOLDINGS
-**Karthigai Deepam Controversy : Ram Madhav Slams Vijay Government for Ignoring Supreme Court Order** — 2026-12-09 — 🟠 Medium — ⚪ Neutral
+**The Best Scenic Short Hike in Every State - Is Your Favorite on the List ?** — 2026-12-15 — 🟡 Low — ⚪ Neutral
 
 
 
-_Solution plays:_ Azure AI  
-_Microsoft angle:_ Potential Azure AI opportunity — align outreach to this signal.
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://openthemagazine.com/politics/karthigai-deepam-row-ram-madhav-accuses-vijay-government-of-defying-supreme-court-order)
+[Read →](https://www.aol.com/articles/best-scenic-short-hike-every-020000000.html)
+
+### Alight
+**Netanyahu Says Hell  Light the Streets on Fire  - TPM – Talking Points Memo** — 2026-12-14 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://talkingpointsmemo.com/edblog/the-backchannel/netanyahu-says-hell-light-the-streets-on-fire)
+
+### FREDDIE MAC
+**Today mortgage rates : 30 - year fixed 6 . 75 %– 7 . 5 % as posted lender rates hold across the board** — 2026-12-14 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.aol.com/articles/today-mortgage-rates-30-fixed-171023000.html)
 
 ### WESTERN UNION
 **The jungle playbook : How the EU can adapt to survive – European Council on Foreign Relations** — 2026-12-08 — 🟡 Low — ⚪ Neutral
@@ -67,24 +82,6 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 
 [Read →](https://ecfr.eu/publication/the-jungle-playbook-how-the-eu-can-adapt-to-survive/)
 
-### FREEDOM MORTGAGE CORPORATION
-**Daily News Brief | December 7 , 2026** — 2026-12-07 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.eyeonannapolis.net/2026/12/daily-news-brief-december-7-2026/)
-
-### M & T BANK
-**U2 adds second Baltimore show in 2027 because of high demand** — 2026-12-03 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.baltimoresun.com/2026/12/02/u2-adds-baltimore-show/)
-
 ### NATIONSTAR MORTGAGE
 **Homeowner sues Mr . Cooper over two ignored loan modifications** — 2026-12-01 — 🟡 Low — ⚪ Neutral
 
@@ -94,14 +91,14 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 
 [Read →](https://www.mpamag.com/us/mortgage-industry/market-updates/homeowner-sues-mr-cooper-over-two-ignored-loan-modifications/599472)
 
-### FIRST CITIZENS BANK & TRUST COMPANY
-**Indiana based United Fidelity Bank assets assumed by First - Citizens Bank** — 2026-11-29 — 🟡 Low — ⚪ Neutral
+### GREEN DOT CORPORATION
+**Can Hurricanes slow down Wake Forest high - powered offense ?** — 2026-12-01 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://highlandcountypress.com/index.php/news/indiana-based-united-fidelity-bank-assets-assumed-first-citizens-bank)
+[Read →](https://www.sun-sentinel.com/2026/12/01/um-wake-defense/)
 
 ### ARVEST BANK GROUP
 **1 person dies in rollover crash in Independence on Friday** — 2026-11-28 — 🟡 Low — ⚪ Neutral
@@ -112,14 +109,14 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 
 [Read →](https://www.kmbc.com/article/independence-deadly-crash-jeep-rollover-noland-road/74552241)
 
-### REGIONS FINANCIAL CORPORATION
-**Vijay meets alliance leaders ,   assures action on key issues - News Today** — 2026-11-24 — 🟡 Low — ⚪ Neutral
+### CITIZENS FINANCIAL GROUP
+**Letters | The Arkansas Democrat - Gazette - Arkansa Best News Source** — 2026-11-28 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://newstodaynet.com/2026/11/24/vijay-meets-alliance-leaders-assures-action-on-key-issues/)
+[Read →](https://www.arkansasonline.com/news/2026/nov/28/letters/)
 
 ### Flagstar Bank
 **Tag : flood _ disaster _ protection _ act** — 2026-11-24 — 🟡 Low — ⚪ Neutral
@@ -139,37 +136,20 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 
 [Read →](https://www.pinstripealley.com/yankees-roster/215329/yankees-free-agent-target-hiromi-itoh-rumors-npb-starting-pitcher-rotation-kaima-taira)
 
-### ZIONS BANK CORPORATION
-**Town Talk | Life | idahopress . com** — 2026-11-21 — 🟡 Low — ⚪ Neutral
+### Valley National Bank
+**Erebor Bank blends startup energy with midwest values to win $8B assets in under a year** — 2026-11-24 — 🟡 Low — 🟢 Positive
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](http://www.idahopress.com/community/life/town-talk/article_01ce6a6d-94f3-44d1-a972-951fd9827523.html)
-
-### WOODFOREST NATIONAL BANK
-**Mechanicsburg , Pa ., woman accused of embezzling $16 , 000 from bank** — 2026-11-20 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.wgal.com/article/pa-mechanicsburg-woman-accused-of-embezzling-woodforest-national-bank/74481156)
-
-### Jack Henry & Associates Inc.
-**Sam Harper confirmed to debut in Australia T20I series opener against England** — 2026-11-20 — 🟡 Low — 🟢 Positive
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.prokerala.com/news/articles/a1838886.html)
+[Read →](https://nypost.com/2026/11/24/business/erebor-bank-blends-startup-energy-with-midwest-values-to-win-8b-assets-in-under-a-year/)
 
 ---
 
-<details><summary>Accounts with no material news this cycle (76)</summary>
+<details><summary>Accounts with no material news this cycle (78)</summary>
 
+- REGIONS FINANCIAL CORPORATION
 - REPUBLIC FINANCE
 - Simmons First National Bank Corporation
 - Advisor360
@@ -189,7 +169,6 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - South State Bank
 - State Employees Credit Union
 - SYNOVUS FINANCIAL CORP
-- Alight
 - DOVENMUEHLE MORTGAGE INC
 - OneMain Financial
 - Rock Holding Inc.
@@ -200,6 +179,7 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - FHLB OF DALLAS
 - FROST NATIONAL BANK
 - Texas Capital Bank
+- WOODFOREST NATIONAL BANK
 - CARRINGTON MORTGAGE SERVICE
 - EAST WEST BANCORP INC
 - Midland Credit Management
@@ -212,17 +192,18 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - Old National Bancorp
 - TRANS UNION CORPORATION
 - Wintrust Financial Corporation
+- ZIONS BANK CORPORATION
 - Co-op Financial Services
 - EXETER FINANCE CORP
 - Movement Mortgage
 - COMERICA INC
 - FAIRWAY MORTGAGE ACCOUNT OFC
+- FREEDOM MORTGAGE CORPORATION
 - GREYSTONE SERVICING CORP
 - Navient
 - NORTHWEST SAVINGS BANK
 - Roundpoint Mortgage Servicing
 - AUTOBOOKS
-- FREDDIE MAC
 - Synchrony Financial
 - WEBSTER BANK
 - Edfinancial Services
@@ -238,16 +219,16 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - DUCK CREEK TECHNOLOGIES INC
 - Elevate Credit
 - FACTSET RESEARCH SYSTEMS
-- GREEN DOT CORPORATION
+- Jack Henry & Associates Inc.
+- FIRST CITIZENS BANK & TRUST COMPANY
 - LENDINGTREE.COM
 - VYSTAR CREDIT UNION
 - CENLAR FSB INC
-- CITIZENS FINANCIAL GROUP
 - COMENITY SERVICES LLC
+- M & T BANK
 - United Wholesale Mortgage
-- Valley National Bank
 
 </details>
 
 ---
-_Auto-generated on December 12, 2026._
+_Auto-generated on December 15, 2026._
