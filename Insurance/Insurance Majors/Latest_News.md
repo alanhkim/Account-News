@@ -1,8 +1,8 @@
 # Latest News — Insurance Majors
 
-**Updated:** December 15, 2026  
+**Updated:** December 16, 2026  
 **Accounts tracked:** 81  
-**Accounts with news this cycle:** 13  
+**Accounts with news this cycle:** 10  
 
 ---
 
@@ -10,58 +10,48 @@
 
 | | Account | Headline | Date | Impact | Sentiment | Triggers | Solution plays | Link |
 |---|---|---|---|---|---|---|---|---|
-| ![](https://www.google.com/s2/favicons?domain=seniorhousingnews.com&sz=32) | **REINSURANCE GROUP OF AMERICA** | K4Connect Raises $12 Million to Continue Aggressive Growth | 2026-12-14 | 🔴 High | 🟢 Positive | M&A | — | [link](https://seniorhousingnews.com/2018/10/23/k4connect-closes-12-million-series-b-funding-round/) |
-| ![](https://www.google.com/s2/favicons?domain=www.aol.com&sz=32) | **MUTUAL OF OMAHA** | Im a Financial Advisor : Telling These 3 Money Lies to Yourself Will Keep You Broke | 2026-12-10 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.aol.com/articles/im-financial-advisor-telling-3-132309000.html) |
-| ![](https://www.google.com/s2/favicons?domain=www.royalgazette.com&sz=32) | **ARCH CAPITAL GROUP LTD** | Abir elects first Bermudian chairman | 2026-12-10 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.royalgazette.com/reinsurance/business/article/20261210/abir-elects-first-bermudian-chairman/) |
-| ![](https://www.google.com/s2/favicons?domain=slguardian.org&sz=32) | **National Life Group** | The Five - Power Diplomatic Gambit | 2026-12-09 | 🟡 Low | ⚪ Neutral | — | — | [link](https://slguardian.org/the-five-power-diplomatic-gambit/) |
+| ![](https://www.google.com/s2/favicons?domain=www.medicaldaily.com&sz=32) | **EQUITABLE** | IVF Patients Paying Hundreds per Box for Crinone Get an FDA - Approved First Generic , with Launch Timing Unknown | 2026-12-16 | 🟠 Medium | ⚪ Neutral | Product Launch | — | [link](https://www.medicaldaily.com/fda-approves-first-generic-crinone-ivf-gel-482413) |
+| ![](https://www.google.com/s2/favicons?domain=www.kten.com&sz=32) | **GENERAL REINSURANCE COMPANY** | Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ | 2026-12-15 | 🟠 Medium | ⚪ Neutral | — | Copilot | [link](https://www.kten.com/news/business/billionaire-warren-buffett-leaves-money-for-his-family-and-all-the-longtime-employees-at-his/article_5a1c754e-0155-5194-998e-1302e8b7a01b.html) |
+| ![](https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=32) | **ARTHUR J GALLAGHER & CO** | Defensive stocks analysts like as the AI trade falters | 2026-11-29 | 🟠 Medium | ⚪ Neutral | — | Azure AI | [link](https://www.cnbc.com/2026/11/29/ai-trade-defensive-stocks-analyst-picks.html) |
 | ![](https://www.google.com/s2/favicons?domain=247wallst.com&sz=32) | **Genworth** | He Will Choose a $129 , 575 - a - Year Nursing Home for His Wife Because It Feels Like Home . It Doesnt Take Medicaid , So When Their Savings Run Out , She Can Be Told to Leave | 2026-12-05 | 🟡 Low | ⚪ Neutral | — | — | [link](https://247wallst.com/personal-finance/2026/12/05/he-will-choose-a-129575-a-year-nursing-home-for-his-wife-because-it-feels-like-home-it-doesnt-take-medicaid-so-when-their-savings-run-out-she-can-be-told-to-leave/) |
+| ![](https://www.google.com/s2/favicons?domain=www.readingeagle.com&sz=32) | **MARKEL** | Eagle Joe Milton has a Hall of Famer in his corner | 2026-12-04 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.readingeagle.com/2026/12/04/eagles-joe-milton-has-a-hall-of-famer-in-his-corner/) |
 | ![](https://www.google.com/s2/favicons?domain=www.knau.org&sz=32) | **STANDARD INSURANCE CO** | Mudslides , rafts and 10 inches of rain : Thousand Oaks mayor discusses storm recovery | 2026-12-04 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.knau.org/2026-12-03/mudslides-rafts-and-10-inches-of-rain-thousand-oaks-mayor-discusses-storm-recovery) |
+| ![](https://www.google.com/s2/favicons?domain=www.trend.az&sz=32) | **COUNTRY FINANCIAL SERVICES INC** | Citi opens new European headquarters in Dublin after $650 million investment | 2026-12-04 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.trend.az/world/4253756.html) |
 | ![](https://www.google.com/s2/favicons?domain=www.wltx.com&sz=32) | **aflac** | Columbia police headquarters move nears completion as city weighs future of municipal court | 2026-12-03 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.wltx.com/article/news/local/columbia-police-headquarters-municipal-court/101-8b2e092f-1a45-436e-9978-2b2565da92da) |
-| ![](https://www.google.com/s2/favicons?domain=www.wpxi.com&sz=32) | **ACRISURE LLC** | Proposal would keep Steelers in Pittsburgh for next 20 years , invest $455M in Acrisure Stadium | 2026-12-03 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.wpxi.com/news/local/proposal-would-keep-steelers-pittsburgh-next-20-years-invest-455m-acrisure-stadium/BMK7BOR3WRFRPB73DIOSK6K5V4/) |
 | ![](https://www.google.com/s2/favicons?domain=collider.com&sz=32) | **Loews Corp** | The 10 Best Epic Movies in Film History , Ranked | 2026-12-03 | 🟡 Low | ⚪ Neutral | — | — | [link](https://collider.com/best-epic-movies-film-history/) |
-| ![](https://www.google.com/s2/favicons?domain=www.arkansasonline.com&sz=32) | **American National Insurance Co** | Camp Hope is on Anderson mind \| The Arkansas Democrat - Gazette - Arkansa Best News Source | 2026-11-29 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.arkansasonline.com/news/2026/nov/29/camp-hope-is-on-andersons-mind/) |
-| ![](https://www.google.com/s2/favicons?domain=www.westernnebraskaobserver.com&sz=32) | **FARM BUREAU FINANCIAL SERVICES** | FFA helps put Thanksgiving dinner on 65 ! imball County tables | 2026-11-28 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.westernnebraskaobserver.com/article/1562,ffa-helps-put-thanksgiving-dinner-on-65-imball-county-tables) |
-| ![](https://www.google.com/s2/favicons?domain=www.thedailynewsonline.com&sz=32) | **ERIE INSURANCE GROUP** | Kopp , Barbara J . ( nee Tinkham ) | 2026-11-25 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.thedailynewsonline.com/obituaries/kopp-barbara-j-nee-tinkham/article_2c79dfd2-6400-4c9d-9440-8c2705e32483.html) |
 | ![](https://www.google.com/s2/favicons?domain=www.fool.com&sz=32) | **Assurant** | Assurant : 3 Key Takeaways for Long - Term Investors | 2026-11-24 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.fool.com/earnings/takeaways/2026/11/23/assurant-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001) |
 
 ## Detail
 
-### REINSURANCE GROUP OF AMERICA
-**K4Connect Raises $12 Million to Continue Aggressive Growth** — 2026-12-14 — 🔴 High — 🟢 Positive
+### EQUITABLE
+**IVF Patients Paying Hundreds per Box for Crinone Get an FDA - Approved First Generic , with Launch Timing Unknown** — 2026-12-16 — 🟠 Medium — ⚪ Neutral
 
 
 
-_Trigger events:_ M&A  
+_Trigger events:_ Product Launch  
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://seniorhousingnews.com/2018/10/23/k4connect-closes-12-million-series-b-funding-round/)
+[Read →](https://www.medicaldaily.com/fda-approves-first-generic-crinone-ivf-gel-482413)
 
-### MUTUAL OF OMAHA
-**Im a Financial Advisor : Telling These 3 Money Lies to Yourself Will Keep You Broke** — 2026-12-10 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.aol.com/articles/im-financial-advisor-telling-3-132309000.html)
-
-### ARCH CAPITAL GROUP LTD
-**Abir elects first Bermudian chairman** — 2026-12-10 — 🟡 Low — ⚪ Neutral
+### GENERAL REINSURANCE COMPANY
+**Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ** — 2026-12-15 — 🟠 Medium — ⚪ Neutral
 
 
 
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+_Solution plays:_ Copilot  
+_Microsoft angle:_ Potential Copilot opportunity — align outreach to this signal.
 
-[Read →](https://www.royalgazette.com/reinsurance/business/article/20261210/abir-elects-first-bermudian-chairman/)
+[Read →](https://www.kten.com/news/business/billionaire-warren-buffett-leaves-money-for-his-family-and-all-the-longtime-employees-at-his/article_5a1c754e-0155-5194-998e-1302e8b7a01b.html)
 
-### National Life Group
-**The Five - Power Diplomatic Gambit** — 2026-12-09 — 🟡 Low — ⚪ Neutral
+### ARTHUR J GALLAGHER & CO
+**Defensive stocks analysts like as the AI trade falters** — 2026-11-29 — 🟠 Medium — ⚪ Neutral
 
 
 
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+_Solution plays:_ Azure AI  
+_Microsoft angle:_ Potential Azure AI opportunity — align outreach to this signal.
 
-[Read →](https://slguardian.org/the-five-power-diplomatic-gambit/)
+[Read →](https://www.cnbc.com/2026/11/29/ai-trade-defensive-stocks-analyst-picks.html)
 
 ### Genworth
 **He Will Choose a $129 , 575 - a - Year Nursing Home for His Wife Because It Feels Like Home . It Doesnt Take Medicaid , So When Their Savings Run Out , She Can Be Told to Leave** — 2026-12-05 — 🟡 Low — ⚪ Neutral
@@ -72,6 +62,15 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 
 [Read →](https://247wallst.com/personal-finance/2026/12/05/he-will-choose-a-129575-a-year-nursing-home-for-his-wife-because-it-feels-like-home-it-doesnt-take-medicaid-so-when-their-savings-run-out-she-can-be-told-to-leave/)
 
+### MARKEL
+**Eagle Joe Milton has a Hall of Famer in his corner** — 2026-12-04 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.readingeagle.com/2026/12/04/eagles-joe-milton-has-a-hall-of-famer-in-his-corner/)
+
 ### STANDARD INSURANCE CO
 **Mudslides , rafts and 10 inches of rain : Thousand Oaks mayor discusses storm recovery** — 2026-12-04 — 🟡 Low — ⚪ Neutral
 
@@ -80,6 +79,15 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
 [Read →](https://www.knau.org/2026-12-03/mudslides-rafts-and-10-inches-of-rain-thousand-oaks-mayor-discusses-storm-recovery)
+
+### COUNTRY FINANCIAL SERVICES INC
+**Citi opens new European headquarters in Dublin after $650 million investment** — 2026-12-04 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.trend.az/world/4253756.html)
 
 ### aflac
 **Columbia police headquarters move nears completion as city weighs future of municipal court** — 2026-12-03 — 🟡 Low — ⚪ Neutral
@@ -90,15 +98,6 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 
 [Read →](https://www.wltx.com/article/news/local/columbia-police-headquarters-municipal-court/101-8b2e092f-1a45-436e-9978-2b2565da92da)
 
-### ACRISURE LLC
-**Proposal would keep Steelers in Pittsburgh for next 20 years , invest $455M in Acrisure Stadium** — 2026-12-03 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.wpxi.com/news/local/proposal-would-keep-steelers-pittsburgh-next-20-years-invest-455m-acrisure-stadium/BMK7BOR3WRFRPB73DIOSK6K5V4/)
-
 ### Loews Corp
 **The 10 Best Epic Movies in Film History , Ranked** — 2026-12-03 — 🟡 Low — ⚪ Neutral
 
@@ -107,33 +106,6 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
 [Read →](https://collider.com/best-epic-movies-film-history/)
-
-### American National Insurance Co
-**Camp Hope is on Anderson mind | The Arkansas Democrat - Gazette - Arkansa Best News Source** — 2026-11-29 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.arkansasonline.com/news/2026/nov/29/camp-hope-is-on-andersons-mind/)
-
-### FARM BUREAU FINANCIAL SERVICES
-**FFA helps put Thanksgiving dinner on 65 ! imball County tables** — 2026-11-28 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.westernnebraskaobserver.com/article/1562,ffa-helps-put-thanksgiving-dinner-on-65-imball-county-tables)
-
-### ERIE INSURANCE GROUP
-**Kopp , Barbara J . ( nee Tinkham )** — 2026-11-25 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.thedailynewsonline.com/obituaries/kopp-barbara-j-nee-tinkham/article_2c79dfd2-6400-4c9d-9440-8c2705e32483.html)
 
 ### Assurant
 **Assurant : 3 Key Takeaways for Long - Term Investors** — 2026-11-24 — 🟡 Low — ⚪ Neutral
@@ -146,9 +118,11 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 
 ---
 
-<details><summary>Accounts with no material news this cycle (68)</summary>
+<details><summary>Accounts with no material news this cycle (71)</summary>
 
+- American National Insurance Co
 - Berkshire Hathaway Direct Insurance Company
+- MUTUAL OF OMAHA
 - PROSPERITY LIFE GROUP
 - Tokio Marine Group
 - UNITED SERVICES AUTOMOBILE ASSOCIATION (USAA)
@@ -159,6 +133,7 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - SOUTHERN FARM BUREAU CASUALTY
 - Southern Farm Bureau Life Insurance Co Inc
 - AmWINS Group
+- ERIE INSURANCE GROUP
 - GEORGIA FARM BUREAU MUTUAL INS
 - Guard Insurance
 - NSM Insurance Group
@@ -177,24 +152,22 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - USI INSURANCE
 - W R BERKLEY CORPORATION
 - Corebridge Financial
+- REINSURANCE GROUP OF AMERICA
 - Sedgwick Claims Management Services, Inc.
 - Stewart Title Guaranty Company
 - ASURION INSURANCE SERVICES INC
 - BROWN AND BROWN, Inc.
-- MARKEL
 - AAA INSURANCE GROUP
 - Milliman USA
 - AMERICAN FAMILY CORPORATION
-- ARTHUR J GALLAGHER & CO
 - TRUSTMARK INSURANCE COMPANY
 - AEGON USA
 - AMTrust Financial Services INC
-- COUNTRY FINANCIAL SERVICES INC
 - AXIS SPECIALTY US SERVICES INC
 - FM GLOBAL
-- GENERAL REINSURANCE COMPANY
 - U N U M LIFE INSURANCE COMPANY
 - AAA AUTO CLUB INSURANCE ASSOCIATION
+- ACRISURE LLC
 - AMERICAN FINANCIAL GROUP INC
 - CINCINNATI INSURANCE COMPANIES
 - CNO Services, LLC
@@ -203,21 +176,23 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - Jewelers Mutual Insurance
 - OLD REPUBLIC INTERNATIONAL
 - SENTRY INSURANCE A MUTUAL CO
+- FARM BUREAU FINANCIAL SERVICES
 - Hub International
 - Kemper Corporation
 - LOCKTON INSURANCE AGENCY
 - SHELTER INSURANCE COMPANY
 - AMYNTA GROUP
+- ARCH CAPITAL GROUP LTD
 - C V STARR
 - EVEREST GLOBAL SERVICES
 - NEW YORK LIFE INSURANCE COMPANY
 - QBE REINSURANCE SYDNEY REINSURANCE
 - TRANSATLANTIC REINSURANCE
-- EQUITABLE
 - GUARDIAN LIFE INSURANCE CO
+- National Life Group
 - TRAVELERS PROPERTY & CASUALTY
 
 </details>
 
 ---
-_Auto-generated on December 15, 2026._
+_Auto-generated on December 16, 2026._

@@ -1,17 +1,34 @@
 {
-  "generated": "2026-12-15",
-  "generated_human": "December 15, 2026",
+  "generated": "2026-12-16",
+  "generated_human": "December 16, 2026",
   "counts": {
     "accounts_total": 284,
-    "with_news": 3,
-    "high": 0
+    "with_news": 7,
+    "high": 1
   },
   "verticals": [
     {
       "top": "Banking",
       "sub": "Banking Majors",
-      "count": 0,
-      "items": []
+      "count": 1,
+      "items": [
+        {
+          "account": "Insurity",
+          "title": "FFVA Mutual Named Automation Champion at Insurity 2026 Excellence in AI & Insurance Awards Ceremony",
+          "url": "https://www.northernnews.ca/press-releases/business-wire/ffva-mutual-named-automation-champion-at-insuritys-2026-excellence-in-ai-insurance-awards-ceremony/",
+          "date": "2026-11-19",
+          "level": "Medium",
+          "summary": "",
+          "impact": "Potential Azure AI opportunity — align outreach to this signal.",
+          "plays": [
+            "Azure AI"
+          ],
+          "triggers": [],
+          "sentiment": "Neutral",
+          "image": "https://cts.businesswire.com/ct/CT?id=bwnews&sty=20261119955478r1&sid=cnpm5&distro=ftp",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.northernnews.ca&sz=32"
+        }
+      ]
     },
     {
       "top": "Banking",
@@ -19,20 +36,22 @@
       "count": 1,
       "items": [
         {
-          "account": "Bank of America",
-          "title": "Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ",
-          "url": "https://www.kten.com/news/business/billionaire-warren-buffett-leaves-money-for-his-family-and-all-the-longtime-employees-at-his/article_5a1c754e-0155-5194-998e-1302e8b7a01b.html",
-          "date": "2026-12-15",
-          "level": "Medium",
+          "account": "JPMORGAN CHASE",
+          "title": "Morgan Stanley , Goldman data center debt fees top energy deals",
+          "url": "https://www.spokesman.com/stories/2026/dec/15/morgan-stanley-goldman-data-center-debt-fees-top-e/",
+          "date": "2026-12-16",
+          "level": "High",
           "summary": "",
-          "impact": "Potential Copilot opportunity — align outreach to this signal.",
+          "impact": "Potential Fabric opportunity — align outreach to this signal.",
           "plays": [
-            "Copilot"
+            "Fabric"
           ],
-          "triggers": [],
+          "triggers": [
+            "M&A"
+          ],
           "sentiment": "Neutral",
           "image": "",
-          "favicon": "https://www.google.com/s2/favicons?domain=www.kten.com&sz=32"
+          "favicon": "https://www.google.com/s2/favicons?domain=www.spokesman.com&sz=32"
         }
       ]
     },
@@ -84,14 +103,64 @@
     {
       "top": "Insurance",
       "sub": "Insurance Majors",
-      "count": 0,
-      "items": []
+      "count": 2,
+      "items": [
+        {
+          "account": "GENERAL REINSURANCE COMPANY",
+          "title": "Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ",
+          "url": "https://www.kten.com/news/business/billionaire-warren-buffett-leaves-money-for-his-family-and-all-the-longtime-employees-at-his/article_5a1c754e-0155-5194-998e-1302e8b7a01b.html",
+          "date": "2026-12-15",
+          "level": "Medium",
+          "summary": "",
+          "impact": "Potential Copilot opportunity — align outreach to this signal.",
+          "plays": [
+            "Copilot"
+          ],
+          "triggers": [],
+          "sentiment": "Neutral",
+          "image": "",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.kten.com&sz=32"
+        },
+        {
+          "account": "ARTHUR J GALLAGHER & CO",
+          "title": "Defensive stocks analysts like as the AI trade falters",
+          "url": "https://www.cnbc.com/2026/11/29/ai-trade-defensive-stocks-analyst-picks.html",
+          "date": "2026-11-29",
+          "level": "Medium",
+          "summary": "",
+          "impact": "Potential Azure AI opportunity — align outreach to this signal.",
+          "plays": [
+            "Azure AI"
+          ],
+          "triggers": [],
+          "sentiment": "Neutral",
+          "image": "https://image.cnbcfm.com/api/v1/image/108238447-1765215916714-gettyimages-2250121824-US_STOCKS.jpeg?v=1765215960",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=32"
+        }
+      ]
     },
     {
       "top": "Insurance",
       "sub": "Insurance Strategic",
-      "count": 0,
-      "items": []
+      "count": 1,
+      "items": [
+        {
+          "account": "GEICO",
+          "title": "Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ",
+          "url": "https://www.kten.com/news/business/billionaire-warren-buffett-leaves-money-for-his-family-and-all-the-longtime-employees-at-his/article_5a1c754e-0155-5194-998e-1302e8b7a01b.html",
+          "date": "2026-12-15",
+          "level": "Medium",
+          "summary": "",
+          "impact": "Potential Copilot opportunity — align outreach to this signal.",
+          "plays": [
+            "Copilot"
+          ],
+          "triggers": [],
+          "sentiment": "Neutral",
+          "image": "",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.kten.com&sz=32"
+        }
+      ]
     }
   ]
 }

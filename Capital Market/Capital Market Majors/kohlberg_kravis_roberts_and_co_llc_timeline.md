@@ -1,9 +1,9 @@
 # KOHLBERG KRAVIS ROBERTS & CO LLC — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 15, 2026.
+Rolling history of tracked news (last 90 days). Updated December 16, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
-| 2026-12-01 | Today Happenings : November 30 , 2026 \ | South Peace News | 🟡 Low | ⚪ Neutral | [link](https://www.southpeacenews.com/todays-happenings-november-30-2026/) |
+| 2026-12-01 | Today Happenings : November 30 , 2026 \| South Peace News | 🟡 Low | ⚪ Neutral | [link](https://www.southpeacenews.com/todays-happenings-november-30-2026/) |
 | 2026-11-06 | Form 38 . 5b - DCC Energy PLC \ | Company Announcement | 🟡 Low | ⚪ Neutral | [link](https://www.investegate.co.uk/announcement/rns/dcc-energy-plc--dcc/form-38-5b-dcc-energy-plc/9863096) |
 | 2026-10-02 | Rule 38 . 5 _ A - DCC Energy plc \ | Company Announcement | 🟡 Low | ⚪ Neutral | [link](https://www.investegate.co.uk/announcement/rns/dcc-energy-plc--dcc/rule-38-5_a-dcc-energy-plc/9803823) |

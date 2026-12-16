@@ -1,0 +1,27 @@
+# ROCKEFELLER AND COMPANY
+
+**Sub-vertical:** Capital Market Majors  
+**News gathered:** December 16, 2026  
+**History:** see [`rockefeller_and_company_timeline.md`](rockefeller_and_company_timeline.md)  
+
+---
+
+## <img src="https://www.google.com/s2/favicons?domain=www.ucb.co.uk&sz=32" width="24" height="24" align="left" style="margin-right:8px" /> United Christian Broadcasters | Christian Media Charity
+
+| | |
+|---|---|
+| **Date** | 2026-12-15 |
+| **Potential impact** | 🟡 Low |
+| **Sentiment** | ⚪ Neutral |
+| **Trigger events** | — |
+| **Solution plays** | — |
+| **Source** | [www.ucb.co.uk](https://www.ucb.co.uk/word-for-today/207448) |
+
+**Summary.** 
+
+**Why it matters (Microsoft angle).** Account-planning context; no direct solution-play signal detected.
+
+[Read the article →](https://www.ucb.co.uk/word-for-today/207448)
+
+---
+_Auto-generated on December 16, 2026. News older than 90 days is pruned automatically._
