@@ -1,9 +1,10 @@
 # HILLTOP HOLDINGS — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 16, 2026.
+Rolling history of tracked news (last 90 days). Updated December 18, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-16 | Five luxury homes for sale in NSW with asking prices cut \| Illawarra Mercury | 🟡 Low | 🔴 Negative | [link](https://www.illawarramercury.com.au/story/9409010/five-luxury-homes-for-sale-in-nsw-with-asking-prices-cut/) |
 | 2026-12-15 | The Best Scenic Short Hike in Every State - Is Your Favorite on the List ? | 🟡 Low | ⚪ Neutral | [link](https://www.aol.com/articles/best-scenic-short-hike-every-020000000.html) |
 | 2026-12-09 | Karthigai Deepam Controversy : Ram Madhav Slams Vijay Government for Ignoring Supreme Court Order | 🟠 Medium | ⚪ Neutral | [link](https://openthemagazine.com/politics/karthigai-deepam-row-ram-madhav-accuses-vijay-government-of-defying-supreme-court-order) |
 | 2026-12-03 | Spotify Wrapped 2026 : Bad Bunny breaks record no artist has matched | 🟡 Low | 🟢 Positive | [link](https://www.cairnspost.com.au/entertainment/music/spotify-wrapped-reveals-moststreamed-artist-of-2026-with-195-billion-streams/news-story/a649536a59c4c555163108923cee7efe?nk=14959dd5235af377da44266a73968ece-1796264196) |

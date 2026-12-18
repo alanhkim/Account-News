@@ -1,9 +1,10 @@
 # JPMORGAN CHASE — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 16, 2026.
+Rolling history of tracked news (last 90 days). Updated December 18, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-17 | OpenAI faces resistance from banks in bid for additional credit , sources say | 🟠 Medium | ⚪ Neutral | [link](https://jamaica-gleaner.com/article/business/20261217/openai-faces-resistance-banks-bid-additional-credit-sources-say) |
 | 2026-12-16 | Morgan Stanley , Goldman data center debt fees top energy deals | 🔴 High | ⚪ Neutral | [link](https://www.spokesman.com/stories/2026/dec/15/morgan-stanley-goldman-data-center-debt-fees-top-e/) |
 | 2026-12-15 | S & P 500 drops 1 . 2 % after an early gain evaporates | 🟡 Low | ⚪ Neutral | [link](https://www.ironmountaindailynews.com/news/business/2026/12/sp-500-drops-1-2-after-an-early-gain-evaporates/) |
 | 2026-12-09 | EU Merger Rules Shift Power Toward Big Buyers | 🔴 High | ⚪ Neutral | [link](https://gfmag.com/capital-raising-corporate-finance/eu-merger-rules-shift-power-toward-big-buyers/) |

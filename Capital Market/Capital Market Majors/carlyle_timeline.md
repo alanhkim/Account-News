@@ -1,9 +1,10 @@
 # CARLYLE — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 16, 2026.
+Rolling history of tracked news (last 90 days). Updated December 18, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-15 | Robert  Bob  Keith Knutson , 64 - Enterprise Media | 🟡 Low | ⚪ Neutral | [link](https://www.nhtrib.com/articles/obituaries-newhamptontribune-2/robert-bob-keith-knutson-64/) |
 | 2026-12-09 | Are Luxury Jazz Clubs the New Luxury Book Clubs ? | 🟡 Low | ⚪ Neutral | [link](https://www.highsnobiety.com/p/jazz-luxury-miu-miu-new/) |
 | 2026-12-02 | Barn report : Prioritizing caregiver education at The Maschhoffs drives results | 🔴 High | ⚪ Neutral | [link](https://www.thepigsite.com/articles/barn-report-prioritizing-caregiver-education-at-the-maschhoffs-drives-results) |
 | 2026-11-14 | Residents in CA Agricultural Town Face Down ICE Facility and Amazon Data Center | 🟠 Medium | ⚪ Neutral | [link](https://truthout.org/articles/residents-in-ca-agricultural-town-face-down-ice-facility-and-amazon-data-center/) |

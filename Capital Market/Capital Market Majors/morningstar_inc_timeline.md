@@ -1,9 +1,10 @@
 # MORNINGSTAR INC — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 16, 2026.
+Rolling history of tracked news (last 90 days). Updated December 18, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-15 | Oracle next move could rattle more than its own stock | 🟡 Low | ⚪ Neutral | [link](https://www.aol.com/articles/oracles-next-move-could-rattle-000300000.html) |
 | 2026-12-04 | At Least 50 % Below Where It Should Be : Futurum CEO Sees Nvidia Stock Soaring Past $300 if It Can Leave China Chaos Behind | 🟠 Medium | ⚪ Neutral | [link](https://www.aol.com/articles/least-50-below-where-futurum-094124000.html) |
 | 2026-12-02 | SEC says proxy voting is optional for advisers with passive clients | 🟠 Medium | ⚪ Neutral | [link](https://www.investmentnews.com/regulation-legal-compliance/sec-says-proxy-voting-is-optional-for-advisers-with-passive-clients/269296) |
 | 2026-11-30 | New dramas , archival docs , and classics light up Jerusalem Jewish Film Festival | 🟡 Low | 🟢 Positive | [link](http://www.jpost.com/israel-news/culture/article-916660) |

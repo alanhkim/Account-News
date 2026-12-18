@@ -1,9 +1,10 @@
 # MORGAN STANLEY — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 16, 2026.
+Rolling history of tracked news (last 90 days). Updated December 18, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-17 | OpenAI faces resistance from banks in bid for additional credit , sources say | 🟠 Medium | ⚪ Neutral | [link](https://jamaica-gleaner.com/article/business/20261217/openai-faces-resistance-banks-bid-additional-credit-sources-say) |
 | 2026-12-09 | EU Merger Rules Shift Power Toward Big Buyers | 🔴 High | ⚪ Neutral | [link](https://gfmag.com/capital-raising-corporate-finance/eu-merger-rules-shift-power-toward-big-buyers/) |
 | 2026-12-04 | Alibaba Stock Is Still Near a 52 - Week Low . Here Why Id Buy Before the End of This Year . | 🟡 Low | ⚪ Neutral | [link](https://www.fool.com/investing/2026/12/04/alibaba-stock-is-still-near-a-52-week-low-here-s-why-i-d-buy-before-the-end-of-this-year/) |
 | 2026-12-01 | Buy These 5 Software Stocks Using AI to Thrive , Morgan Stanley Says | 🟠 Medium | ⚪ Neutral | [link](https://www.businessinsider.com/stocks-to-buy-ai-adopters-monetization-software-saas-saaspocalypse-shopify-2026-11) |

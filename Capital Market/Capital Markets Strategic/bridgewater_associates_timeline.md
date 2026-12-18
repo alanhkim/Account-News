@@ -1,9 +1,10 @@
 # BRIDGEWATER ASSOCIATES — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 16, 2026.
+Rolling history of tracked news (last 90 days). Updated December 18, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-16 | Rising fertilizer costs are trimming the budgets of Christmas tree farmers | 🟡 Low | ⚪ Neutral | [link](https://www.wgbh.org/news/local/2026-12-16/rising-fertilizer-costs-are-trimming-the-budgets-of-christmas-tree-farmers) |
 | 2026-12-02 | May the legacy of Oracle of Omaha inspire generations of Americans : Bessent pays tribute to Warren Buffet | 🟡 Low | ⚪ Neutral | [link](http://www.hongkongherald.com/news/279478702/may-the-legacy-of-oracle-of-omaha-inspire-generations-of-americans-bessent-pays-tribute-to-warren-buffet) |
 | 2026-11-13 | History of QB trades tells us the Raiders hit the jackpot on Kirk Cousins deal | 🔴 High | ⚪ Neutral | [link](https://justblogbaby.com/history-of-qb-trades-tells-us-the-raiders-hit-the-jackpot-on-kirk-cousins-deal) |
 | 2026-10-02 | Kraken trade David Goyette to Flyers for Devin Kaplan | 🟡 Low | ⚪ Neutral | [link](https://www.yardbarker.com/nhl/articles/kraken_trade_david_goyette_to_flyers_for_devin_kaplan/s1_16958_44374919) |

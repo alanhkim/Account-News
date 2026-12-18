@@ -1,8 +1,8 @@
 # Latest News — Banking Strategic
 
-**Updated:** December 16, 2026  
+**Updated:** December 18, 2026  
 **Accounts tracked:** 15  
-**Accounts with news this cycle:** 4  
+**Accounts with news this cycle:** 3  
 
 ---
 
@@ -10,62 +10,52 @@
 
 | | Account | Headline | Date | Impact | Sentiment | Triggers | Solution plays | Link |
 |---|---|---|---|---|---|---|---|---|
-| ![](https://www.google.com/s2/favicons?domain=www.spokesman.com&sz=32) | **JPMORGAN CHASE** | Morgan Stanley , Goldman data center debt fees top energy deals | 2026-12-16 | 🔴 High | ⚪ Neutral | M&A | Fabric | [link](https://www.spokesman.com/stories/2026/dec/15/morgan-stanley-goldman-data-center-debt-fees-top-e/) |
-| ![](https://www.google.com/s2/favicons?domain=www.spokesman.com&sz=32) | **NAVY FEDERAL CREDIT UNION M** | Underlying U . S . producer prices rise as energy shock lingers | 2026-12-16 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.spokesman.com/stories/2026/dec/15/underlying-us-producer-prices-rise-as-energy-shock/) |
-| ![](https://www.google.com/s2/favicons?domain=www.businesstimes.com.sg&sz=32) | **US BANK** | Gold muted as rate hike bets weigh ; US inflation report in focus | 2026-12-15 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-muted-rate-hike-bets-weigh-us-inflation-report-focus) |
-| ![](https://www.google.com/s2/favicons?domain=www.cbs58.com&sz=32) | **FISERV Inc** | Buck Kyle Kuzma brings holiday cheer to 90 families through annual Golden Ticket event | 2026-12-04 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.cbs58.com/news/bucks-kyle-kuzma-brings-holiday-cheer-to-90-families-through-annual-golden-ticket-event) |
+| ![](https://www.google.com/s2/favicons?domain=jamaica-gleaner.com&sz=32) | **JPMORGAN CHASE** | OpenAI faces resistance from banks in bid for additional credit , sources say | 2026-12-17 | 🟠 Medium | ⚪ Neutral | — | Azure AI | [link](https://jamaica-gleaner.com/article/business/20261217/openai-faces-resistance-banks-bid-additional-credit-sources-say) |
+| ![](https://www.google.com/s2/favicons?domain=abc23.com&sz=32) | **NAVY FEDERAL CREDIT UNION M** | Falling gas prices provide a lift to consumers in time for holiday shopping season | 2026-12-16 | 🟡 Low | ⚪ Neutral | — | — | [link](https://abc23.com/news/nation-world/falling-gas-prices-provide-a-lift-to-consumers-in-time-for-holiday-shopping-season-retail-sales-black-friday-cyber-monday-gas-prices-inflation-economy) |
+| ![](https://www.google.com/s2/favicons?domain=www.post-gazette.com&sz=32) | **BNY Mellon** | Brandon McGinley : Pittsburgh should plan for a future without the BNY Mellon Center | 2026-11-29 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.post-gazette.com/pittsburgh/mcginley-downtown-bny-mellon-center-FMIYGPE5PVFZHHICZQFRDYDV3U/) |
 
 ## Detail
 
 ### JPMORGAN CHASE
-**Morgan Stanley , Goldman data center debt fees top energy deals** — 2026-12-16 — 🔴 High — ⚪ Neutral
+**OpenAI faces resistance from banks in bid for additional credit , sources say** — 2026-12-17 — 🟠 Medium — ⚪ Neutral
 
 
 
-_Trigger events:_ M&A  
-_Solution plays:_ Fabric  
-_Microsoft angle:_ Potential Fabric opportunity — align outreach to this signal.
+_Solution plays:_ Azure AI  
+_Microsoft angle:_ Potential Azure AI opportunity — align outreach to this signal.
 
-[Read →](https://www.spokesman.com/stories/2026/dec/15/morgan-stanley-goldman-data-center-debt-fees-top-e/)
+[Read →](https://jamaica-gleaner.com/article/business/20261217/openai-faces-resistance-banks-bid-additional-credit-sources-say)
 
 ### NAVY FEDERAL CREDIT UNION M
-**Underlying U . S . producer prices rise as energy shock lingers** — 2026-12-16 — 🟡 Low — ⚪ Neutral
+**Falling gas prices provide a lift to consumers in time for holiday shopping season** — 2026-12-16 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.spokesman.com/stories/2026/dec/15/underlying-us-producer-prices-rise-as-energy-shock/)
+[Read →](https://abc23.com/news/nation-world/falling-gas-prices-provide-a-lift-to-consumers-in-time-for-holiday-shopping-season-retail-sales-black-friday-cyber-monday-gas-prices-inflation-economy)
 
-### US BANK
-**Gold muted as rate hike bets weigh ; US inflation report in focus** — 2026-12-15 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-muted-rate-hike-bets-weigh-us-inflation-report-focus)
-
-### FISERV Inc
-**Buck Kyle Kuzma brings holiday cheer to 90 families through annual Golden Ticket event** — 2026-12-04 — 🟡 Low — ⚪ Neutral
+### BNY Mellon
+**Brandon McGinley : Pittsburgh should plan for a future without the BNY Mellon Center** — 2026-11-29 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.cbs58.com/news/bucks-kyle-kuzma-brings-holiday-cheer-to-90-families-through-annual-golden-ticket-event)
+[Read →](https://www.post-gazette.com/pittsburgh/mcginley-downtown-bny-mellon-center-FMIYGPE5PVFZHHICZQFRDYDV3U/)
 
 ---
 
-<details><summary>Accounts with no material news this cycle (11)</summary>
+<details><summary>Accounts with no material news this cycle (12)</summary>
 
 - FIS Global
 - FIDELITY NATIONAL FINANCIAL
+- FISERV Inc
 - TRUIST FINANCIAL
 - Wells Fargo & Company
+- US BANK
 - STATE STREET BOSTON CORPORATION
 - Dayforce US, Inc
-- BNY Mellon
 - P N C FINANCIAL CORP
 - Citigroup
 - Capital One
@@ -74,4 +64,4 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 </details>
 
 ---
-_Auto-generated on December 16, 2026._
+_Auto-generated on December 18, 2026._
