@@ -1,16 +1,16 @@
 {
-  "generated": "2026-12-18",
-  "generated_human": "December 18, 2026",
+  "generated": "2026-12-19",
+  "generated_human": "December 19, 2026",
   "counts": {
     "accounts_total": 284,
-    "with_news": 7,
+    "with_news": 11,
     "high": 1
   },
   "verticals": [
     {
       "top": "Banking",
       "sub": "Banking Majors",
-      "count": 4,
+      "count": 5,
       "items": [
         {
           "account": "Experian",
@@ -30,6 +30,22 @@
           "sentiment": "Neutral",
           "image": "https://cdn.images.express.co.uk/img/dynamic/23/1200x630/7275547.jpg",
           "favicon": "https://www.google.com/s2/favicons?domain=www.express.co.uk&sz=32"
+        },
+        {
+          "account": "Global Payments",
+          "title": "Asia Pacific Emerging as a Home for AI - powered Entrepreneurship , with Eight Markets in the Global Top 30 : Visa Report",
+          "url": "http://www.asiabulletin.com/news/279506523/asia-pacific-emerging-as-a-home-for-ai-powered-entrepreneurship-with-eight-markets-in-the-global-top-30-visa-report",
+          "date": "2026-12-16",
+          "level": "Medium",
+          "summary": "",
+          "impact": "Potential Azure AI opportunity — align outreach to this signal.",
+          "plays": [
+            "Azure AI"
+          ],
+          "triggers": [],
+          "sentiment": "Neutral",
+          "image": "",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.asiabulletin.com&sz=32"
         },
         {
           "account": "FREDDIE MAC",
@@ -87,9 +103,9 @@
       "count": 1,
       "items": [
         {
-          "account": "JPMORGAN CHASE",
-          "title": "OpenAI faces resistance from banks in bid for additional credit , sources say",
-          "url": "https://jamaica-gleaner.com/article/business/20261217/openai-faces-resistance-banks-bid-additional-credit-sources-say",
+          "account": "Bank of America",
+          "title": "Asian stocks rally as AI trades roar back , central banks loom",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/17/asian-stocks-rally-as-ai-trades-roar-back-central-banks-loom",
           "date": "2026-12-17",
           "level": "Medium",
           "summary": "",
@@ -99,16 +115,49 @@
           ],
           "triggers": [],
           "sentiment": "Neutral",
-          "image": "http://jamaica-gleaner.com/sites/default/files/styles/1_1_large/public/media/2026/07/12/8493033.jpg?a599a2&itok=GNudCC9n",
-          "favicon": "https://www.google.com/s2/favicons?domain=jamaica-gleaner.com&sz=32"
+          "image": "https://apicms.thestar.com.my/uploads/images/2026/12/17/4266913.png",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.thestar.com.my&sz=32"
         }
       ]
     },
     {
       "top": "Capital Market",
       "sub": "Capital Market Majors",
-      "count": 0,
-      "items": []
+      "count": 2,
+      "items": [
+        {
+          "account": "BERKSHIRE HATHAWAY INC",
+          "title": "Warren Buffett leaves millions to longtime employees in his will",
+          "url": "https://www.thenews.com.pk/latest/1427729-warren-buffett-leaves-millions-to-longtime-employees-in-his-will",
+          "date": "2026-12-15",
+          "level": "Medium",
+          "summary": "",
+          "impact": "Potential Copilot opportunity — align outreach to this signal.",
+          "plays": [
+            "Copilot"
+          ],
+          "triggers": [],
+          "sentiment": "Neutral",
+          "image": "https://www.thenews.com.pk/assets/uploads/2026-12-15/1427729_072636_updates.jpg",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.thenews.com.pk&sz=32"
+        },
+        {
+          "account": "Kroll, LLC",
+          "title": "Why New Orleans planners rejected data center zoning rules | Local Politics",
+          "url": "https://www.nola.com/news/politics/data-center-council-ban-city-planning-commission/article_af785034-f745-4b08-8d58-1d2965c4d3f7.html",
+          "date": "2026-12-04",
+          "level": "Medium",
+          "summary": "",
+          "impact": "Potential Fabric opportunity — align outreach to this signal.",
+          "plays": [
+            "Fabric"
+          ],
+          "triggers": [],
+          "sentiment": "Neutral",
+          "image": "https://bloximages.newyork1.vip.townnews.com/nola.com/content/tncms/assets/v3/editorial/7/1d/71d52c42-103d-5915-8947-6a65ad64d925/6ac3f4fa476e3.image.jpg?crop=1763%2C926%2C0%2C124",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.nola.com&sz=32"
+        }
+      ]
     },
     {
       "top": "Capital Market",
@@ -116,10 +165,10 @@
       "count": 1,
       "items": [
         {
-          "account": "MORGAN STANLEY",
-          "title": "OpenAI faces resistance from banks in bid for additional credit , sources say",
-          "url": "https://jamaica-gleaner.com/article/business/20261217/openai-faces-resistance-banks-bid-additional-credit-sources-say",
-          "date": "2026-12-17",
+          "account": "Brookfield Asset Management",
+          "title": "AI compute is emerging as new frontier for infrastructure investors : Brookfield",
+          "url": "https://www.dealstreetasia.com/stories/brookfield-ai-compute-emerging-frontier-504144",
+          "date": "2026-12-16",
           "level": "Medium",
           "summary": "",
           "impact": "Potential Azure AI opportunity — align outreach to this signal.",
@@ -128,24 +177,18 @@
           ],
           "triggers": [],
           "sentiment": "Neutral",
-          "image": "http://jamaica-gleaner.com/sites/default/files/styles/1_1_large/public/media/2026/07/12/8493033.jpg?a599a2&itok=GNudCC9n",
-          "favicon": "https://www.google.com/s2/favicons?domain=jamaica-gleaner.com&sz=32"
+          "image": "https://cdn.dealstreetasia.com/uploads/2026/07/2026-07-29T171147Z_1_LYNXMPEM6S1OE_RTROPTP_4_BROOKFIELD-RESULTS-1-scaled.jpg?fit=2560,1706",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.dealstreetasia.com&sz=32"
         }
       ]
     },
     {
       "top": "Insurance",
       "sub": "Insurance Majors",
-      "count": 0,
-      "items": []
-    },
-    {
-      "top": "Insurance",
-      "sub": "Insurance Strategic",
-      "count": 1,
+      "count": 2,
       "items": [
         {
-          "account": "GEICO",
+          "account": "GENERAL REINSURANCE COMPANY",
           "title": "Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ",
           "url": "https://www.kten.com/news/business/billionaire-warren-buffett-leaves-money-for-his-family-and-all-the-longtime-employees-at-his/article_5a1c754e-0155-5194-998e-1302e8b7a01b.html",
           "date": "2026-12-15",
@@ -159,8 +202,30 @@
           "sentiment": "Neutral",
           "image": "",
           "favicon": "https://www.google.com/s2/favicons?domain=www.kten.com&sz=32"
+        },
+        {
+          "account": "ARTHUR J GALLAGHER & CO",
+          "title": "Defensive stocks analysts like as the AI trade falters",
+          "url": "https://www.cnbc.com/2026/11/29/ai-trade-defensive-stocks-analyst-picks.html",
+          "date": "2026-11-29",
+          "level": "Medium",
+          "summary": "",
+          "impact": "Potential Azure AI opportunity — align outreach to this signal.",
+          "plays": [
+            "Azure AI"
+          ],
+          "triggers": [],
+          "sentiment": "Neutral",
+          "image": "https://image.cnbcfm.com/api/v1/image/108238447-1765215916714-gettyimages-2250121824-US_STOCKS.jpeg?v=1765215960",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=32"
         }
       ]
+    },
+    {
+      "top": "Insurance",
+      "sub": "Insurance Strategic",
+      "count": 0,
+      "items": []
     }
   ]
 }

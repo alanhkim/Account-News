@@ -1,9 +1,10 @@
 # Bank of America — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 18, 2026.
+Rolling history of tracked news (last 90 days). Updated December 19, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-17 | Asian stocks rally as AI trades roar back , central banks loom | 🟠 Medium | ⚪ Neutral | [link](https://www.thestar.com.my/business/business-news/2026/12/17/asian-stocks-rally-as-ai-trades-roar-back-central-banks-loom) |
 | 2026-12-15 | Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ | 🟠 Medium | ⚪ Neutral | [link](https://www.kten.com/news/business/billionaire-warren-buffett-leaves-money-for-his-family-and-all-the-longtime-employees-at-his/article_5a1c754e-0155-5194-998e-1302e8b7a01b.html) |
 | 2026-12-03 | Global Market Today : Asian stocks post modest gains , oil advances | 🟡 Low | 🟢 Positive | [link](https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-post-modest-gains-oil-advances/articleshow/136396125.cms) |
 | 2026-12-02 | Burbank , Illinois Bank of America teller tells Dunkin , PNC Bank , Chase Bank robbery suspect Sean Davis  not today , FBI says | 🟡 Low | ⚪ Neutral | [link](https://abc7chicago.com/post/burbank-illinois-bank-america-teller-tells-dunkin-pnc-chase-robbery-suspect-sean-davis-not-today-fbi-says/20108881/) |

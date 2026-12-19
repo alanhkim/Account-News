@@ -1,8 +1,8 @@
 # Latest News — Insurance Majors
 
-**Updated:** December 18, 2026  
+**Updated:** December 19, 2026  
 **Accounts tracked:** 81  
-**Accounts with news this cycle:** 8  
+**Accounts with news this cycle:** 14  
 
 ---
 
@@ -10,35 +10,72 @@
 
 | | Account | Headline | Date | Impact | Sentiment | Triggers | Solution plays | Link |
 |---|---|---|---|---|---|---|---|---|
-| ![](https://www.google.com/s2/favicons?domain=www.wsls.com&sz=32) | **AMERICAN FAMILY CORPORATION** | Donors pull $100M from billion - dollar charitable funds that froze Southern Poverty Law Center gifts | 2026-12-14 | 🔴 High | ⚪ Neutral | M&A | — | [link](https://www.wsls.com/news/politics/2026/12/14/donors-pull-100m-from-billion-dollar-charitable-funds-that-froze-southern-poverty-law-center-gifts/) |
-| ![](https://www.google.com/s2/favicons?domain=www.aol.com&sz=32) | **BROWN AND BROWN, Inc.** | Man cleared in Brown shooting says university and 2 newspapers defamed him | 2026-12-16 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.aol.com/articles/man-cleared-brown-shooting-says-232545000.html) |
+| ![](https://www.google.com/s2/favicons?domain=seniorhousingnews.com&sz=32) | **REINSURANCE GROUP OF AMERICA** | K4Connect Raises $12 Million to Continue Aggressive Growth | 2026-12-14 | 🔴 High | 🟢 Positive | M&A | — | [link](https://seniorhousingnews.com/2018/10/23/k4connect-closes-12-million-series-b-funding-round/) |
+| ![](https://www.google.com/s2/favicons?domain=www.westernadvocate.com.au&sz=32) | **National Life Group** | UK PM unveils sweeping 10 - year plan to reshape Britain | 2026-12-17 | 🟠 Medium | ⚪ Neutral | Product Launch | — | [link](https://www.westernadvocate.com.au/story/9411508/uk-pm-unveils-sweeping-10-year-plan-to-reshape-britain/) |
+| ![](https://www.google.com/s2/favicons?domain=www.kten.com&sz=32) | **GENERAL REINSURANCE COMPANY** | Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ | 2026-12-15 | 🟠 Medium | ⚪ Neutral | — | Copilot | [link](https://www.kten.com/news/business/billionaire-warren-buffett-leaves-money-for-his-family-and-all-the-longtime-employees-at-his/article_5a1c754e-0155-5194-998e-1302e8b7a01b.html) |
+| ![](https://www.google.com/s2/favicons?domain=www.insurancebusinessmag.com&sz=32) | **RISK STRATEGIES COMPANY** | How aviation war risk cover survived the Middle East conflict intact | 2026-12-03 | 🟠 Medium | ⚪ Neutral | — | Security | [link](https://www.insurancebusinessmag.com/us/news/risk-management/how-aviation-risk-cover-survived-the-middle-east-conflict-intact-599783.aspx) |
+| ![](https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=32) | **ARTHUR J GALLAGHER & CO** | Defensive stocks analysts like as the AI trade falters | 2026-11-29 | 🟠 Medium | ⚪ Neutral | — | Azure AI | [link](https://www.cnbc.com/2026/11/29/ai-trade-defensive-stocks-analyst-picks.html) |
 | ![](https://www.google.com/s2/favicons?domain=www.fox7austin.com&sz=32) | **AMERICAN FINANCIAL GROUP INC** | Americans enter 2027 with more optimism than recent years , poll finds | 2026-12-15 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.fox7austin.com/news/americans-enter-2027-more-optimism-than-recent-years-poll-finds) |
 | ![](https://www.google.com/s2/favicons?domain=www.aol.com&sz=32) | **MUTUAL OF OMAHA** | Im a Financial Advisor : Telling These 3 Money Lies to Yourself Will Keep You Broke | 2026-12-10 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.aol.com/articles/im-financial-advisor-telling-3-132309000.html) |
 | ![](https://www.google.com/s2/favicons?domain=www.royalgazette.com&sz=32) | **ARCH CAPITAL GROUP LTD** | Abir elects first Bermudian chairman | 2026-12-10 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.royalgazette.com/reinsurance/business/article/20261210/abir-elects-first-bermudian-chairman/) |
 | ![](https://www.google.com/s2/favicons?domain=www.wfdd.org&sz=32) | **Kemper Corporation** | The best cookbooks of 2026 for every kind of home cook | 2026-12-09 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.wfdd.org/arts/2026-12-09/the-best-cookbooks-of-2026-for-every-kind-of-home-cook) |
-| ![](https://www.google.com/s2/favicons?domain=www.readingeagle.com&sz=32) | **MARKEL** | Eagle Joe Milton has a Hall of Famer in his corner | 2026-12-04 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.readingeagle.com/2026/12/04/eagles-joe-milton-has-a-hall-of-famer-in-his-corner/) |
-| ![](https://www.google.com/s2/favicons?domain=openthemagazine.com&sz=32) | **Tokio Marine Group** | Why Warren Buffett Never Made His Big Bet in India : A Deep Dive | 2026-12-02 | 🟡 Low | ⚪ Neutral | — | — | [link](https://openthemagazine.com/business/warren-buffett-wanted-one-big-bet-in-india-why-didnt-he-make-it) |
+| ![](https://www.google.com/s2/favicons?domain=247wallst.com&sz=32) | **Genworth** | He Will Choose a $129 , 575 - a - Year Nursing Home for His Wife Because It Feels Like Home . It Doesnt Take Medicaid , So When Their Savings Run Out , She Can Be Told to Leave | 2026-12-05 | 🟡 Low | ⚪ Neutral | — | — | [link](https://247wallst.com/personal-finance/2026/12/05/he-will-choose-a-129575-a-year-nursing-home-for-his-wife-because-it-feels-like-home-it-doesnt-take-medicaid-so-when-their-savings-run-out-she-can-be-told-to-leave/) |
+| ![](https://www.google.com/s2/favicons?domain=www.trend.az&sz=32) | **COUNTRY FINANCIAL SERVICES INC** | Citi opens new European headquarters in Dublin after $650 million investment | 2026-12-04 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.trend.az/world/4253756.html) |
+| ![](https://www.google.com/s2/favicons?domain=www.wltx.com&sz=32) | **aflac** | Columbia police headquarters move nears completion as city weighs future of municipal court | 2026-12-03 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.wltx.com/article/news/local/columbia-police-headquarters-municipal-court/101-8b2e092f-1a45-436e-9978-2b2565da92da) |
+| ![](https://www.google.com/s2/favicons?domain=www.westernnebraskaobserver.com&sz=32) | **FARM BUREAU FINANCIAL SERVICES** | FFA helps put Thanksgiving dinner on 65 ! imball County tables | 2026-11-28 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.westernnebraskaobserver.com/article/1562,ffa-helps-put-thanksgiving-dinner-on-65-imball-county-tables) |
+| ![](https://www.google.com/s2/favicons?domain=www.thedailynewsonline.com&sz=32) | **ERIE INSURANCE GROUP** | Kopp , Barbara J . ( nee Tinkham ) | 2026-11-25 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.thedailynewsonline.com/obituaries/kopp-barbara-j-nee-tinkham/article_2c79dfd2-6400-4c9d-9440-8c2705e32483.html) |
 
 ## Detail
 
-### AMERICAN FAMILY CORPORATION
-**Donors pull $100M from billion - dollar charitable funds that froze Southern Poverty Law Center gifts** — 2026-12-14 — 🔴 High — ⚪ Neutral
+### REINSURANCE GROUP OF AMERICA
+**K4Connect Raises $12 Million to Continue Aggressive Growth** — 2026-12-14 — 🔴 High — 🟢 Positive
 
 
 
 _Trigger events:_ M&A  
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.wsls.com/news/politics/2026/12/14/donors-pull-100m-from-billion-dollar-charitable-funds-that-froze-southern-poverty-law-center-gifts/)
+[Read →](https://seniorhousingnews.com/2018/10/23/k4connect-closes-12-million-series-b-funding-round/)
 
-### BROWN AND BROWN, Inc.
-**Man cleared in Brown shooting says university and 2 newspapers defamed him** — 2026-12-16 — 🟡 Low — ⚪ Neutral
+### National Life Group
+**UK PM unveils sweeping 10 - year plan to reshape Britain** — 2026-12-17 — 🟠 Medium — ⚪ Neutral
 
 
 
+_Trigger events:_ Product Launch  
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.aol.com/articles/man-cleared-brown-shooting-says-232545000.html)
+[Read →](https://www.westernadvocate.com.au/story/9411508/uk-pm-unveils-sweeping-10-year-plan-to-reshape-britain/)
+
+### GENERAL REINSURANCE COMPANY
+**Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ** — 2026-12-15 — 🟠 Medium — ⚪ Neutral
+
+
+
+_Solution plays:_ Copilot  
+_Microsoft angle:_ Potential Copilot opportunity — align outreach to this signal.
+
+[Read →](https://www.kten.com/news/business/billionaire-warren-buffett-leaves-money-for-his-family-and-all-the-longtime-employees-at-his/article_5a1c754e-0155-5194-998e-1302e8b7a01b.html)
+
+### RISK STRATEGIES COMPANY
+**How aviation war risk cover survived the Middle East conflict intact** — 2026-12-03 — 🟠 Medium — ⚪ Neutral
+
+
+
+_Solution plays:_ Security  
+_Microsoft angle:_ Potential Security opportunity — align outreach to this signal.
+
+[Read →](https://www.insurancebusinessmag.com/us/news/risk-management/how-aviation-risk-cover-survived-the-middle-east-conflict-intact-599783.aspx)
+
+### ARTHUR J GALLAGHER & CO
+**Defensive stocks analysts like as the AI trade falters** — 2026-11-29 — 🟠 Medium — ⚪ Neutral
+
+
+
+_Solution plays:_ Azure AI  
+_Microsoft angle:_ Potential Azure AI opportunity — align outreach to this signal.
+
+[Read →](https://www.cnbc.com/2026/11/29/ai-trade-defensive-stocks-analyst-picks.html)
 
 ### AMERICAN FINANCIAL GROUP INC
 **Americans enter 2027 with more optimism than recent years , poll finds** — 2026-12-15 — 🟡 Low — ⚪ Neutral
@@ -76,31 +113,59 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 
 [Read →](https://www.wfdd.org/arts/2026-12-09/the-best-cookbooks-of-2026-for-every-kind-of-home-cook)
 
-### MARKEL
-**Eagle Joe Milton has a Hall of Famer in his corner** — 2026-12-04 — 🟡 Low — ⚪ Neutral
+### Genworth
+**He Will Choose a $129 , 575 - a - Year Nursing Home for His Wife Because It Feels Like Home . It Doesnt Take Medicaid , So When Their Savings Run Out , She Can Be Told to Leave** — 2026-12-05 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.readingeagle.com/2026/12/04/eagles-joe-milton-has-a-hall-of-famer-in-his-corner/)
+[Read →](https://247wallst.com/personal-finance/2026/12/05/he-will-choose-a-129575-a-year-nursing-home-for-his-wife-because-it-feels-like-home-it-doesnt-take-medicaid-so-when-their-savings-run-out-she-can-be-told-to-leave/)
 
-### Tokio Marine Group
-**Why Warren Buffett Never Made His Big Bet in India : A Deep Dive** — 2026-12-02 — 🟡 Low — ⚪ Neutral
+### COUNTRY FINANCIAL SERVICES INC
+**Citi opens new European headquarters in Dublin after $650 million investment** — 2026-12-04 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://openthemagazine.com/business/warren-buffett-wanted-one-big-bet-in-india-why-didnt-he-make-it)
+[Read →](https://www.trend.az/world/4253756.html)
+
+### aflac
+**Columbia police headquarters move nears completion as city weighs future of municipal court** — 2026-12-03 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.wltx.com/article/news/local/columbia-police-headquarters-municipal-court/101-8b2e092f-1a45-436e-9978-2b2565da92da)
+
+### FARM BUREAU FINANCIAL SERVICES
+**FFA helps put Thanksgiving dinner on 65 ! imball County tables** — 2026-11-28 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.westernnebraskaobserver.com/article/1562,ffa-helps-put-thanksgiving-dinner-on-65-imball-county-tables)
+
+### ERIE INSURANCE GROUP
+**Kopp , Barbara J . ( nee Tinkham )** — 2026-11-25 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.thedailynewsonline.com/obituaries/kopp-barbara-j-nee-tinkham/article_2c79dfd2-6400-4c9d-9440-8c2705e32483.html)
 
 ---
 
-<details><summary>Accounts with no material news this cycle (73)</summary>
+<details><summary>Accounts with no material news this cycle (67)</summary>
 
 - American National Insurance Co
 - Berkshire Hathaway Direct Insurance Company
 - PROSPERITY LIFE GROUP
+- Tokio Marine Group
 - UNITED SERVICES AUTOMOBILE ASSOCIATION (USAA)
 - AAA AUTO CLUB ENTERPRISES
 - AMERICAN FIDELITY
@@ -108,20 +173,16 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - PACIFIC LIFE INSURANCE CO
 - SOUTHERN FARM BUREAU CASUALTY
 - Southern Farm Bureau Life Insurance Co Inc
-- aflac
 - AmWINS Group
-- ERIE INSURANCE GROUP
 - GEORGIA FARM BUREAU MUTUAL INS
 - Guard Insurance
 - NSM Insurance Group
 - PROTECTIVE LIFE CORPORATION
 - ASSURED PARTNERS
-- Genworth
 - LINCOLN NATIONAL CORPORATION
 - TIH Insurance Holdings, LLC
 - Berkshire Hathaway Specialty Insurance Company
 - HARTFORD FIRE INSURANCE COMPANY
-- RISK STRATEGIES COMPANY
 - SELECTIVE INSURANCE
 - VERISK ANALYTICS
 - MASSACHUSETTS MUTUAL LIFE INSURANCE COMPANY
@@ -130,22 +191,21 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - USI INSURANCE
 - W R BERKLEY CORPORATION
 - Corebridge Financial
-- REINSURANCE GROUP OF AMERICA
 - Sedgwick Claims Management Services, Inc.
 - Stewart Title Guaranty Company
 - ASURION INSURANCE SERVICES INC
+- BROWN AND BROWN, Inc.
+- MARKEL
 - AAA INSURANCE GROUP
 - Milliman USA
 - STANDARD INSURANCE CO
-- ARTHUR J GALLAGHER & CO
+- AMERICAN FAMILY CORPORATION
 - TRUSTMARK INSURANCE COMPANY
 - AEGON USA
 - AMTrust Financial Services INC
 - Assurant
-- COUNTRY FINANCIAL SERVICES INC
 - AXIS SPECIALTY US SERVICES INC
 - FM GLOBAL
-- GENERAL REINSURANCE COMPANY
 - U N U M LIFE INSURANCE COMPANY
 - AAA AUTO CLUB INSURANCE ASSOCIATION
 - ACRISURE LLC
@@ -157,7 +217,6 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - Loews Corp
 - OLD REPUBLIC INTERNATIONAL
 - SENTRY INSURANCE A MUTUAL CO
-- FARM BUREAU FINANCIAL SERVICES
 - Hub International
 - LOCKTON INSURANCE AGENCY
 - SHELTER INSURANCE COMPANY
@@ -169,10 +228,9 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - TRANSATLANTIC REINSURANCE
 - EQUITABLE
 - GUARDIAN LIFE INSURANCE CO
-- National Life Group
 - TRAVELERS PROPERTY & CASUALTY
 
 </details>
 
 ---
-_Auto-generated on December 18, 2026._
+_Auto-generated on December 19, 2026._
