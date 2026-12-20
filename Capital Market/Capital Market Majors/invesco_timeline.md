@@ -1,9 +1,10 @@
 # INVESCO — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 19, 2026.
+Rolling history of tracked news (last 90 days). Updated December 20, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-16 | Microsoft Was the One Stock Retirees Never Worried About . It Just Fell 23 % in Six Weeks | 🟡 Low | ⚪ Neutral | [link](https://www.aol.com/articles/microsoft-one-stock-retirees-never-203748000.html) |
 | 2026-12-15 | S & P 500 drops 1 . 2 % after an early gain evaporates | 🟡 Low | ⚪ Neutral | [link](https://www.ironmountaindailynews.com/news/business/2026/12/sp-500-drops-1-2-after-an-early-gain-evaporates/) |
 | 2026-12-09 | Here Are My Top ETFs to Buy in 2027 and Hold for Decades | 🟡 Low | ⚪ Neutral | [link](https://www.aol.com/articles/top-etfs-buy-2027-hold-224301000.html) |
 | 2026-12-03 | SoftBank offloads Rs 1 , 882 crore Meesho stake | 🔴 High | ⚪ Neutral | [link](https://economictimes.indiatimes.com/markets/stocks/news/softbank-offloads-rs-1882-crore-meesho-stake/articleshow/136398154.cms) |

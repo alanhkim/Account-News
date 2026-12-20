@@ -1,8 +1,8 @@
 # Latest News — Banking Majors
 
-**Updated:** December 19, 2026  
+**Updated:** December 20, 2026  
 **Accounts tracked:** 91  
-**Accounts with news this cycle:** 15  
+**Accounts with news this cycle:** 9  
 
 ---
 
@@ -10,44 +10,17 @@
 
 | | Account | Headline | Date | Impact | Sentiment | Triggers | Solution plays | Link |
 |---|---|---|---|---|---|---|---|---|
-| ![](https://www.google.com/s2/favicons?domain=www.express.co.uk&sz=32) | **Experian** | From Premier Inn to Sainsbury - how to protect your cash in AI cyberattack surge \| Personal Finance \| Finance | 2026-12-17 | 🔴 High | ⚪ Neutral | Breach | Azure AI, Security | [link](https://www.express.co.uk/finance/personalfinance/2274655/premier-inn-sainsburys-cyberattack-protection) |
-| ![](https://www.google.com/s2/favicons?domain=seekingalpha.com&sz=32) | **HEALTHEQUITY INC** | Healthequity outlines fiscal 2027 revenue of $1 . 418B - $1 . 425B as it expands next - gen app rollout | 2026-12-02 | 🔴 High | 🟢 Positive | Earnings | — | [link](https://seekingalpha.com/news/4678442-healthequity-outlines-fiscal-2027-revenue-of-1_418b-1_425b-as-it-expands-next-gen-app-rollout) |
 | ![](https://www.google.com/s2/favicons?domain=www.asiabulletin.com&sz=32) | **Global Payments** | Asia Pacific Emerging as a Home for AI - powered Entrepreneurship , with Eight Markets in the Global Top 30 : Visa Report | 2026-12-16 | 🟠 Medium | ⚪ Neutral | — | Azure AI | [link](http://www.asiabulletin.com/news/279506523/asia-pacific-emerging-as-a-home-for-ai-powered-entrepreneurship-with-eight-markets-in-the-global-top-30-visa-report) |
-| ![](https://www.google.com/s2/favicons?domain=www.mortgagenewsdaily.com:443&sz=32) | **FREDDIE MAC** | Correspondent and Wholesale Products , AI Control Tool ; Webcasts ; Pulte to Move to UN Ambassador ? MISMO & MCD | 2026-12-16 | 🟠 Medium | ⚪ Neutral | — | Azure AI | [link](https://www.mortgagenewsdaily.com:443/opinion/pipelinepress-12162026) |
-| ![](https://www.google.com/s2/favicons?domain=ianslive.in&sz=32) | **RAPID ADVANCE LLC** | Ro Khanna says US Congress must regulate , tax AI to protect jobs from America - China race | 2026-12-04 | 🟠 Medium | ⚪ Neutral | — | Azure AI | [link](https://ianslive.in/khanna-says-congress-must-regulate-and-tax-ai-to-protect-jobs-from-us-china-race--20261204074503) |
-| ![](https://www.google.com/s2/favicons?domain=www.northernnews.ca&sz=32) | **Insurity** | FFVA Mutual Named Automation Champion at Insurity 2026 Excellence in AI & Insurance Awards Ceremony | 2026-11-19 | 🟠 Medium | ⚪ Neutral | — | Azure AI | [link](https://www.northernnews.ca/press-releases/business-wire/ffva-mutual-named-automation-champion-at-insuritys-2026-excellence-in-ai-insurance-awards-ceremony/) |
-| ![](https://www.google.com/s2/favicons?domain=www.1011now.com&sz=32) | **PINNACLE BANK** | Nebraska volleyball players join Jonas Brothers on  Hey Jonas ! podcast | 2026-12-09 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.1011now.com/2026/12/09/nebraska-volleyball-players-join-jonas-brothers-hey-jonas-podcast/) |
+| ![](https://www.google.com/s2/favicons?domain=www.naharnet.com:443&sz=32) | **Alight** | Eisenkot vows no  surrender  after violent anti - government protests | 2026-12-20 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.naharnet.com:443/stories/en/324564-eisenkot-vows-no-surrender-after-violent-anti-government-protests) |
+| ![](https://www.google.com/s2/favicons?domain=www.illawarramercury.com.au&sz=32) | **HILLTOP HOLDINGS** | Five luxury homes for sale in NSW with asking prices cut \| Illawarra Mercury | 2026-12-16 | 🟡 Low | 🔴 Negative | — | — | [link](https://www.illawarramercury.com.au/story/9409010/five-luxury-homes-for-sale-in-nsw-with-asking-prices-cut/) |
 | ![](https://www.google.com/s2/favicons?domain=ecfr.eu&sz=32) | **WESTERN UNION** | The jungle playbook : How the EU can adapt to survive – European Council on Foreign Relations | 2026-12-08 | 🟡 Low | ⚪ Neutral | — | — | [link](https://ecfr.eu/publication/the-jungle-playbook-how-the-eu-can-adapt-to-survive/) |
-| ![](https://www.google.com/s2/favicons?domain=740thefan.com&sz=32) | **Guaranteed Rate Inc** | UNLV accepts invitation to Hawaii Bowl | 2026-12-03 | 🟡 Low | ⚪ Neutral | — | — | [link](https://740thefan.com/2026/12/03/unlv-accepts-invitation-to-hawaii-bowl/) |
+| ![](https://www.google.com/s2/favicons?domain=www.baltimoresun.com&sz=32) | **M & T BANK** | U2 adds second Baltimore show in 2027 because of high demand | 2026-12-03 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.baltimoresun.com/2026/12/02/u2-adds-baltimore-show/) |
+| ![](https://www.google.com/s2/favicons?domain=www.palatkadailynews.com&sz=32) | **South State Bank** | Community pillars named grand marshals - Palatka Daily News | 2026-12-02 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.palatkadailynews.com/articles/featured-stories/community-pillars-named-grand-marshals/) |
 | ![](https://www.google.com/s2/favicons?domain=www.mpamag.com&sz=32) | **NATIONSTAR MORTGAGE** | Homeowner sues Mr . Cooper over two ignored loan modifications | 2026-12-01 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.mpamag.com/us/mortgage-industry/market-updates/homeowner-sues-mr-cooper-over-two-ignored-loan-modifications/599472) |
-| ![](https://www.google.com/s2/favicons?domain=highlandcountypress.com&sz=32) | **FIRST CITIZENS BANK & TRUST COMPANY** | Indiana based United Fidelity Bank assets assumed by First - Citizens Bank | 2026-11-29 | 🟡 Low | ⚪ Neutral | — | — | [link](https://highlandcountypress.com/index.php/news/indiana-based-united-fidelity-bank-assets-assumed-first-citizens-bank) |
-| ![](https://www.google.com/s2/favicons?domain=www.kmbc.com&sz=32) | **ARVEST BANK GROUP** | 1 person dies in rollover crash in Independence on Friday | 2026-11-28 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.kmbc.com/article/independence-deadly-crash-jeep-rollover-noland-road/74552241) |
-| ![](https://www.google.com/s2/favicons?domain=newsroomamerica.com&sz=32) | **Flagstar Bank** | Tag : flood _ disaster _ protection _ act | 2026-11-24 | 🟡 Low | ⚪ Neutral | — | — | [link](https://newsroomamerica.com/tag/flood_disaster_protection_act) |
-| ![](https://www.google.com/s2/favicons?domain=www.pinstripealley.com&sz=32) | **loanDepot** | Yankees an unlikely match for NPB starting pitcher Hiromi Itoh | 2026-11-24 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.pinstripealley.com/yankees-roster/215329/yankees-free-agent-target-hiromi-itoh-rumors-npb-starting-pitcher-rotation-kaima-taira) |
-| ![](https://www.google.com/s2/favicons?domain=www.prokerala.com&sz=32) | **Jack Henry & Associates Inc.** | Sam Harper confirmed to debut in Australia T20I series opener against England | 2026-11-20 | 🟡 Low | 🟢 Positive | — | — | [link](https://www.prokerala.com/news/articles/a1838886.html) |
+| ![](https://www.google.com/s2/favicons?domain=www.sun-sentinel.com&sz=32) | **GREEN DOT CORPORATION** | Can Hurricanes slow down Wake Forest high - powered offense ? | 2026-12-01 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.sun-sentinel.com/2026/12/01/um-wake-defense/) |
+| ![](https://www.google.com/s2/favicons?domain=msbusiness.com&sz=32) | **HUNTINGTON BANCSHARES INC** | Huntington Investing in Tupelo Operations to Renovate Centers | 2026-11-30 | 🟡 Low | ⚪ Neutral | — | — | [link](http://msbusiness.com/huntington-investing-in-tupelo-operations-to-renovate-centers/) |
 
 ## Detail
-
-### Experian
-**From Premier Inn to Sainsbury - how to protect your cash in AI cyberattack surge | Personal Finance | Finance** — 2026-12-17 — 🔴 High — ⚪ Neutral
-
-
-
-_Trigger events:_ Breach  
-_Solution plays:_ Azure AI, Security  
-_Microsoft angle:_ Potential Azure AI, Security opportunity — align outreach to this signal.
-
-[Read →](https://www.express.co.uk/finance/personalfinance/2274655/premier-inn-sainsburys-cyberattack-protection)
-
-### HEALTHEQUITY INC
-**Healthequity outlines fiscal 2027 revenue of $1 . 418B - $1 . 425B as it expands next - gen app rollout** — 2026-12-02 — 🔴 High — 🟢 Positive
-
-
-
-_Trigger events:_ Earnings  
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://seekingalpha.com/news/4678442-healthequity-outlines-fiscal-2027-revenue-of-1_418b-1_425b-as-it-expands-next-gen-app-rollout)
 
 ### Global Payments
 **Asia Pacific Emerging as a Home for AI - powered Entrepreneurship , with Eight Markets in the Global Top 30 : Visa Report** — 2026-12-16 — 🟠 Medium — ⚪ Neutral
@@ -59,44 +32,23 @@ _Microsoft angle:_ Potential Azure AI opportunity — align outreach to this sig
 
 [Read →](http://www.asiabulletin.com/news/279506523/asia-pacific-emerging-as-a-home-for-ai-powered-entrepreneurship-with-eight-markets-in-the-global-top-30-visa-report)
 
-### FREDDIE MAC
-**Correspondent and Wholesale Products , AI Control Tool ; Webcasts ; Pulte to Move to UN Ambassador ? MISMO & MCD** — 2026-12-16 — 🟠 Medium — ⚪ Neutral
-
-
-
-_Solution plays:_ Azure AI  
-_Microsoft angle:_ Potential Azure AI opportunity — align outreach to this signal.
-
-[Read →](https://www.mortgagenewsdaily.com:443/opinion/pipelinepress-12162026)
-
-### RAPID ADVANCE LLC
-**Ro Khanna says US Congress must regulate , tax AI to protect jobs from America - China race** — 2026-12-04 — 🟠 Medium — ⚪ Neutral
-
-
-
-_Solution plays:_ Azure AI  
-_Microsoft angle:_ Potential Azure AI opportunity — align outreach to this signal.
-
-[Read →](https://ianslive.in/khanna-says-congress-must-regulate-and-tax-ai-to-protect-jobs-from-us-china-race--20261204074503)
-
-### Insurity
-**FFVA Mutual Named Automation Champion at Insurity 2026 Excellence in AI & Insurance Awards Ceremony** — 2026-11-19 — 🟠 Medium — ⚪ Neutral
-
-
-
-_Solution plays:_ Azure AI  
-_Microsoft angle:_ Potential Azure AI opportunity — align outreach to this signal.
-
-[Read →](https://www.northernnews.ca/press-releases/business-wire/ffva-mutual-named-automation-champion-at-insuritys-2026-excellence-in-ai-insurance-awards-ceremony/)
-
-### PINNACLE BANK
-**Nebraska volleyball players join Jonas Brothers on  Hey Jonas ! podcast** — 2026-12-09 — 🟡 Low — ⚪ Neutral
+### Alight
+**Eisenkot vows no  surrender  after violent anti - government protests** — 2026-12-20 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.1011now.com/2026/12/09/nebraska-volleyball-players-join-jonas-brothers-hey-jonas-podcast/)
+[Read →](https://www.naharnet.com:443/stories/en/324564-eisenkot-vows-no-surrender-after-violent-anti-government-protests)
+
+### HILLTOP HOLDINGS
+**Five luxury homes for sale in NSW with asking prices cut | Illawarra Mercury** — 2026-12-16 — 🟡 Low — 🔴 Negative
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.illawarramercury.com.au/story/9409010/five-luxury-homes-for-sale-in-nsw-with-asking-prices-cut/)
 
 ### WESTERN UNION
 **The jungle playbook : How the EU can adapt to survive – European Council on Foreign Relations** — 2026-12-08 — 🟡 Low — ⚪ Neutral
@@ -107,14 +59,23 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 
 [Read →](https://ecfr.eu/publication/the-jungle-playbook-how-the-eu-can-adapt-to-survive/)
 
-### Guaranteed Rate Inc
-**UNLV accepts invitation to Hawaii Bowl** — 2026-12-03 — 🟡 Low — ⚪ Neutral
+### M & T BANK
+**U2 adds second Baltimore show in 2027 because of high demand** — 2026-12-03 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://740thefan.com/2026/12/03/unlv-accepts-invitation-to-hawaii-bowl/)
+[Read →](https://www.baltimoresun.com/2026/12/02/u2-adds-baltimore-show/)
+
+### South State Bank
+**Community pillars named grand marshals - Palatka Daily News** — 2026-12-02 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.palatkadailynews.com/articles/featured-stories/community-pillars-named-grand-marshals/)
 
 ### NATIONSTAR MORTGAGE
 **Homeowner sues Mr . Cooper over two ignored loan modifications** — 2026-12-01 — 🟡 Low — ⚪ Neutral
@@ -125,96 +86,72 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 
 [Read →](https://www.mpamag.com/us/mortgage-industry/market-updates/homeowner-sues-mr-cooper-over-two-ignored-loan-modifications/599472)
 
-### FIRST CITIZENS BANK & TRUST COMPANY
-**Indiana based United Fidelity Bank assets assumed by First - Citizens Bank** — 2026-11-29 — 🟡 Low — ⚪ Neutral
+### GREEN DOT CORPORATION
+**Can Hurricanes slow down Wake Forest high - powered offense ?** — 2026-12-01 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://highlandcountypress.com/index.php/news/indiana-based-united-fidelity-bank-assets-assumed-first-citizens-bank)
+[Read →](https://www.sun-sentinel.com/2026/12/01/um-wake-defense/)
 
-### ARVEST BANK GROUP
-**1 person dies in rollover crash in Independence on Friday** — 2026-11-28 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.kmbc.com/article/independence-deadly-crash-jeep-rollover-noland-road/74552241)
-
-### Flagstar Bank
-**Tag : flood _ disaster _ protection _ act** — 2026-11-24 — 🟡 Low — ⚪ Neutral
+### HUNTINGTON BANCSHARES INC
+**Huntington Investing in Tupelo Operations to Renovate Centers** — 2026-11-30 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://newsroomamerica.com/tag/flood_disaster_protection_act)
-
-### loanDepot
-**Yankees an unlikely match for NPB starting pitcher Hiromi Itoh** — 2026-11-24 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.pinstripealley.com/yankees-roster/215329/yankees-free-agent-target-hiromi-itoh-rumors-npb-starting-pitcher-rotation-kaima-taira)
-
-### Jack Henry & Associates Inc.
-**Sam Harper confirmed to debut in Australia T20I series opener against England** — 2026-11-20 — 🟡 Low — 🟢 Positive
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.prokerala.com/news/articles/a1838886.html)
+[Read →](http://msbusiness.com/huntington-investing-in-tupelo-operations-to-renovate-centers/)
 
 ---
 
-<details><summary>Accounts with no material news this cycle (76)</summary>
+<details><summary>Accounts with no material news this cycle (82)</summary>
 
 - REGIONS FINANCIAL CORPORATION
 - REPUBLIC FINANCE
 - Simmons First National Bank Corporation
 - Advisor360
 - defi Auto, LLC
+- RAPID ADVANCE LLC
 - Sagent M&C, LLC
 - Versana LLC
 - APPLIED SYSTEMS INC
 - Bloomberg LP
 - Datasite
+- Insurity
 - Q2 Software
 - ALLY FINANCIAL
 - BAYVIEW FINANCIAL
 - Eastdil Secured, L.L.C.
 - FNB CORPORATION
-- South State Bank
 - State Employees Credit Union
 - SYNOVUS FINANCIAL CORP
-- Alight
 - DOVENMUEHLE MORTGAGE INC
 - OneMain Financial
 - Rock Holding Inc.
 - Select Portfolio Servicing, Inc.
+- Experian
 - NELNET
 - Caliber Funding LLC
 - FHLB OF DALLAS
 - FROST NATIONAL BANK
-- HILLTOP HOLDINGS
 - Texas Capital Bank
 - WOODFOREST NATIONAL BANK
 - CARRINGTON MORTGAGE SERVICE
 - EAST WEST BANCORP INC
 - Midland Credit Management
 - MORTGAGE RESEARCH CENTER
+- PINNACLE BANK
 - UNITED MISSOURI BANCSHARES INC
 - BCU
+- Guaranteed Rate Inc
 - MOUNTAIN AMERICA CREDIT UNION
 - Old National Bancorp
 - TRANS UNION CORPORATION
 - Wintrust Financial Corporation
 - ZIONS BANK CORPORATION
+- ARVEST BANK GROUP
 - Co-op Financial Services
 - EXETER FINANCE CORP
 - Movement Mortgage
@@ -226,32 +163,35 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - NORTHWEST SAVINGS BANK
 - Roundpoint Mortgage Servicing
 - AUTOBOOKS
+- Flagstar Bank
+- FREDDIE MAC
 - Synchrony Financial
 - WEBSTER BANK
 - Edfinancial Services
 - FIFTH THIRD BANCORP
 - FIRST HORIZON BANK
-- HUNTINGTON BANCSHARES INC
 - KeyCorp
 - Boeing Employees Credit Union
 - Columbia Banking System, Inc.
 - CU DIRECT LENDING (CUDL Technology Center)
 - FIRST TECHNOLOGY CREDIT UNION
+- HEALTHEQUITY INC
+- loanDepot
 - DUCK CREEK TECHNOLOGIES INC
 - Elevate Credit
 - FACTSET RESEARCH SYSTEMS
-- GREEN DOT CORPORATION
+- Jack Henry & Associates Inc.
 - FANNIE MAE
+- FIRST CITIZENS BANK & TRUST COMPANY
 - LENDINGTREE.COM
 - VYSTAR CREDIT UNION
 - CENLAR FSB INC
 - CITIZENS FINANCIAL GROUP
 - COMENITY SERVICES LLC
-- M & T BANK
 - United Wholesale Mortgage
 - Valley National Bank
 
 </details>
 
 ---
-_Auto-generated on December 19, 2026._
+_Auto-generated on December 20, 2026._

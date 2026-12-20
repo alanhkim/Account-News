@@ -1,9 +1,10 @@
 # PayPal, Inc. — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 19, 2026.
+Rolling history of tracked news (last 90 days). Updated December 20, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-19 | How to Start an Online Business : A Practical Step - by - Step Plan | 🟡 Low | ⚪ Neutral | [link](https://smallbiztrends.com/start-online-business/) |
 | 2026-12-14 | Today local deals : Zoom Cafe , Alabama Hotel , Santino , and more | 🔴 High | ⚪ Neutral | [link](https://www.thebatavian.com/kar9104273653/todays-local-deals-zoom-cafe-alabama-hotel-santinos-and-more/650266) |
 | 2026-12-12 | Dont let holiday shopping debt follow you into the new year | 🟡 Low | ⚪ Neutral | [link](https://www.atlantanewsfirst.com/2026/12/11/dont-let-holiday-shopping-debt-follow-you-into-new-year/) |
 | 2026-12-04 | CF Lions and CoVantage join forces for holiday fundraising | 🔴 High | ⚪ Neutral | [link](https://www.ironmountaindailynews.com/news/local-news/2026/12/cf-lions-and-covantage-join-forces-for-holiday-fundraising/) |
