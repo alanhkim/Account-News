@@ -1,9 +1,10 @@
 # Nationwide — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 20, 2026.
+Rolling history of tracked news (last 90 days). Updated December 21, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-21 | The Old Shakedown : Al Sharpton Takes Undisclosed Money From OpenAI While Criticizing Its Rival on MS NOW | 🟠 Medium | ⚪ Neutral | [link](https://freebeacon.com/democrats/the-old-shakedown-al-sharpton-takes-undisclosed-money-from-openai-while-criticizing-its-rival-on-ms-now/) |
 | 2026-12-12 | The Full Monty full cast revealed ahead of Malvern tour finale | 🟡 Low | ⚪ Neutral | [link](https://www.malverngazette.co.uk/news/26804576.full-monty-full-cast-revealed-ahead-malvern-tour-finale/) |
 | 2026-12-10 | November Inflation Holds at 3 . 7 % as Cheaper Gas Pulls Prices Down | 🟡 Low | ⚪ Neutral | [link](https://www.aol.com/articles/november-inflation-holds-3-7-135407000.html) |
 | 2026-12-02 | Editors Pick Delimitation Bill passes the Lok Sabha test | 🟡 Low | ⚪ Neutral | [link](https://www.thehindu.com/newsletter/editors-pick-delimitation-bill-passes-the-lok-sabha-test/article71766085.ece) |

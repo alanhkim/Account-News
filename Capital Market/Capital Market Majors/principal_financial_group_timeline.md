@@ -1,9 +1,10 @@
 # PRINCIPAL FINANCIAL GROUP — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 20, 2026.
+Rolling history of tracked news (last 90 days). Updated December 21, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-21 | The AI productivity drag | 🟠 Medium | ⚪ Neutral | [link](https://www.businesstimes.com.sg/opinion-features/ai-productivity-drag) |
 | 2026-12-13 | Principal Financial 401 ( k ) Outage : No Restore Date Given to Employers | 🟡 Low | ⚪ Neutral | [link](https://www.breitbart.com/tech/2026/12/12/principal-financial-tells-employers-it-cannot-say-when-locked-401k-accounts-reopen/) |
 | 2026-12-04 | Soil degradation as a systemic risk : Why India must make soil restoration a value chain obligation | 🟠 Medium | ⚪ Neutral | [link](https://economictimes.indiatimes.com/news/economy/agriculture/soil-degradation-as-a-systemic-risk-why-india-must-make-soil-restoration-a-value-chain-obligation/articleshow/136441600.cms) |
 | 2026-12-01 | El Paso ISD names new chief financial officer | 🟠 Medium | ⚪ Neutral | [link](https://cbs4local.com/newsletter-daily/el-paso-isd-names-new-chief-financial-officer) |

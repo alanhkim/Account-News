@@ -1,7 +1,7 @@
 # NEW YORK LIFE INSURANCE COMPANY — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 20, 2026.
+Rolling history of tracked news (last 90 days). Updated December 21, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
-| 2026-09-21 | Indian Americans in New York to celebrate Diwali on Oct . 3 | 🟡 Low | ⚪ Neutral | [link](https://americanbazaaronline.com/2026/09/21/indian-americans-in-new-york-to-celebrate-diwali-on-oct-3-488560/) |
+| — | _No tracked news in the current window._ | — | — | — |

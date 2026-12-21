@@ -1,8 +1,8 @@
 # Latest News — Banking Majors
 
-**Updated:** December 20, 2026  
+**Updated:** December 21, 2026  
 **Accounts tracked:** 91  
-**Accounts with news this cycle:** 9  
+**Accounts with news this cycle:** 8  
 
 ---
 
@@ -10,63 +10,64 @@
 
 | | Account | Headline | Date | Impact | Sentiment | Triggers | Solution plays | Link |
 |---|---|---|---|---|---|---|---|---|
-| ![](https://www.google.com/s2/favicons?domain=www.asiabulletin.com&sz=32) | **Global Payments** | Asia Pacific Emerging as a Home for AI - powered Entrepreneurship , with Eight Markets in the Global Top 30 : Visa Report | 2026-12-16 | 🟠 Medium | ⚪ Neutral | — | Azure AI | [link](http://www.asiabulletin.com/news/279506523/asia-pacific-emerging-as-a-home-for-ai-powered-entrepreneurship-with-eight-markets-in-the-global-top-30-visa-report) |
-| ![](https://www.google.com/s2/favicons?domain=www.naharnet.com:443&sz=32) | **Alight** | Eisenkot vows no  surrender  after violent anti - government protests | 2026-12-20 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.naharnet.com:443/stories/en/324564-eisenkot-vows-no-surrender-after-violent-anti-government-protests) |
-| ![](https://www.google.com/s2/favicons?domain=www.illawarramercury.com.au&sz=32) | **HILLTOP HOLDINGS** | Five luxury homes for sale in NSW with asking prices cut \| Illawarra Mercury | 2026-12-16 | 🟡 Low | 🔴 Negative | — | — | [link](https://www.illawarramercury.com.au/story/9409010/five-luxury-homes-for-sale-in-nsw-with-asking-prices-cut/) |
-| ![](https://www.google.com/s2/favicons?domain=ecfr.eu&sz=32) | **WESTERN UNION** | The jungle playbook : How the EU can adapt to survive – European Council on Foreign Relations | 2026-12-08 | 🟡 Low | ⚪ Neutral | — | — | [link](https://ecfr.eu/publication/the-jungle-playbook-how-the-eu-can-adapt-to-survive/) |
-| ![](https://www.google.com/s2/favicons?domain=www.baltimoresun.com&sz=32) | **M & T BANK** | U2 adds second Baltimore show in 2027 because of high demand | 2026-12-03 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.baltimoresun.com/2026/12/02/u2-adds-baltimore-show/) |
+| ![](https://www.google.com/s2/favicons?domain=www.australiannews.net&sz=32) | **Datasite** | Ansarada Partners with Grata Intelligence to Accelerate Due Diligence and Deal Execution | 2026-11-25 | 🔴 High | 🔴 Negative | M&A, Product Launch | — | [link](http://www.australiannews.net/news/279452806/ansarada-partners-with-grata-intelligence-to-accelerate-due-diligence-and-deal-execution) |
+| ![](https://www.google.com/s2/favicons?domain=www.mortgagenewsdaily.com:443&sz=32) | **FREDDIE MAC** | Correspondent and Wholesale Products , AI Control Tool ; Webcasts ; Pulte to Move to UN Ambassador ? MISMO & MCD | 2026-12-16 | 🟠 Medium | ⚪ Neutral | — | Azure AI | [link](https://www.mortgagenewsdaily.com:443/opinion/pipelinepress-12162026) |
+| ![](https://www.google.com/s2/favicons?domain=www.mortgagenewsdaily.com:443&sz=32) | **FANNIE MAE** | Correspondent and Wholesale Products , AI Control Tool ; Webcasts ; Pulte to Move to UN Ambassador ? MISMO & MCD | 2026-12-16 | 🟠 Medium | ⚪ Neutral | — | Azure AI | [link](https://www.mortgagenewsdaily.com:443/opinion/pipelinepress-12162026) |
+| ![](https://www.google.com/s2/favicons?domain=www.jagranjosh.com&sz=32) | **Bloomberg LP** | Meet Daniela Amodei , America Richest SelfMade Woman ; How a Flute Player Built a $2 Trillion Company ? | 2026-12-21 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.jagranjosh.com/general-knowledge/meet-daniela-amodei-americas-richest-selfmade-woman-how-a-flute-player-built-anthropic-company-check-her-net-worth-biography-1820015081-1) |
+| ![](https://www.google.com/s2/favicons?domain=awfulannouncing.com&sz=32) | **COMERICA INC** | NBC exec likens Mike Tirico versatility to Shohei Ohtani | 2026-12-19 | 🟡 Low | ⚪ Neutral | — | — | [link](https://awfulannouncing.com/nbc/molly-solomon-mike-tirico-shohei-ohtani-comparison.html) |
 | ![](https://www.google.com/s2/favicons?domain=www.palatkadailynews.com&sz=32) | **South State Bank** | Community pillars named grand marshals - Palatka Daily News | 2026-12-02 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.palatkadailynews.com/articles/featured-stories/community-pillars-named-grand-marshals/) |
-| ![](https://www.google.com/s2/favicons?domain=www.mpamag.com&sz=32) | **NATIONSTAR MORTGAGE** | Homeowner sues Mr . Cooper over two ignored loan modifications | 2026-12-01 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.mpamag.com/us/mortgage-industry/market-updates/homeowner-sues-mr-cooper-over-two-ignored-loan-modifications/599472) |
 | ![](https://www.google.com/s2/favicons?domain=www.sun-sentinel.com&sz=32) | **GREEN DOT CORPORATION** | Can Hurricanes slow down Wake Forest high - powered offense ? | 2026-12-01 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.sun-sentinel.com/2026/12/01/um-wake-defense/) |
-| ![](https://www.google.com/s2/favicons?domain=msbusiness.com&sz=32) | **HUNTINGTON BANCSHARES INC** | Huntington Investing in Tupelo Operations to Renovate Centers | 2026-11-30 | 🟡 Low | ⚪ Neutral | — | — | [link](http://msbusiness.com/huntington-investing-in-tupelo-operations-to-renovate-centers/) |
+| ![](https://www.google.com/s2/favicons?domain=newstodaynet.com&sz=32) | **REGIONS FINANCIAL CORPORATION** | Vijay meets alliance leaders ,   assures action on key issues - News Today | 2026-11-24 | 🟡 Low | ⚪ Neutral | — | — | [link](https://newstodaynet.com/2026/11/24/vijay-meets-alliance-leaders-assures-action-on-key-issues/) |
 
 ## Detail
 
-### Global Payments
-**Asia Pacific Emerging as a Home for AI - powered Entrepreneurship , with Eight Markets in the Global Top 30 : Visa Report** — 2026-12-16 — 🟠 Medium — ⚪ Neutral
+### Datasite
+**Ansarada Partners with Grata Intelligence to Accelerate Due Diligence and Deal Execution** — 2026-11-25 — 🔴 High — 🔴 Negative
+
+
+
+_Trigger events:_ M&A, Product Launch  
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](http://www.australiannews.net/news/279452806/ansarada-partners-with-grata-intelligence-to-accelerate-due-diligence-and-deal-execution)
+
+### FREDDIE MAC
+**Correspondent and Wholesale Products , AI Control Tool ; Webcasts ; Pulte to Move to UN Ambassador ? MISMO & MCD** — 2026-12-16 — 🟠 Medium — ⚪ Neutral
 
 
 
 _Solution plays:_ Azure AI  
 _Microsoft angle:_ Potential Azure AI opportunity — align outreach to this signal.
 
-[Read →](http://www.asiabulletin.com/news/279506523/asia-pacific-emerging-as-a-home-for-ai-powered-entrepreneurship-with-eight-markets-in-the-global-top-30-visa-report)
+[Read →](https://www.mortgagenewsdaily.com:443/opinion/pipelinepress-12162026)
 
-### Alight
-**Eisenkot vows no  surrender  after violent anti - government protests** — 2026-12-20 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.naharnet.com:443/stories/en/324564-eisenkot-vows-no-surrender-after-violent-anti-government-protests)
-
-### HILLTOP HOLDINGS
-**Five luxury homes for sale in NSW with asking prices cut | Illawarra Mercury** — 2026-12-16 — 🟡 Low — 🔴 Negative
+### FANNIE MAE
+**Correspondent and Wholesale Products , AI Control Tool ; Webcasts ; Pulte to Move to UN Ambassador ? MISMO & MCD** — 2026-12-16 — 🟠 Medium — ⚪ Neutral
 
 
 
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+_Solution plays:_ Azure AI  
+_Microsoft angle:_ Potential Azure AI opportunity — align outreach to this signal.
 
-[Read →](https://www.illawarramercury.com.au/story/9409010/five-luxury-homes-for-sale-in-nsw-with-asking-prices-cut/)
+[Read →](https://www.mortgagenewsdaily.com:443/opinion/pipelinepress-12162026)
 
-### WESTERN UNION
-**The jungle playbook : How the EU can adapt to survive – European Council on Foreign Relations** — 2026-12-08 — 🟡 Low — ⚪ Neutral
+### Bloomberg LP
+**Meet Daniela Amodei , America Richest SelfMade Woman ; How a Flute Player Built a $2 Trillion Company ?** — 2026-12-21 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://ecfr.eu/publication/the-jungle-playbook-how-the-eu-can-adapt-to-survive/)
+[Read →](https://www.jagranjosh.com/general-knowledge/meet-daniela-amodei-americas-richest-selfmade-woman-how-a-flute-player-built-anthropic-company-check-her-net-worth-biography-1820015081-1)
 
-### M & T BANK
-**U2 adds second Baltimore show in 2027 because of high demand** — 2026-12-03 — 🟡 Low — ⚪ Neutral
+### COMERICA INC
+**NBC exec likens Mike Tirico versatility to Shohei Ohtani** — 2026-12-19 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.baltimoresun.com/2026/12/02/u2-adds-baltimore-show/)
+[Read →](https://awfulannouncing.com/nbc/molly-solomon-mike-tirico-shohei-ohtani-comparison.html)
 
 ### South State Bank
 **Community pillars named grand marshals - Palatka Daily News** — 2026-12-02 — 🟡 Low — ⚪ Neutral
@@ -77,15 +78,6 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 
 [Read →](https://www.palatkadailynews.com/articles/featured-stories/community-pillars-named-grand-marshals/)
 
-### NATIONSTAR MORTGAGE
-**Homeowner sues Mr . Cooper over two ignored loan modifications** — 2026-12-01 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.mpamag.com/us/mortgage-industry/market-updates/homeowner-sues-mr-cooper-over-two-ignored-loan-modifications/599472)
-
 ### GREEN DOT CORPORATION
 **Can Hurricanes slow down Wake Forest high - powered offense ?** — 2026-12-01 — 🟡 Low — ⚪ Neutral
 
@@ -95,30 +87,28 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 
 [Read →](https://www.sun-sentinel.com/2026/12/01/um-wake-defense/)
 
-### HUNTINGTON BANCSHARES INC
-**Huntington Investing in Tupelo Operations to Renovate Centers** — 2026-11-30 — 🟡 Low — ⚪ Neutral
+### REGIONS FINANCIAL CORPORATION
+**Vijay meets alliance leaders ,   assures action on key issues - News Today** — 2026-11-24 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](http://msbusiness.com/huntington-investing-in-tupelo-operations-to-renovate-centers/)
+[Read →](https://newstodaynet.com/2026/11/24/vijay-meets-alliance-leaders-assures-action-on-key-issues/)
 
 ---
 
-<details><summary>Accounts with no material news this cycle (82)</summary>
+<details><summary>Accounts with no material news this cycle (83)</summary>
 
-- REGIONS FINANCIAL CORPORATION
 - REPUBLIC FINANCE
 - Simmons First National Bank Corporation
 - Advisor360
 - defi Auto, LLC
+- Global Payments
 - RAPID ADVANCE LLC
 - Sagent M&C, LLC
 - Versana LLC
 - APPLIED SYSTEMS INC
-- Bloomberg LP
-- Datasite
 - Insurity
 - Q2 Software
 - ALLY FINANCIAL
@@ -127,6 +117,7 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - FNB CORPORATION
 - State Employees Credit Union
 - SYNOVUS FINANCIAL CORP
+- Alight
 - DOVENMUEHLE MORTGAGE INC
 - OneMain Financial
 - Rock Holding Inc.
@@ -136,6 +127,8 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - Caliber Funding LLC
 - FHLB OF DALLAS
 - FROST NATIONAL BANK
+- HILLTOP HOLDINGS
+- NATIONSTAR MORTGAGE
 - Texas Capital Bank
 - WOODFOREST NATIONAL BANK
 - CARRINGTON MORTGAGE SERVICE
@@ -144,6 +137,7 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - MORTGAGE RESEARCH CENTER
 - PINNACLE BANK
 - UNITED MISSOURI BANCSHARES INC
+- WESTERN UNION
 - BCU
 - Guaranteed Rate Inc
 - MOUNTAIN AMERICA CREDIT UNION
@@ -155,7 +149,6 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - Co-op Financial Services
 - EXETER FINANCE CORP
 - Movement Mortgage
-- COMERICA INC
 - FAIRWAY MORTGAGE ACCOUNT OFC
 - FREEDOM MORTGAGE CORPORATION
 - GREYSTONE SERVICING CORP
@@ -164,12 +157,12 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - Roundpoint Mortgage Servicing
 - AUTOBOOKS
 - Flagstar Bank
-- FREDDIE MAC
 - Synchrony Financial
 - WEBSTER BANK
 - Edfinancial Services
 - FIFTH THIRD BANCORP
 - FIRST HORIZON BANK
+- HUNTINGTON BANCSHARES INC
 - KeyCorp
 - Boeing Employees Credit Union
 - Columbia Banking System, Inc.
@@ -181,17 +174,17 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - Elevate Credit
 - FACTSET RESEARCH SYSTEMS
 - Jack Henry & Associates Inc.
-- FANNIE MAE
 - FIRST CITIZENS BANK & TRUST COMPANY
 - LENDINGTREE.COM
 - VYSTAR CREDIT UNION
 - CENLAR FSB INC
 - CITIZENS FINANCIAL GROUP
 - COMENITY SERVICES LLC
+- M & T BANK
 - United Wholesale Mortgage
 - Valley National Bank
 
 </details>
 
 ---
-_Auto-generated on December 20, 2026._
+_Auto-generated on December 21, 2026._

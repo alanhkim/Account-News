@@ -1,9 +1,10 @@
 # National Life Group — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 20, 2026.
+Rolling history of tracked news (last 90 days). Updated December 21, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-21 | Andy Burnham vows to  take action  against insiders who took swipe at King | 🟡 Low | 🟢 Positive | [link](https://www.mirror.co.uk/news/politics/breaking-andy-burnham-vows-take-37999532) |
 | 2026-12-20 | Burnham defends King right to question Lords shake - up plans | 🟡 Low | 🟢 Positive | [link](https://www.chelmsfordcitynews.co.uk/news/national/26832920.burnham-defends-kings-right-question-lords-shake-up-plans/) |
 | 2026-12-17 | UK PM unveils sweeping 10 - year plan to reshape Britain | 🟠 Medium | ⚪ Neutral | [link](https://www.westernadvocate.com.au/story/9411508/uk-pm-unveils-sweeping-10-year-plan-to-reshape-britain/) |
 | 2026-12-09 | The Five - Power Diplomatic Gambit | 🟡 Low | ⚪ Neutral | [link](https://slguardian.org/the-five-power-diplomatic-gambit/) |
