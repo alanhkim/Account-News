@@ -1,9 +1,10 @@
 # JPMORGAN CHASE — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 21, 2026.
+Rolling history of tracked news (last 90 days). Updated December 22, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-22 | JPMorgan Just Revealed Its Top Stock Picks for 2027 . Here Are My 3 Favorites | 🟡 Low | ⚪ Neutral | [link](https://www.fool.com/investing/2026/12/22/jpmorgan-just-revealed-its-top-stock-picks-for-2027-here-are-my-3-favorites/?source=iedfolrf0000001) |
 | 2026-12-19 | Goldman banker rakes in Pentagon deals creating trouble for his firm | 🔴 High | ⚪ Neutral | [link](https://www.mining.com/web/goldman-banker-rakes-in-pentagon-deals-creating-trouble-for-his-firm/) |
 | 2026-12-17 | OpenAI faces resistance from banks in bid for additional credit , sources say | 🟠 Medium | ⚪ Neutral | [link](https://jamaica-gleaner.com/article/business/20261217/openai-faces-resistance-banks-bid-additional-credit-sources-say) |
 | 2026-12-16 | Morgan Stanley , Goldman data center debt fees top energy deals | 🔴 High | ⚪ Neutral | [link](https://www.spokesman.com/stories/2026/dec/15/morgan-stanley-goldman-data-center-debt-fees-top-e/) |

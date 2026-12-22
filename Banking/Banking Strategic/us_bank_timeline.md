@@ -1,9 +1,10 @@
 # US BANK — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 21, 2026.
+Rolling history of tracked news (last 90 days). Updated December 22, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-22 | Asian tech stocks may decline as AI rally wavers | 🟠 Medium | 🔴 Negative | [link](https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/asian-tech-stocks-may-decline-ai-rally-wavers) |
 | 2026-12-15 | Gold muted as rate hike bets weigh ; US inflation report in focus | 🟡 Low | ⚪ Neutral | [link](https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-muted-rate-hike-bets-weigh-us-inflation-report-focus) |
 | 2026-12-10 | Two Bermuda banks raise lending rates after Fed hike | 🟡 Low | 🟢 Positive | [link](https://www.royalgazette.com/banking/business/article/20261210/two-island-banks-raise-lending-rates-after-fed-hike/) |
 | 2026-12-04 | Fed interest rate outlook set to test US stock market rebound | 🟡 Low | ⚪ Neutral | [link](https://www.aol.com/articles/fed-interest-rate-outlook-set-100149000.html) |

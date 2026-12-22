@@ -1,8 +1,8 @@
 # Latest News — Banking Majors
 
-**Updated:** December 21, 2026  
+**Updated:** December 22, 2026  
 **Accounts tracked:** 91  
-**Accounts with news this cycle:** 8  
+**Accounts with news this cycle:** 10  
 
 ---
 
@@ -10,55 +10,74 @@
 
 | | Account | Headline | Date | Impact | Sentiment | Triggers | Solution plays | Link |
 |---|---|---|---|---|---|---|---|---|
-| ![](https://www.google.com/s2/favicons?domain=www.australiannews.net&sz=32) | **Datasite** | Ansarada Partners with Grata Intelligence to Accelerate Due Diligence and Deal Execution | 2026-11-25 | 🔴 High | 🔴 Negative | M&A, Product Launch | — | [link](http://www.australiannews.net/news/279452806/ansarada-partners-with-grata-intelligence-to-accelerate-due-diligence-and-deal-execution) |
-| ![](https://www.google.com/s2/favicons?domain=www.mortgagenewsdaily.com:443&sz=32) | **FREDDIE MAC** | Correspondent and Wholesale Products , AI Control Tool ; Webcasts ; Pulte to Move to UN Ambassador ? MISMO & MCD | 2026-12-16 | 🟠 Medium | ⚪ Neutral | — | Azure AI | [link](https://www.mortgagenewsdaily.com:443/opinion/pipelinepress-12162026) |
-| ![](https://www.google.com/s2/favicons?domain=www.mortgagenewsdaily.com:443&sz=32) | **FANNIE MAE** | Correspondent and Wholesale Products , AI Control Tool ; Webcasts ; Pulte to Move to UN Ambassador ? MISMO & MCD | 2026-12-16 | 🟠 Medium | ⚪ Neutral | — | Azure AI | [link](https://www.mortgagenewsdaily.com:443/opinion/pipelinepress-12162026) |
-| ![](https://www.google.com/s2/favicons?domain=www.jagranjosh.com&sz=32) | **Bloomberg LP** | Meet Daniela Amodei , America Richest SelfMade Woman ; How a Flute Player Built a $2 Trillion Company ? | 2026-12-21 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.jagranjosh.com/general-knowledge/meet-daniela-amodei-americas-richest-selfmade-woman-how-a-flute-player-built-anthropic-company-check-her-net-worth-biography-1820015081-1) |
+| ![](https://www.google.com/s2/favicons?domain=www.manilatimes.net&sz=32) | **Navient** | Oportun Appoints Laura Unger to its Board of Directors | 2026-11-24 | 🟠 Medium | ⚪ Neutral | CxO Change | — | [link](https://www.manilatimes.net/2026/11/25/tmt-newswire/globenewswire/oportun-appoints-laura-unger-to-its-board-of-directors/2477589) |
+| ![](https://www.google.com/s2/favicons?domain=ianslive.in&sz=32) | **RAPID ADVANCE LLC** | Ro Khanna says US Congress must regulate , tax AI to protect jobs from America - China race | 2026-12-04 | 🟠 Medium | ⚪ Neutral | — | Azure AI | [link](https://ianslive.in/khanna-says-congress-must-regulate-and-tax-ai-to-protect-jobs-from-us-china-race--20261204074503) |
+| ![](https://www.google.com/s2/favicons?domain=www.fool.com&sz=32) | **Alight** | Alight : 3 Key Takeaways for Long - Term Investors | 2026-12-22 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.fool.com/earnings/takeaways/2026/12/22/alight-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001) |
+| ![](https://www.google.com/s2/favicons?domain=huskerstoday.com&sz=32) | **PINNACLE BANK** | Braden Frager Repeats as Big Ten Player of the Week After a Record Week , and Nebraska Climbs to No . 20 in the AP Poll | 2026-12-22 | 🟡 Low | 🟢 Positive | — | — | [link](https://huskerstoday.com/braden-frager-repeats-big-ten-player-of-the-week-nebraska-no-20-ap-dec-22-2026/) |
+| ![](https://www.google.com/s2/favicons?domain=patriotpost.us&sz=32) | **FANNIE MAE** | Tuesday Executive News Summary | 2026-12-22 | 🟡 Low | 🔴 Negative | — | — | [link](https://patriotpost.us/articles/1003739-tuesday-executive-news-summary) |
+| ![](https://www.google.com/s2/favicons?domain=abc17news.com&sz=32) | **CITIZENS FINANCIAL GROUP** | Romania faces  full spectrum  of Russian hybrid warfare as drone attacks intensify | 2026-12-21 | 🟡 Low | 🔴 Negative | — | — | [link](https://abc17news.com/news/national-world/cnn-world/2026/12/21/romania-faces-full-spectrum-of-russian-hybrid-warfare-as-drone-attacks-intensify/) |
 | ![](https://www.google.com/s2/favicons?domain=awfulannouncing.com&sz=32) | **COMERICA INC** | NBC exec likens Mike Tirico versatility to Shohei Ohtani | 2026-12-19 | 🟡 Low | ⚪ Neutral | — | — | [link](https://awfulannouncing.com/nbc/molly-solomon-mike-tirico-shohei-ohtani-comparison.html) |
-| ![](https://www.google.com/s2/favicons?domain=www.palatkadailynews.com&sz=32) | **South State Bank** | Community pillars named grand marshals - Palatka Daily News | 2026-12-02 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.palatkadailynews.com/articles/featured-stories/community-pillars-named-grand-marshals/) |
-| ![](https://www.google.com/s2/favicons?domain=www.sun-sentinel.com&sz=32) | **GREEN DOT CORPORATION** | Can Hurricanes slow down Wake Forest high - powered offense ? | 2026-12-01 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.sun-sentinel.com/2026/12/01/um-wake-defense/) |
-| ![](https://www.google.com/s2/favicons?domain=newstodaynet.com&sz=32) | **REGIONS FINANCIAL CORPORATION** | Vijay meets alliance leaders ,   assures action on key issues - News Today | 2026-11-24 | 🟡 Low | ⚪ Neutral | — | — | [link](https://newstodaynet.com/2026/11/24/vijay-meets-alliance-leaders-assures-action-on-key-issues/) |
+| ![](https://www.google.com/s2/favicons?domain=740thefan.com&sz=32) | **Guaranteed Rate Inc** | UNLV accepts invitation to Hawaii Bowl | 2026-12-03 | 🟡 Low | ⚪ Neutral | — | — | [link](https://740thefan.com/2026/12/03/unlv-accepts-invitation-to-hawaii-bowl/) |
+| ![](https://www.google.com/s2/favicons?domain=www.actionnews5.com&sz=32) | **FIRST HORIZON BANK** | Former home of First National Bank Operations Center to be converted into Downtown Memphis apartments | 2026-12-03 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.actionnews5.com/2026/12/03/former-home-first-national-bank-operations-center-be-converted-into-downtown-memphis-apartments/) |
+| ![](https://www.google.com/s2/favicons?domain=newsroomamerica.com&sz=32) | **Flagstar Bank** | Tag : flood _ disaster _ protection _ act | 2026-11-24 | 🟡 Low | ⚪ Neutral | — | — | [link](https://newsroomamerica.com/tag/flood_disaster_protection_act) |
 
 ## Detail
 
-### Datasite
-**Ansarada Partners with Grata Intelligence to Accelerate Due Diligence and Deal Execution** — 2026-11-25 — 🔴 High — 🔴 Negative
+### Navient
+**Oportun Appoints Laura Unger to its Board of Directors** — 2026-11-24 — 🟠 Medium — ⚪ Neutral
 
 
 
-_Trigger events:_ M&A, Product Launch  
+_Trigger events:_ CxO Change  
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](http://www.australiannews.net/news/279452806/ansarada-partners-with-grata-intelligence-to-accelerate-due-diligence-and-deal-execution)
+[Read →](https://www.manilatimes.net/2026/11/25/tmt-newswire/globenewswire/oportun-appoints-laura-unger-to-its-board-of-directors/2477589)
 
-### FREDDIE MAC
-**Correspondent and Wholesale Products , AI Control Tool ; Webcasts ; Pulte to Move to UN Ambassador ? MISMO & MCD** — 2026-12-16 — 🟠 Medium — ⚪ Neutral
+### RAPID ADVANCE LLC
+**Ro Khanna says US Congress must regulate , tax AI to protect jobs from America - China race** — 2026-12-04 — 🟠 Medium — ⚪ Neutral
 
 
 
 _Solution plays:_ Azure AI  
 _Microsoft angle:_ Potential Azure AI opportunity — align outreach to this signal.
 
-[Read →](https://www.mortgagenewsdaily.com:443/opinion/pipelinepress-12162026)
+[Read →](https://ianslive.in/khanna-says-congress-must-regulate-and-tax-ai-to-protect-jobs-from-us-china-race--20261204074503)
+
+### Alight
+**Alight : 3 Key Takeaways for Long - Term Investors** — 2026-12-22 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.fool.com/earnings/takeaways/2026/12/22/alight-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001)
+
+### PINNACLE BANK
+**Braden Frager Repeats as Big Ten Player of the Week After a Record Week , and Nebraska Climbs to No . 20 in the AP Poll** — 2026-12-22 — 🟡 Low — 🟢 Positive
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://huskerstoday.com/braden-frager-repeats-big-ten-player-of-the-week-nebraska-no-20-ap-dec-22-2026/)
 
 ### FANNIE MAE
-**Correspondent and Wholesale Products , AI Control Tool ; Webcasts ; Pulte to Move to UN Ambassador ? MISMO & MCD** — 2026-12-16 — 🟠 Medium — ⚪ Neutral
-
-
-
-_Solution plays:_ Azure AI  
-_Microsoft angle:_ Potential Azure AI opportunity — align outreach to this signal.
-
-[Read →](https://www.mortgagenewsdaily.com:443/opinion/pipelinepress-12162026)
-
-### Bloomberg LP
-**Meet Daniela Amodei , America Richest SelfMade Woman ; How a Flute Player Built a $2 Trillion Company ?** — 2026-12-21 — 🟡 Low — ⚪ Neutral
+**Tuesday Executive News Summary** — 2026-12-22 — 🟡 Low — 🔴 Negative
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.jagranjosh.com/general-knowledge/meet-daniela-amodei-americas-richest-selfmade-woman-how-a-flute-player-built-anthropic-company-check-her-net-worth-biography-1820015081-1)
+[Read →](https://patriotpost.us/articles/1003739-tuesday-executive-news-summary)
+
+### CITIZENS FINANCIAL GROUP
+**Romania faces  full spectrum  of Russian hybrid warfare as drone attacks intensify** — 2026-12-21 — 🟡 Low — 🔴 Negative
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://abc17news.com/news/national-world/cnn-world/2026/12/21/romania-faces-full-spectrum-of-russian-hybrid-warfare-as-drone-attacks-intensify/)
 
 ### COMERICA INC
 **NBC exec likens Mike Tirico versatility to Shohei Ohtani** — 2026-12-19 — 🟡 Low — ⚪ Neutral
@@ -69,55 +88,57 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 
 [Read →](https://awfulannouncing.com/nbc/molly-solomon-mike-tirico-shohei-ohtani-comparison.html)
 
-### South State Bank
-**Community pillars named grand marshals - Palatka Daily News** — 2026-12-02 — 🟡 Low — ⚪ Neutral
+### Guaranteed Rate Inc
+**UNLV accepts invitation to Hawaii Bowl** — 2026-12-03 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.palatkadailynews.com/articles/featured-stories/community-pillars-named-grand-marshals/)
+[Read →](https://740thefan.com/2026/12/03/unlv-accepts-invitation-to-hawaii-bowl/)
 
-### GREEN DOT CORPORATION
-**Can Hurricanes slow down Wake Forest high - powered offense ?** — 2026-12-01 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.sun-sentinel.com/2026/12/01/um-wake-defense/)
-
-### REGIONS FINANCIAL CORPORATION
-**Vijay meets alliance leaders ,   assures action on key issues - News Today** — 2026-11-24 — 🟡 Low — ⚪ Neutral
+### FIRST HORIZON BANK
+**Former home of First National Bank Operations Center to be converted into Downtown Memphis apartments** — 2026-12-03 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://newstodaynet.com/2026/11/24/vijay-meets-alliance-leaders-assures-action-on-key-issues/)
+[Read →](https://www.actionnews5.com/2026/12/03/former-home-first-national-bank-operations-center-be-converted-into-downtown-memphis-apartments/)
+
+### Flagstar Bank
+**Tag : flood _ disaster _ protection _ act** — 2026-11-24 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://newsroomamerica.com/tag/flood_disaster_protection_act)
 
 ---
 
-<details><summary>Accounts with no material news this cycle (83)</summary>
+<details><summary>Accounts with no material news this cycle (81)</summary>
 
+- REGIONS FINANCIAL CORPORATION
 - REPUBLIC FINANCE
 - Simmons First National Bank Corporation
 - Advisor360
 - defi Auto, LLC
 - Global Payments
-- RAPID ADVANCE LLC
 - Sagent M&C, LLC
 - Versana LLC
 - APPLIED SYSTEMS INC
+- Bloomberg LP
+- Datasite
 - Insurity
 - Q2 Software
 - ALLY FINANCIAL
 - BAYVIEW FINANCIAL
 - Eastdil Secured, L.L.C.
 - FNB CORPORATION
+- South State Bank
 - State Employees Credit Union
 - SYNOVUS FINANCIAL CORP
-- Alight
 - DOVENMUEHLE MORTGAGE INC
 - OneMain Financial
 - Rock Holding Inc.
@@ -135,11 +156,9 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - EAST WEST BANCORP INC
 - Midland Credit Management
 - MORTGAGE RESEARCH CENTER
-- PINNACLE BANK
 - UNITED MISSOURI BANCSHARES INC
 - WESTERN UNION
 - BCU
-- Guaranteed Rate Inc
 - MOUNTAIN AMERICA CREDIT UNION
 - Old National Bancorp
 - TRANS UNION CORPORATION
@@ -152,16 +171,14 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - FAIRWAY MORTGAGE ACCOUNT OFC
 - FREEDOM MORTGAGE CORPORATION
 - GREYSTONE SERVICING CORP
-- Navient
 - NORTHWEST SAVINGS BANK
 - Roundpoint Mortgage Servicing
 - AUTOBOOKS
-- Flagstar Bank
+- FREDDIE MAC
 - Synchrony Financial
 - WEBSTER BANK
 - Edfinancial Services
 - FIFTH THIRD BANCORP
-- FIRST HORIZON BANK
 - HUNTINGTON BANCSHARES INC
 - KeyCorp
 - Boeing Employees Credit Union
@@ -173,12 +190,12 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - DUCK CREEK TECHNOLOGIES INC
 - Elevate Credit
 - FACTSET RESEARCH SYSTEMS
+- GREEN DOT CORPORATION
 - Jack Henry & Associates Inc.
 - FIRST CITIZENS BANK & TRUST COMPANY
 - LENDINGTREE.COM
 - VYSTAR CREDIT UNION
 - CENLAR FSB INC
-- CITIZENS FINANCIAL GROUP
 - COMENITY SERVICES LLC
 - M & T BANK
 - United Wholesale Mortgage
@@ -187,4 +204,4 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 </details>
 
 ---
-_Auto-generated on December 21, 2026._
+_Auto-generated on December 22, 2026._

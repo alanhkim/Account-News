@@ -1,22 +1,22 @@
 {
-  "generated": "2026-12-21",
-  "generated_human": "December 21, 2026",
+  "generated": "2026-12-22",
+  "generated_human": "December 22, 2026",
   "counts": {
     "accounts_total": 284,
-    "with_news": 9,
+    "with_news": 4,
     "high": 0
   },
   "verticals": [
     {
       "top": "Banking",
       "sub": "Banking Majors",
-      "count": 2,
+      "count": 1,
       "items": [
         {
-          "account": "FREDDIE MAC",
-          "title": "Correspondent and Wholesale Products , AI Control Tool ; Webcasts ; Pulte to Move to UN Ambassador ? MISMO & MCD",
-          "url": "https://www.mortgagenewsdaily.com:443/opinion/pipelinepress-12162026",
-          "date": "2026-12-16",
+          "account": "RAPID ADVANCE LLC",
+          "title": "Ro Khanna says US Congress must regulate , tax AI to protect jobs from America - China race",
+          "url": "https://ianslive.in/khanna-says-congress-must-regulate-and-tax-ai-to-protect-jobs-from-us-china-race--20261204074503",
+          "date": "2026-12-04",
           "level": "Medium",
           "summary": "",
           "impact": "Potential Azure AI opportunity — align outreach to this signal.",
@@ -25,24 +25,8 @@
           ],
           "triggers": [],
           "sentiment": "Neutral",
-          "image": "https://a.mortgagenewsdaily.com/dsocial/6b229425ea6486805456293a/6b229425ea6486805456293a_0_2026121616.jpg?provider=facebook",
-          "favicon": "https://www.google.com/s2/favicons?domain=www.mortgagenewsdaily.com:443&sz=32"
-        },
-        {
-          "account": "FANNIE MAE",
-          "title": "Correspondent and Wholesale Products , AI Control Tool ; Webcasts ; Pulte to Move to UN Ambassador ? MISMO & MCD",
-          "url": "https://www.mortgagenewsdaily.com:443/opinion/pipelinepress-12162026",
-          "date": "2026-12-16",
-          "level": "Medium",
-          "summary": "",
-          "impact": "Potential Azure AI opportunity — align outreach to this signal.",
-          "plays": [
-            "Azure AI"
-          ],
-          "triggers": [],
-          "sentiment": "Neutral",
-          "image": "https://a.mortgagenewsdaily.com/dsocial/6b229425ea6486805456293a/6b229425ea6486805456293a_0_2026121616.jpg?provider=facebook",
-          "favicon": "https://www.google.com/s2/favicons?domain=www.mortgagenewsdaily.com:443&sz=32"
+          "image": "https://d2lnbwhcsmj8tp.cloudfront.net/ianslive_watermark/KHANNA.png",
+          "favicon": "https://www.google.com/s2/favicons?domain=ianslive.in&sz=32"
         }
       ]
     },
@@ -52,10 +36,10 @@
       "count": 1,
       "items": [
         {
-          "account": "Citigroup",
-          "title": "OpenAI faces resistance from banks in bid for additional credit , sources say",
-          "url": "https://jamaica-gleaner.com/article/business/20261217/openai-faces-resistance-banks-bid-additional-credit-sources-say",
-          "date": "2026-12-17",
+          "account": "US BANK",
+          "title": "Asian tech stocks may decline as AI rally wavers",
+          "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/asian-tech-stocks-may-decline-ai-rally-wavers",
+          "date": "2026-12-22",
           "level": "Medium",
           "summary": "",
           "impact": "Potential Azure AI opportunity — align outreach to this signal.",
@@ -63,51 +47,17 @@
             "Azure AI"
           ],
           "triggers": [],
-          "sentiment": "Neutral",
-          "image": "http://jamaica-gleaner.com/sites/default/files/styles/1_1_large/public/media/2026/07/12/8493033.jpg?a599a2&itok=GNudCC9n",
-          "favicon": "https://www.google.com/s2/favicons?domain=jamaica-gleaner.com&sz=32"
+          "sentiment": "Negative",
+          "image": "https://cassette.sphdigital.com.sg/image/businesstimes/2625ac909c09171917f20d2871e85c5f47062b1f7cef7a318e657f4b01bb1ca9?t=og&f=webp",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.businesstimes.com.sg&sz=32"
         }
       ]
     },
     {
       "top": "Capital Market",
       "sub": "Capital Market Majors",
-      "count": 2,
-      "items": [
-        {
-          "account": "PRINCIPAL FINANCIAL GROUP",
-          "title": "The AI productivity drag",
-          "url": "https://www.businesstimes.com.sg/opinion-features/ai-productivity-drag",
-          "date": "2026-12-21",
-          "level": "Medium",
-          "summary": "",
-          "impact": "Potential Azure AI, Copilot opportunity — align outreach to this signal.",
-          "plays": [
-            "Azure AI",
-            "Copilot"
-          ],
-          "triggers": [],
-          "sentiment": "Neutral",
-          "image": "https://cassette.sphdigital.com.sg/image/businesstimes/7e5ed40fa648636128b951c05d72705cc730dec4a8a741d817a251a055ff3983?t=og&f=webp",
-          "favicon": "https://www.google.com/s2/favicons?domain=www.businesstimes.com.sg&sz=32"
-        },
-        {
-          "account": "Kroll, LLC",
-          "title": "Why New Orleans planners rejected data center zoning rules | Local Politics",
-          "url": "https://www.nola.com/news/politics/data-center-council-ban-city-planning-commission/article_af785034-f745-4b08-8d58-1d2965c4d3f7.html",
-          "date": "2026-12-04",
-          "level": "Medium",
-          "summary": "",
-          "impact": "Potential Fabric opportunity — align outreach to this signal.",
-          "plays": [
-            "Fabric"
-          ],
-          "triggers": [],
-          "sentiment": "Neutral",
-          "image": "https://bloximages.newyork1.vip.townnews.com/nola.com/content/tncms/assets/v3/editorial/7/1d/71d52c42-103d-5915-8947-6a65ad64d925/6ac3f4fa476e3.image.jpg?crop=1763%2C926%2C0%2C124",
-          "favicon": "https://www.google.com/s2/favicons?domain=www.nola.com&sz=32"
-        }
-      ]
+      "count": 0,
+      "items": []
     },
     {
       "top": "Capital Market",
@@ -138,33 +88,10 @@
       "count": 1,
       "items": [
         {
-          "account": "GENERAL REINSURANCE COMPANY",
-          "title": "Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ",
-          "url": "https://www.kten.com/news/business/billionaire-warren-buffett-leaves-money-for-his-family-and-all-the-longtime-employees-at-his/article_5a1c754e-0155-5194-998e-1302e8b7a01b.html",
-          "date": "2026-12-15",
-          "level": "Medium",
-          "summary": "",
-          "impact": "Potential Copilot opportunity — align outreach to this signal.",
-          "plays": [
-            "Copilot"
-          ],
-          "triggers": [],
-          "sentiment": "Neutral",
-          "image": "",
-          "favicon": "https://www.google.com/s2/favicons?domain=www.kten.com&sz=32"
-        }
-      ]
-    },
-    {
-      "top": "Insurance",
-      "sub": "Insurance Strategic",
-      "count": 2,
-      "items": [
-        {
-          "account": "Nationwide",
-          "title": "The Old Shakedown : Al Sharpton Takes Undisclosed Money From OpenAI While Criticizing Its Rival on MS NOW",
-          "url": "https://freebeacon.com/democrats/the-old-shakedown-al-sharpton-takes-undisclosed-money-from-openai-while-criticizing-its-rival-on-ms-now/",
-          "date": "2026-12-21",
+          "account": "ARTHUR J GALLAGHER & CO",
+          "title": "Defensive stocks analysts like as the AI trade falters",
+          "url": "https://www.cnbc.com/2026/11/29/ai-trade-defensive-stocks-analyst-picks.html",
+          "date": "2026-11-29",
           "level": "Medium",
           "summary": "",
           "impact": "Potential Azure AI opportunity — align outreach to this signal.",
@@ -173,26 +100,16 @@
           ],
           "triggers": [],
           "sentiment": "Neutral",
-          "image": "",
-          "favicon": "https://www.google.com/s2/favicons?domain=freebeacon.com&sz=32"
-        },
-        {
-          "account": "GEICO",
-          "title": "Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ",
-          "url": "https://www.kten.com/news/business/billionaire-warren-buffett-leaves-money-for-his-family-and-all-the-longtime-employees-at-his/article_5a1c754e-0155-5194-998e-1302e8b7a01b.html",
-          "date": "2026-12-15",
-          "level": "Medium",
-          "summary": "",
-          "impact": "Potential Copilot opportunity — align outreach to this signal.",
-          "plays": [
-            "Copilot"
-          ],
-          "triggers": [],
-          "sentiment": "Neutral",
-          "image": "",
-          "favicon": "https://www.google.com/s2/favicons?domain=www.kten.com&sz=32"
+          "image": "https://image.cnbcfm.com/api/v1/image/108238447-1765215916714-gettyimages-2250121824-US_STOCKS.jpeg?v=1765215960",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=32"
         }
       ]
+    },
+    {
+      "top": "Insurance",
+      "sub": "Insurance Strategic",
+      "count": 0,
+      "items": []
     }
   ]
 }
