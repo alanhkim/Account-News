@@ -1,17 +1,33 @@
 {
-  "generated": "2026-12-22",
-  "generated_human": "December 22, 2026",
+  "generated": "2026-12-23",
+  "generated_human": "December 23, 2026",
   "counts": {
     "accounts_total": 284,
-    "with_news": 4,
+    "with_news": 3,
     "high": 0
   },
   "verticals": [
     {
       "top": "Banking",
       "sub": "Banking Majors",
-      "count": 1,
+      "count": 2,
       "items": [
+        {
+          "account": "Global Payments",
+          "title": "Asia Pacific Emerging as a Home for AI - powered Entrepreneurship , with Eight Markets in the Global Top 30 : Visa Report",
+          "url": "http://www.asiabulletin.com/news/279506523/asia-pacific-emerging-as-a-home-for-ai-powered-entrepreneurship-with-eight-markets-in-the-global-top-30-visa-report",
+          "date": "2026-12-16",
+          "level": "Medium",
+          "summary": "",
+          "impact": "Potential Azure AI opportunity — align outreach to this signal.",
+          "plays": [
+            "Azure AI"
+          ],
+          "triggers": [],
+          "sentiment": "Neutral",
+          "image": "",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.asiabulletin.com&sz=32"
+        },
         {
           "account": "RAPID ADVANCE LLC",
           "title": "Ro Khanna says US Congress must regulate , tax AI to protect jobs from America - China race",
@@ -33,25 +49,8 @@
     {
       "top": "Banking",
       "sub": "Banking Strategic",
-      "count": 1,
-      "items": [
-        {
-          "account": "US BANK",
-          "title": "Asian tech stocks may decline as AI rally wavers",
-          "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/asian-tech-stocks-may-decline-ai-rally-wavers",
-          "date": "2026-12-22",
-          "level": "Medium",
-          "summary": "",
-          "impact": "Potential Azure AI opportunity — align outreach to this signal.",
-          "plays": [
-            "Azure AI"
-          ],
-          "triggers": [],
-          "sentiment": "Negative",
-          "image": "https://cassette.sphdigital.com.sg/image/businesstimes/2625ac909c09171917f20d2871e85c5f47062b1f7cef7a318e657f4b01bb1ca9?t=og&f=webp",
-          "favicon": "https://www.google.com/s2/favicons?domain=www.businesstimes.com.sg&sz=32"
-        }
-      ]
+      "count": 0,
+      "items": []
     },
     {
       "top": "Capital Market",
@@ -62,25 +61,8 @@
     {
       "top": "Capital Market",
       "sub": "Capital Markets Strategic",
-      "count": 1,
-      "items": [
-        {
-          "account": "Brookfield Asset Management",
-          "title": "AI compute is emerging as new frontier for infrastructure investors : Brookfield",
-          "url": "https://www.dealstreetasia.com/stories/brookfield-ai-compute-emerging-frontier-504144",
-          "date": "2026-12-16",
-          "level": "Medium",
-          "summary": "",
-          "impact": "Potential Azure AI opportunity — align outreach to this signal.",
-          "plays": [
-            "Azure AI"
-          ],
-          "triggers": [],
-          "sentiment": "Neutral",
-          "image": "https://cdn.dealstreetasia.com/uploads/2026/07/2026-07-29T171147Z_1_LYNXMPEM6S1OE_RTROPTP_4_BROOKFIELD-RESULTS-1-scaled.jpg?fit=2560,1706",
-          "favicon": "https://www.google.com/s2/favicons?domain=www.dealstreetasia.com&sz=32"
-        }
-      ]
+      "count": 0,
+      "items": []
     },
     {
       "top": "Insurance",
