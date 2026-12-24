@@ -1,6 +1,6 @@
 # Latest News — Capital Market Majors
 
-**Updated:** December 23, 2026  
+**Updated:** December 24, 2026  
 **Accounts tracked:** 66  
 **Accounts with news this cycle:** 9  
 
@@ -173,4 +173,4 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 </details>
 
 ---
-_Auto-generated on December 23, 2026._
+_Auto-generated on December 24, 2026._

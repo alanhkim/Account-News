@@ -1,6 +1,6 @@
 # Latest News — Capital Markets Strategic
 
-**Updated:** December 23, 2026  
+**Updated:** December 24, 2026  
 **Accounts tracked:** 16  
 **Accounts with news this cycle:** 5  
 
@@ -83,4 +83,4 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 </details>
 
 ---
-_Auto-generated on December 23, 2026._
+_Auto-generated on December 24, 2026._

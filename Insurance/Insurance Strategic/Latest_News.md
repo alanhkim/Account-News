@@ -1,6 +1,6 @@
 # Latest News — Insurance Strategic
 
-**Updated:** December 23, 2026  
+**Updated:** December 24, 2026  
 **Accounts tracked:** 15  
 **Accounts with news this cycle:** 0  
 
@@ -31,4 +31,4 @@ _No material news across tracked accounts this cycle._
 </details>
 
 ---
-_Auto-generated on December 23, 2026._
+_Auto-generated on December 24, 2026._
