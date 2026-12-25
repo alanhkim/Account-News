@@ -1,9 +1,10 @@
 # Bank of America — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 24, 2026.
+Rolling history of tracked news (last 90 days). Updated December 25, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-25 | 1 Analyst Says Cybersecurity Is an  AI Winner in Nearly Every Scenario . Here Are 2 Top Picks for 2027 . | 🟠 Medium | ⚪ Neutral | [link](https://www.fool.com/investing/2026/12/25/1-analyst-says-cybersecurity-is-an-ai-winner-in-nearly-every-scenario-here-are-2-top-picks-for-2027/) |
 | 2026-12-17 | Asian stocks rally as AI trades roar back , central banks loom | 🟠 Medium | ⚪ Neutral | [link](https://www.thestar.com.my/business/business-news/2026/12/17/asian-stocks-rally-as-ai-trades-roar-back-central-banks-loom) |
 | 2026-12-15 | Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ | 🟠 Medium | ⚪ Neutral | [link](https://www.kten.com/news/business/billionaire-warren-buffett-leaves-money-for-his-family-and-all-the-longtime-employees-at-his/article_5a1c754e-0155-5194-998e-1302e8b7a01b.html) |
 | 2026-12-03 | Global Market Today : Asian stocks post modest gains , oil advances | 🟡 Low | 🟢 Positive | [link](https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-post-modest-gains-oil-advances/articleshow/136396125.cms) |

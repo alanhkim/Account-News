@@ -1,9 +1,10 @@
 # AMERICAN EXPRESS COMPANY — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 24, 2026.
+Rolling history of tracked news (last 90 days). Updated December 25, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-24 | Amex CEO called Waffle House  monkey house , said  all Jews are cheap  and referred to Indian people as  dot head , race discrimination lawsuit alleges | 🟠 Medium | ⚪ Neutral | [link](https://www.dailymail.com/news/article-16392995/Amex-CEO-called-Waffle-House-monkey-house-said-Jews-cheap-referred-Indian-people-dot-heads-race-discrimination-lawsuit-alleges.html) |
 | 2026-12-22 | Truecaller and Times Prime Offer Cross - Membership Partnership to Add Value to Premium Subscriptions | 🟠 Medium | ⚪ Neutral | [link](http://www.mainemirror.com/news/279518753/truecaller-and-times-prime-offer-cross-membership-partnership-to-add-value-to-premium-subscriptions) |
 | 2026-12-17 | Scheffler matches Woods with fifth straight PGA Tour Player of the Year award | 🟡 Low | ⚪ Neutral | [link](https://www.newstribune.com/news/2026/dec/17/scheffler-matches-woods-with-fifth-straight-pga-tour-player-of-the-year-award/) |
 | 2026-12-08 | 5 Timeless Classics From Warren Buffett to Remember if a Market Crash Is Coming in 2027 | 🟡 Low | ⚪ Neutral | [link](https://www.aol.com/articles/5-timeless-classics-warren-buffett-160502000.html) |

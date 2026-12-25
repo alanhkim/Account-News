@@ -1,9 +1,10 @@
 # Nationwide — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 24, 2026.
+Rolling history of tracked news (last 90 days). Updated December 25, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-25 | 13 arrested in Jerusalem as anti - government protests sweep Israel | 🟡 Low | ⚪ Neutral | [link](https://www.clevelandjewishnews.com/jns/13-arrested-in-jerusalem-as-anti-government-protests-sweep-israel/article_2c4c7e6e-9007-5892-b9e4-3a4b6e074d20.html) |
 | 2026-12-22 | J & K completes all 28 reforms under 2026 national reform agenda : Chief Secretary | 🟠 Medium | ⚪ Neutral | [link](https://scoopnews.in/j-k-completes-all-28-reforms-under-2026-national-reform-agenda-chief-secretary/) |
 | 2026-12-21 | The Old Shakedown : Al Sharpton Takes Undisclosed Money From OpenAI While Criticizing Its Rival on MS NOW | 🟠 Medium | ⚪ Neutral | [link](https://freebeacon.com/democrats/the-old-shakedown-al-sharpton-takes-undisclosed-money-from-openai-while-criticizing-its-rival-on-ms-now/) |
 | 2026-12-12 | The Full Monty full cast revealed ahead of Malvern tour finale | 🟡 Low | ⚪ Neutral | [link](https://www.malverngazette.co.uk/news/26804576.full-monty-full-cast-revealed-ahead-malvern-tour-finale/) |

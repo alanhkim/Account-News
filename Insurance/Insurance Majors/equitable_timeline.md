@@ -1,9 +1,10 @@
 # EQUITABLE — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 24, 2026.
+Rolling history of tracked news (last 90 days). Updated December 25, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-25 | Good governance key to translating policies into tangible outcomes : DoPT Secretary Rachna Shah | 🟡 Low | ⚪ Neutral | [link](http://www.calcuttanews.net/news/279524546/good-governance-key-to-translating-policies-into-tangible-outcomes-dopt-secretary-rachna-shah) |
 | 2026-12-21 | Haleon Strengthens India Preventive Oral Health Agenda as Oral Health Collaborative Network Brings Together Policymakers and Healthcare Experts | 🟡 Low | ⚪ Neutral | [link](https://www.business-standard.com/content/press-releases-ani/haleon-strengthens-india-s-preventive-oral-health-agenda-as-oral-health-collaborative-network-brings-together-policymakers-and-healthcare-experts-126122100677_1.html) |
 | 2026-12-20 | 4 million Americans have no vote in Congress . Who represents them ? | 🟡 Low | ⚪ Neutral | [link](https://www.krwg.org/national-news/2026-12-20/4-million-americans-have-no-vote-in-congress-who-represents-them) |
 | 2026-12-16 | IVF Patients Paying Hundreds per Box for Crinone Get an FDA - Approved First Generic , with Launch Timing Unknown | 🟠 Medium | ⚪ Neutral | [link](https://www.medicaldaily.com/fda-approves-first-generic-crinone-ivf-gel-482413) |

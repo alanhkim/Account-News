@@ -1,7 +1,7 @@
 # MasterCard International — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 24, 2026.
+Rolling history of tracked news (last 90 days). Updated December 25, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
-| 2026-11-25 | Broadband \| Home Broadband & Line Rental | 🟡 Low | ⚪ Neutral | [link](https://www.bt.com/broadband) |
+| 2026-11-25 | Broadband \ | Home Broadband & Line Rental | 🟡 Low | ⚪ Neutral | [link](https://www.bt.com/broadband) |

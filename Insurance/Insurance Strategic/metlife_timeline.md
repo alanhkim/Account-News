@@ -1,9 +1,10 @@
 # Metlife — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 24, 2026.
+Rolling history of tracked news (last 90 days). Updated December 25, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-24 | Week 15 Observations : Still the Same | 🟡 Low | ⚪ Neutral | [link](https://www.dailynorseman.com/minnesota-vikings-analysis/103244/week-15-observations-still-the-same-minnesota-vikings) |
 | 2026-12-20 | Giants vs . Browns Week 15 game thread : Rooting guide and live discussion | 🟡 Low | ⚪ Neutral | [link](https://gmenhq.com/new-york-giants-vs-browns-week-15-game-thread-rooting-guide-live-discussion) |
 | 2026-12-10 | ðŸ  ¥ MDY Announces Massive Siyum HaShas At UBS Arena One Week After Agudahâ€™s Siyum At MetLife Stadium – The Yeshiva World | 🟡 Low | ⚪ Neutral | [link](https://www.theyeshivaworld.com/news/general/2635039/%F0%9F%94%A5-mdy-announces-massive-siyum-hashas-at-ubs-arena-one-week-after-agudahs-siyum-at-metlife-stadium.html) |
 | 2026-12-04 | Jets News Roundup for December 3 , 2026 | 🟡 Low | 🟢 Positive | [link](https://www.jetnation.com/2026/12/03/jets-news-roundup-december-3-2026/) |

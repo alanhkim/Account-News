@@ -1,6 +1,6 @@
 # Latest News — Banking Strategic
 
-**Updated:** December 24, 2026  
+**Updated:** December 25, 2026  
 **Accounts tracked:** 15  
 **Accounts with news this cycle:** 4  
 
@@ -10,48 +10,49 @@
 
 | | Account | Headline | Date | Impact | Sentiment | Triggers | Solution plays | Link |
 |---|---|---|---|---|---|---|---|---|
-| ![](https://www.google.com/s2/favicons?domain=thepointsguy.com&sz=32) | **Wells Fargo & Company** | I have 28 credit cards these are the ones I use most | 2026-12-22 | 🟡 Low | ⚪ Neutral | — | — | [link](https://thepointsguy.com/credit-cards/credit-cards-i-use-most) |
-| ![](https://www.google.com/s2/favicons?domain=www.fool.com&sz=32) | **JPMORGAN CHASE** | JPMorgan Just Revealed Its Top Stock Picks for 2027 . Here Are My 3 Favorites | 2026-12-22 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.fool.com/investing/2026/12/22/jpmorgan-just-revealed-its-top-stock-picks-for-2027-here-are-my-3-favorites/?source=iedfolrf0000001) |
-| ![](https://www.google.com/s2/favicons?domain=thepointsguy.com&sz=32) | **Capital One** | I have 28 credit cards these are the ones I use most | 2026-12-22 | 🟡 Low | ⚪ Neutral | — | — | [link](https://thepointsguy.com/credit-cards/credit-cards-i-use-most) |
-| ![](https://www.google.com/s2/favicons?domain=www.cbs58.com&sz=32) | **FISERV Inc** | Buck Kyle Kuzma brings holiday cheer to 90 families through annual Golden Ticket event | 2026-12-04 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.cbs58.com/news/bucks-kyle-kuzma-brings-holiday-cheer-to-90-families-through-annual-golden-ticket-event) |
+| ![](https://www.google.com/s2/favicons?domain=www.fool.com&sz=32) | **Bank of America** | 1 Analyst Says Cybersecurity Is an  AI Winner in Nearly Every Scenario . Here Are 2 Top Picks for 2027 . | 2026-12-25 | 🟠 Medium | ⚪ Neutral | — | Azure AI, Security | [link](https://www.fool.com/investing/2026/12/25/1-analyst-says-cybersecurity-is-an-ai-winner-in-nearly-every-scenario-here-are-2-top-picks-for-2027/) |
+| ![](https://www.google.com/s2/favicons?domain=www.nbcwashington.com&sz=32) | **Wells Fargo & Company** | Christmas Day 2026 : What open and closed | 2026-12-24 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.nbcwashington.com/holidays/christmas-day-in-south-florida-2026-whats-open-and-closed/4199859/) |
+| ![](https://www.google.com/s2/favicons?domain=www.pymnts.com&sz=32) | **FISERV Inc** | PYMNTS \| Small Business Credit Cards Have Room to Rethink Rewards | 2026-12-23 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.pymnts.com/credit-cards/2026/small-business-credit-cards-have-room-rethink-rewards/) |
+| ![](https://www.google.com/s2/favicons?domain=www.willitsnews.com&sz=32) | **TRUIST FINANCIAL** | Where El Niño could deliver the best snow this winter | 2026-11-29 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.willitsnews.com/2026/11/27/el-nino-where-best-snow/) |
 
 ## Detail
 
+### Bank of America
+**1 Analyst Says Cybersecurity Is an  AI Winner in Nearly Every Scenario . Here Are 2 Top Picks for 2027 .** — 2026-12-25 — 🟠 Medium — ⚪ Neutral
+
+
+
+_Solution plays:_ Azure AI, Security  
+_Microsoft angle:_ Potential Azure AI, Security opportunity — align outreach to this signal.
+
+[Read →](https://www.fool.com/investing/2026/12/25/1-analyst-says-cybersecurity-is-an-ai-winner-in-nearly-every-scenario-here-are-2-top-picks-for-2027/)
+
 ### Wells Fargo & Company
-**I have 28 credit cards these are the ones I use most** — 2026-12-22 — 🟡 Low — ⚪ Neutral
+**Christmas Day 2026 : What open and closed** — 2026-12-24 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://thepointsguy.com/credit-cards/credit-cards-i-use-most)
-
-### JPMORGAN CHASE
-**JPMorgan Just Revealed Its Top Stock Picks for 2027 . Here Are My 3 Favorites** — 2026-12-22 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.fool.com/investing/2026/12/22/jpmorgan-just-revealed-its-top-stock-picks-for-2027-here-are-my-3-favorites/?source=iedfolrf0000001)
-
-### Capital One
-**I have 28 credit cards these are the ones I use most** — 2026-12-22 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://thepointsguy.com/credit-cards/credit-cards-i-use-most)
+[Read →](https://www.nbcwashington.com/holidays/christmas-day-in-south-florida-2026-whats-open-and-closed/4199859/)
 
 ### FISERV Inc
-**Buck Kyle Kuzma brings holiday cheer to 90 families through annual Golden Ticket event** — 2026-12-04 — 🟡 Low — ⚪ Neutral
+**PYMNTS | Small Business Credit Cards Have Room to Rethink Rewards** — 2026-12-23 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.cbs58.com/news/bucks-kyle-kuzma-brings-holiday-cheer-to-90-families-through-annual-golden-ticket-event)
+[Read →](https://www.pymnts.com/credit-cards/2026/small-business-credit-cards-have-room-rethink-rewards/)
+
+### TRUIST FINANCIAL
+**Where El Niño could deliver the best snow this winter** — 2026-11-29 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.willitsnews.com/2026/11/27/el-nino-where-best-snow/)
 
 ---
 
@@ -60,16 +61,16 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - FIS Global
 - NAVY FEDERAL CREDIT UNION M
 - FIDELITY NATIONAL FINANCIAL
-- TRUIST FINANCIAL
 - US BANK
 - STATE STREET BOSTON CORPORATION
 - Dayforce US, Inc
 - BNY Mellon
+- JPMORGAN CHASE
 - P N C FINANCIAL CORP
 - Citigroup
-- Bank of America
+- Capital One
 
 </details>
 
 ---
-_Auto-generated on December 24, 2026._
+_Auto-generated on December 25, 2026._
