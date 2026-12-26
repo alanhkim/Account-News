@@ -1,63 +1,28 @@
 {
-  "generated": "2026-12-25",
-  "generated_human": "December 25, 2026",
+  "generated": "2026-12-26",
+  "generated_human": "December 26, 2026",
   "counts": {
     "accounts_total": 284,
-    "with_news": 5,
+    "with_news": 1,
     "high": 0
   },
   "verticals": [
     {
       "top": "Banking",
       "sub": "Banking Majors",
-      "count": 1,
-      "items": [
-        {
-          "account": "RAPID ADVANCE LLC",
-          "title": "Ro Khanna says US Congress must regulate , tax AI to protect jobs from America - China race",
-          "url": "https://ianslive.in/khanna-says-congress-must-regulate-and-tax-ai-to-protect-jobs-from-us-china-race--20261204074503",
-          "date": "2026-12-04",
-          "level": "Medium",
-          "summary": "",
-          "impact": "Potential Azure AI opportunity — align outreach to this signal.",
-          "plays": [
-            "Azure AI"
-          ],
-          "triggers": [],
-          "sentiment": "Neutral",
-          "image": "https://d2lnbwhcsmj8tp.cloudfront.net/ianslive_watermark/KHANNA.png",
-          "favicon": "https://www.google.com/s2/favicons?domain=ianslive.in&sz=32"
-        }
-      ]
+      "count": 0,
+      "items": []
     },
     {
       "top": "Banking",
       "sub": "Banking Strategic",
-      "count": 1,
-      "items": [
-        {
-          "account": "Bank of America",
-          "title": "1 Analyst Says Cybersecurity Is an  AI Winner in Nearly Every Scenario . Here Are 2 Top Picks for 2027 .",
-          "url": "https://www.fool.com/investing/2026/12/25/1-analyst-says-cybersecurity-is-an-ai-winner-in-nearly-every-scenario-here-are-2-top-picks-for-2027/",
-          "date": "2026-12-25",
-          "level": "Medium",
-          "summary": "",
-          "impact": "Potential Azure AI, Security opportunity — align outreach to this signal.",
-          "plays": [
-            "Azure AI",
-            "Security"
-          ],
-          "triggers": [],
-          "sentiment": "Neutral",
-          "image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/7b84a5fe10c31fd518e0a0e558981f583c1f8c24-1280x720.jpg",
-          "favicon": "https://www.google.com/s2/favicons?domain=www.fool.com&sz=32"
-        }
-      ]
+      "count": 0,
+      "items": []
     },
     {
       "top": "Capital Market",
       "sub": "Capital Market Majors",
-      "count": 2,
+      "count": 1,
       "items": [
         {
           "account": "Dun & Bradstreet Corporation",
@@ -75,47 +40,14 @@
           "sentiment": "Neutral",
           "image": "https://leadership.ng/wp-content/uploads/2022/05/LeadershipHeader.png",
           "favicon": "https://www.google.com/s2/favicons?domain=leadership.ng&sz=32"
-        },
-        {
-          "account": "JANUS HENDERSON GROUP",
-          "title": "Gas Demand After 2027 Depends on Whether Will AI Pay for Itself",
-          "url": "https://oilprice.com/Energy/Natural-Gas/Gas-Demand-After-2027-Depends-on-Whether-Will-AI-Pay-for-Itself.html",
-          "date": "2026-12-24",
-          "level": "Medium",
-          "summary": "",
-          "impact": "Potential Azure AI opportunity — align outreach to this signal.",
-          "plays": [
-            "Azure AI"
-          ],
-          "triggers": [],
-          "sentiment": "Neutral",
-          "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-24_onmc1ov4sw.jpg",
-          "favicon": "https://www.google.com/s2/favicons?domain=oilprice.com&sz=32"
         }
       ]
     },
     {
       "top": "Capital Market",
       "sub": "Capital Markets Strategic",
-      "count": 1,
-      "items": [
-        {
-          "account": "Brookfield Asset Management",
-          "title": "AI compute is emerging as new frontier for infrastructure investors : Brookfield",
-          "url": "https://www.dealstreetasia.com/stories/brookfield-ai-compute-emerging-frontier-504144",
-          "date": "2026-12-16",
-          "level": "Medium",
-          "summary": "",
-          "impact": "Potential Azure AI opportunity — align outreach to this signal.",
-          "plays": [
-            "Azure AI"
-          ],
-          "triggers": [],
-          "sentiment": "Neutral",
-          "image": "https://cdn.dealstreetasia.com/uploads/2026/07/2026-07-29T171147Z_1_LYNXMPEM6S1OE_RTROPTP_4_BROOKFIELD-RESULTS-1-scaled.jpg?fit=2560,1706",
-          "favicon": "https://www.google.com/s2/favicons?domain=www.dealstreetasia.com&sz=32"
-        }
-      ]
+      "count": 0,
+      "items": []
     },
     {
       "top": "Insurance",

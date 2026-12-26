@@ -1,9 +1,10 @@
 # BROWN AND BROWN, Inc. — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 25, 2026.
+Rolling history of tracked news (last 90 days). Updated December 26, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-25 | Butler church Christmas pageant sees 30 children participate this year – Butler Eagle | 🟡 Low | ⚪ Neutral | [link](https://www.butlereagle.com/20261225/butler-churchs-christmas-pageant-sees-30-children-participate-this-year/) |
 | 2026-12-22 | Best swimsuits for women : The brands were buying right now . | 🟡 Low | ⚪ Neutral | [link](https://www.mamamia.com.au/australian-swimwear-womens-recommendations/) |
 | 2026-12-16 | Man cleared in Brown shooting says university and 2 newspapers defamed him | 🟡 Low | ⚪ Neutral | [link](https://www.aol.com/articles/man-cleared-brown-shooting-says-232545000.html) |
 | 2026-12-10 | Links 12 / 10 / 2026 \ | naked capitalism | 🟡 Low | ⚪ Neutral | [link](https://www.nakedcapitalism.com/2026/12/links-12-10-2026.html) |

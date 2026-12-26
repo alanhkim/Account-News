@@ -1,9 +1,10 @@
 # HILLTOP HOLDINGS — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 25, 2026.
+Rolling history of tracked news (last 90 days). Updated December 26, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-26 | Five of the best Worcestershire walks to enjoy on Boxing Day | 🟡 Low | ⚪ Neutral | [link](https://www.redditchadvertiser.co.uk/news/26748942.five-best-worcestershire-walks-enjoy-boxing-day/) |
 | 2026-12-16 | Five luxury homes for sale in NSW with asking prices cut \ | Illawarra Mercury | 🟡 Low | 🔴 Negative | [link](https://www.illawarramercury.com.au/story/9409010/five-luxury-homes-for-sale-in-nsw-with-asking-prices-cut/) |
 | 2026-12-15 | The Best Scenic Short Hike in Every State - Is Your Favorite on the List ? | 🟡 Low | ⚪ Neutral | [link](https://www.aol.com/articles/best-scenic-short-hike-every-020000000.html) |
 | 2026-12-09 | Karthigai Deepam Controversy : Ram Madhav Slams Vijay Government for Ignoring Supreme Court Order | 🟠 Medium | ⚪ Neutral | [link](https://openthemagazine.com/politics/karthigai-deepam-row-ram-madhav-accuses-vijay-government-of-defying-supreme-court-order) |
