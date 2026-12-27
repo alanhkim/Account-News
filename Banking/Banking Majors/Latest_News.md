@@ -1,8 +1,8 @@
 # Latest News — Banking Majors
 
-**Updated:** December 26, 2026  
+**Updated:** December 27, 2026  
 **Accounts tracked:** 91  
-**Accounts with news this cycle:** 12  
+**Accounts with news this cycle:** 8  
 
 ---
 
@@ -10,66 +10,54 @@
 
 | | Account | Headline | Date | Impact | Sentiment | Triggers | Solution plays | Link |
 |---|---|---|---|---|---|---|---|---|
-| ![](https://www.google.com/s2/favicons?domain=commercialobserver.com&sz=32) | **WEBSTER BANK** | Billionaire John Paulson Sells Midtown Princeton Club for $30M – Commercial Observer | 2026-12-21 | 🔴 High | ⚪ Neutral | M&A | — | [link](https://commercialobserver.com/2026/12/john-paulson-sale-princeton-club/) |
-| ![](https://www.google.com/s2/favicons?domain=www.redditchadvertiser.co.uk&sz=32) | **HILLTOP HOLDINGS** | Five of the best Worcestershire walks to enjoy on Boxing Day | 2026-12-26 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.redditchadvertiser.co.uk/news/26748942.five-best-worcestershire-walks-enjoy-boxing-day/) |
-| ![](https://www.google.com/s2/favicons?domain=www.canoncitydailyrecord.com&sz=32) | **Experian** | Home shoppers have options with sharply higher mortgage rates | 2026-12-24 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.canoncitydailyrecord.com/2026/12/24/navigating-higher-mortgage-rates/) |
-| ![](https://www.google.com/s2/favicons?domain=hapakenya.com&sz=32) | **Elevate Credit** | CBK approves 7 new loan companies & registers 37 others , pushing regulated list to 325 | 2026-12-23 | 🟡 Low | ⚪ Neutral | — | — | [link](https://hapakenya.com/2026/12/23/cbk-approves-7-new-loan-companies-registers-37-others-pushing-regulated-list-to-325/) |
-| ![](https://www.google.com/s2/favicons?domain=patriotpost.us&sz=32) | **FANNIE MAE** | Tuesday Executive News Summary | 2026-12-22 | 🟡 Low | 🔴 Negative | — | — | [link](https://patriotpost.us/articles/1003739-tuesday-executive-news-summary) |
+| ![](https://www.google.com/s2/favicons?domain=thesun.ng&sz=32) | **HUNTINGTON BANCSHARES INC** | Digital war : Banks worldwide under siege as hackers go berserk | 2026-12-27 | 🔴 High | ⚪ Neutral | Breach | — | [link](https://thesun.ng/digital-war-banks-worldwide-under-siege-as-hackers-go-berserk/) |
+| ![](https://www.google.com/s2/favicons?domain=www.asiabulletin.com&sz=32) | **Global Payments** | Asia Pacific Emerging as a Home for AI - powered Entrepreneurship , with Eight Markets in the Global Top 30 : Visa Report | 2026-12-16 | 🟠 Medium | ⚪ Neutral | — | Azure AI | [link](http://www.asiabulletin.com/news/279506523/asia-pacific-emerging-as-a-home-for-ai-powered-entrepreneurship-with-eight-markets-in-the-global-top-30-visa-report) |
+| ![](https://www.google.com/s2/favicons?domain=www.bostonherald.com&sz=32) | **FREDDIE MAC** | Lowenthal : The bipartisan way out of housing crisi | 2026-12-27 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.bostonherald.com/2026/12/27/lowenthal-the-bipartisan-way-out-of-housing-crisi/) |
+| ![](https://www.google.com/s2/favicons?domain=www.altoonamirror.com&sz=32) | **Guaranteed Rate Inc** | Bedford County approves 2027 budget - Altoona Mirror | 2026-12-24 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.altoonamirror.com/news/local-news/2026/12/bedford-commissioners-2027budget-taxincrease-3percent-approves/) |
 | ![](https://www.google.com/s2/favicons?domain=abc17news.com&sz=32) | **CITIZENS FINANCIAL GROUP** | Romania faces  full spectrum  of Russian hybrid warfare as drone attacks intensify | 2026-12-21 | 🟡 Low | 🔴 Negative | — | — | [link](https://abc17news.com/news/national-world/cnn-world/2026/12/21/romania-faces-full-spectrum-of-russian-hybrid-warfare-as-drone-attacks-intensify/) |
-| ![](https://www.google.com/s2/favicons?domain=awfulannouncing.com&sz=32) | **COMERICA INC** | NBC exec likens Mike Tirico versatility to Shohei Ohtani | 2026-12-19 | 🟡 Low | ⚪ Neutral | — | — | [link](https://awfulannouncing.com/nbc/molly-solomon-mike-tirico-shohei-ohtani-comparison.html) |
-| ![](https://www.google.com/s2/favicons?domain=www.palatkadailynews.com&sz=32) | **South State Bank** | Community pillars named grand marshals - Palatka Daily News | 2026-12-02 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.palatkadailynews.com/articles/featured-stories/community-pillars-named-grand-marshals/) |
-| ![](https://www.google.com/s2/favicons?domain=www.sun-sentinel.com&sz=32) | **GREEN DOT CORPORATION** | Can Hurricanes slow down Wake Forest high - powered offense ? | 2026-12-01 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.sun-sentinel.com/2026/12/01/um-wake-defense/) |
-| ![](https://www.google.com/s2/favicons?domain=msbusiness.com&sz=32) | **HUNTINGTON BANCSHARES INC** | Huntington Investing in Tupelo Operations to Renovate Centers | 2026-11-30 | 🟡 Low | ⚪ Neutral | — | — | [link](http://msbusiness.com/huntington-investing-in-tupelo-operations-to-renovate-centers/) |
-| ![](https://www.google.com/s2/favicons?domain=highlandcountypress.com&sz=32) | **FIRST CITIZENS BANK & TRUST COMPANY** | Indiana based United Fidelity Bank assets assumed by First - Citizens Bank | 2026-11-29 | 🟡 Low | ⚪ Neutral | — | — | [link](https://highlandcountypress.com/index.php/news/indiana-based-united-fidelity-bank-assets-assumed-first-citizens-bank) |
+| ![](https://www.google.com/s2/favicons?domain=www.eyeonannapolis.net&sz=32) | **FREEDOM MORTGAGE CORPORATION** | Daily News Brief \| December 7 , 2026 | 2026-12-07 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.eyeonannapolis.net/2026/12/daily-news-brief-december-7-2026/) |
+| ![](https://www.google.com/s2/favicons?domain=www.mpamag.com&sz=32) | **NATIONSTAR MORTGAGE** | Homeowner sues Mr . Cooper over two ignored loan modifications | 2026-12-01 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.mpamag.com/us/mortgage-industry/market-updates/homeowner-sues-mr-cooper-over-two-ignored-loan-modifications/599472) |
 | ![](https://www.google.com/s2/favicons?domain=www.kmbc.com&sz=32) | **ARVEST BANK GROUP** | 1 person dies in rollover crash in Independence on Friday | 2026-11-28 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.kmbc.com/article/independence-deadly-crash-jeep-rollover-noland-road/74552241) |
 
 ## Detail
 
-### WEBSTER BANK
-**Billionaire John Paulson Sells Midtown Princeton Club for $30M – Commercial Observer** — 2026-12-21 — 🔴 High — ⚪ Neutral
+### HUNTINGTON BANCSHARES INC
+**Digital war : Banks worldwide under siege as hackers go berserk** — 2026-12-27 — 🔴 High — ⚪ Neutral
 
 
 
-_Trigger events:_ M&A  
+_Trigger events:_ Breach  
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://commercialobserver.com/2026/12/john-paulson-sale-princeton-club/)
+[Read →](https://thesun.ng/digital-war-banks-worldwide-under-siege-as-hackers-go-berserk/)
 
-### HILLTOP HOLDINGS
-**Five of the best Worcestershire walks to enjoy on Boxing Day** — 2026-12-26 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.redditchadvertiser.co.uk/news/26748942.five-best-worcestershire-walks-enjoy-boxing-day/)
-
-### Experian
-**Home shoppers have options with sharply higher mortgage rates** — 2026-12-24 — 🟡 Low — ⚪ Neutral
+### Global Payments
+**Asia Pacific Emerging as a Home for AI - powered Entrepreneurship , with Eight Markets in the Global Top 30 : Visa Report** — 2026-12-16 — 🟠 Medium — ⚪ Neutral
 
 
 
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+_Solution plays:_ Azure AI  
+_Microsoft angle:_ Potential Azure AI opportunity — align outreach to this signal.
 
-[Read →](https://www.canoncitydailyrecord.com/2026/12/24/navigating-higher-mortgage-rates/)
+[Read →](http://www.asiabulletin.com/news/279506523/asia-pacific-emerging-as-a-home-for-ai-powered-entrepreneurship-with-eight-markets-in-the-global-top-30-visa-report)
 
-### Elevate Credit
-**CBK approves 7 new loan companies & registers 37 others , pushing regulated list to 325** — 2026-12-23 — 🟡 Low — ⚪ Neutral
+### FREDDIE MAC
+**Lowenthal : The bipartisan way out of housing crisi** — 2026-12-27 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://hapakenya.com/2026/12/23/cbk-approves-7-new-loan-companies-registers-37-others-pushing-regulated-list-to-325/)
+[Read →](https://www.bostonherald.com/2026/12/27/lowenthal-the-bipartisan-way-out-of-housing-crisi/)
 
-### FANNIE MAE
-**Tuesday Executive News Summary** — 2026-12-22 — 🟡 Low — 🔴 Negative
+### Guaranteed Rate Inc
+**Bedford County approves 2027 budget - Altoona Mirror** — 2026-12-24 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://patriotpost.us/articles/1003739-tuesday-executive-news-summary)
+[Read →](https://www.altoonamirror.com/news/local-news/2026/12/bedford-commissioners-2027budget-taxincrease-3percent-approves/)
 
 ### CITIZENS FINANCIAL GROUP
 **Romania faces  full spectrum  of Russian hybrid warfare as drone attacks intensify** — 2026-12-21 — 🟡 Low — 🔴 Negative
@@ -80,50 +68,23 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 
 [Read →](https://abc17news.com/news/national-world/cnn-world/2026/12/21/romania-faces-full-spectrum-of-russian-hybrid-warfare-as-drone-attacks-intensify/)
 
-### COMERICA INC
-**NBC exec likens Mike Tirico versatility to Shohei Ohtani** — 2026-12-19 — 🟡 Low — ⚪ Neutral
+### FREEDOM MORTGAGE CORPORATION
+**Daily News Brief | December 7 , 2026** — 2026-12-07 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://awfulannouncing.com/nbc/molly-solomon-mike-tirico-shohei-ohtani-comparison.html)
+[Read →](https://www.eyeonannapolis.net/2026/12/daily-news-brief-december-7-2026/)
 
-### South State Bank
-**Community pillars named grand marshals - Palatka Daily News** — 2026-12-02 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.palatkadailynews.com/articles/featured-stories/community-pillars-named-grand-marshals/)
-
-### GREEN DOT CORPORATION
-**Can Hurricanes slow down Wake Forest high - powered offense ?** — 2026-12-01 — 🟡 Low — ⚪ Neutral
+### NATIONSTAR MORTGAGE
+**Homeowner sues Mr . Cooper over two ignored loan modifications** — 2026-12-01 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.sun-sentinel.com/2026/12/01/um-wake-defense/)
-
-### HUNTINGTON BANCSHARES INC
-**Huntington Investing in Tupelo Operations to Renovate Centers** — 2026-11-30 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](http://msbusiness.com/huntington-investing-in-tupelo-operations-to-renovate-centers/)
-
-### FIRST CITIZENS BANK & TRUST COMPANY
-**Indiana based United Fidelity Bank assets assumed by First - Citizens Bank** — 2026-11-29 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://highlandcountypress.com/index.php/news/indiana-based-united-fidelity-bank-assets-assumed-first-citizens-bank)
+[Read →](https://www.mpamag.com/us/mortgage-industry/market-updates/homeowner-sues-mr-cooper-over-two-ignored-loan-modifications/599472)
 
 ### ARVEST BANK GROUP
 **1 person dies in rollover crash in Independence on Friday** — 2026-11-28 — 🟡 Low — ⚪ Neutral
@@ -136,14 +97,13 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 
 ---
 
-<details><summary>Accounts with no material news this cycle (79)</summary>
+<details><summary>Accounts with no material news this cycle (83)</summary>
 
 - REGIONS FINANCIAL CORPORATION
 - REPUBLIC FINANCE
 - Simmons First National Bank Corporation
 - Advisor360
 - defi Auto, LLC
-- Global Payments
 - RAPID ADVANCE LLC
 - Sagent M&C, LLC
 - Versana LLC
@@ -156,6 +116,7 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - BAYVIEW FINANCIAL
 - Eastdil Secured, L.L.C.
 - FNB CORPORATION
+- South State Bank
 - State Employees Credit Union
 - SYNOVUS FINANCIAL CORP
 - Alight
@@ -163,11 +124,12 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - OneMain Financial
 - Rock Holding Inc.
 - Select Portfolio Servicing, Inc.
+- Experian
 - NELNET
 - Caliber Funding LLC
 - FHLB OF DALLAS
 - FROST NATIONAL BANK
-- NATIONSTAR MORTGAGE
+- HILLTOP HOLDINGS
 - Texas Capital Bank
 - WOODFOREST NATIONAL BANK
 - CARRINGTON MORTGAGE SERVICE
@@ -178,7 +140,6 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - UNITED MISSOURI BANCSHARES INC
 - WESTERN UNION
 - BCU
-- Guaranteed Rate Inc
 - MOUNTAIN AMERICA CREDIT UNION
 - Old National Bancorp
 - TRANS UNION CORPORATION
@@ -187,16 +148,16 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - Co-op Financial Services
 - EXETER FINANCE CORP
 - Movement Mortgage
+- COMERICA INC
 - FAIRWAY MORTGAGE ACCOUNT OFC
-- FREEDOM MORTGAGE CORPORATION
 - GREYSTONE SERVICING CORP
 - Navient
 - NORTHWEST SAVINGS BANK
 - Roundpoint Mortgage Servicing
 - AUTOBOOKS
 - Flagstar Bank
-- FREDDIE MAC
 - Synchrony Financial
+- WEBSTER BANK
 - Edfinancial Services
 - FIFTH THIRD BANCORP
 - FIRST HORIZON BANK
@@ -208,8 +169,12 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - HEALTHEQUITY INC
 - loanDepot
 - DUCK CREEK TECHNOLOGIES INC
+- Elevate Credit
 - FACTSET RESEARCH SYSTEMS
+- GREEN DOT CORPORATION
 - Jack Henry & Associates Inc.
+- FANNIE MAE
+- FIRST CITIZENS BANK & TRUST COMPANY
 - LENDINGTREE.COM
 - VYSTAR CREDIT UNION
 - CENLAR FSB INC
@@ -221,4 +186,4 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 </details>
 
 ---
-_Auto-generated on December 26, 2026._
+_Auto-generated on December 27, 2026._

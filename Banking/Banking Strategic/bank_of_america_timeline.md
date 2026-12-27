@@ -1,9 +1,10 @@
 # Bank of America — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 26, 2026.
+Rolling history of tracked news (last 90 days). Updated December 27, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-27 | A year of market shocks leaves Wall Street split on 2027 trades | 🟡 Low | ⚪ Neutral | [link](https://www.businesstimes.com.sg/international/year-market-shocks-leaves-wall-street-split-2027-trades) |
 | 2026-12-25 | 1 Analyst Says Cybersecurity Is an  AI Winner in Nearly Every Scenario . Here Are 2 Top Picks for 2027 . | 🟠 Medium | ⚪ Neutral | [link](https://www.fool.com/investing/2026/12/25/1-analyst-says-cybersecurity-is-an-ai-winner-in-nearly-every-scenario-here-are-2-top-picks-for-2027/) |
 | 2026-12-17 | Asian stocks rally as AI trades roar back , central banks loom | 🟠 Medium | ⚪ Neutral | [link](https://www.thestar.com.my/business/business-news/2026/12/17/asian-stocks-rally-as-ai-trades-roar-back-central-banks-loom) |
 | 2026-12-15 | Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ | 🟠 Medium | ⚪ Neutral | [link](https://www.kten.com/news/business/billionaire-warren-buffett-leaves-money-for-his-family-and-all-the-longtime-employees-at-his/article_5a1c754e-0155-5194-998e-1302e8b7a01b.html) |

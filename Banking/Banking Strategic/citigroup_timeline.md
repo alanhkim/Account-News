@@ -1,9 +1,10 @@
 # Citigroup — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 26, 2026.
+Rolling history of tracked news (last 90 days). Updated December 27, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-27 | Nvidia vs . Anthropic : A $10 , 000 Investment in This Stock Will Be Worth More by Year - End 2027 | 🟡 Low | ⚪ Neutral | [link](https://www.aol.com/articles/nvidia-vs-anthropic-10-000-110102000.html) |
 | 2026-12-21 | Gold vs . the Dollar : The Tug - of - War of the Century | 🟡 Low | ⚪ Neutral | [link](https://www.wealthdaily.com/gold-vs-the-dollar-the-tug-of-war-of-the-century/) |
 | 2026-12-17 | OpenAI faces resistance from banks in bid for additional credit , sources say | 🟠 Medium | ⚪ Neutral | [link](https://jamaica-gleaner.com/article/business/20261217/openai-faces-resistance-banks-bid-additional-credit-sources-say) |
 | 2026-12-10 | Yemen Iran - backed Houthi rebels strike a second skyscraper in the Saudi capital | 🟡 Low | ⚪ Neutral | [link](https://www.texarkanagazette.com/news/2026/dec/10/yemens-iran-backed-houthi-rebels-strike-a-second/) |

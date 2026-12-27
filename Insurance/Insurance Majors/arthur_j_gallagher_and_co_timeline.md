@@ -1,9 +1,10 @@
 # ARTHUR J GALLAGHER & CO — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 26, 2026.
+Rolling history of tracked news (last 90 days). Updated December 27, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-24 | 2026 : The year in five charts | 🟡 Low | ⚪ Neutral | [link](https://www.businessinsurance.com/2026-the-year-in-five-charts/) |
 | 2026-11-29 | Defensive stocks analysts like as the AI trade falters | 🟠 Medium | ⚪ Neutral | [link](https://www.cnbc.com/2026/11/29/ai-trade-defensive-stocks-analyst-picks.html) |
 | 2026-11-19 | Arthur J . Gallagher To Acquire AgriServ , Inc . | 🔴 High | ⚪ Neutral | [link](https://www.rttnews.com/3716459/arthur-j-gallagher-to-acquire-agriserv-inc.aspx) |
 | 2026-11-13 | Mizuho Issues Positive Forecast for Arthur J . Gallagher & Co . ( NYSE : AJG ) Stock Price | 🟡 Low | ⚪ Neutral | [link](https://www.themarketsdaily.com/2026/11/13/mizuho-issues-positive-forecast-for-arthur-j-gallagher-co-nyseajg-stock-price.html) |

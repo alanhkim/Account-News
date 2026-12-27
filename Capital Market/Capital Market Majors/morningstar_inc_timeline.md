@@ -1,9 +1,10 @@
 # MORNINGSTAR INC — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 26, 2026.
+Rolling history of tracked news (last 90 days). Updated December 27, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-27 | Prediction : A $25 , 000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 | 🟡 Low | ⚪ Neutral | [link](https://www.fool.com/investing/2026/12/27/a-25-000-investment-in-nvidia-made-now-will-be-worth-this-much-by-the-end-of-2027/) |
 | 2026-12-22 | Coinbase Global vs . Morningstar : Which Company Is Seeing the Better Revenue Trend ? | 🔴 High | ⚪ Neutral | [link](https://www.fool.com/coverage/charts/2026/12/22/coinbase-global-vs-morningstar-which-company-is-seeing-the-better-revenue-trend/?source=iedfolrf0000001) |
 | 2026-12-19 | New DOL Fiduciary Rule Creates Safe Harbor for Advisors | 🟡 Low | ⚪ Neutral | [link](https://www.wealthmanagement.com/rpa-news/dol-rule-gives-advisors-a-new-safe-harbor-path) |
 | 2026-12-15 | Oracle next move could rattle more than its own stock | 🟡 Low | ⚪ Neutral | [link](https://www.aol.com/articles/oracles-next-move-could-rattle-000300000.html) |

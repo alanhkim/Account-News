@@ -1,8 +1,8 @@
 # Latest News — Capital Markets Strategic
 
-**Updated:** December 26, 2026  
+**Updated:** December 27, 2026  
 **Accounts tracked:** 16  
-**Accounts with news this cycle:** 2  
+**Accounts with news this cycle:** 3  
 
 ---
 
@@ -10,39 +10,47 @@
 
 | | Account | Headline | Date | Impact | Sentiment | Triggers | Solution plays | Link |
 |---|---|---|---|---|---|---|---|---|
-| ![](https://www.google.com/s2/favicons?domain=www.fool.com&sz=32) | **CHARLES SCHWAB CORP** | My End - of - 2027 Price Estimate for Schwab Dividend ETF After Its Big 2026 Gain | 2026-12-25 | 🔴 High | ⚪ Neutral | Earnings | — | [link](https://www.fool.com/investing/2026/12/25/my-end-of-2027-price-estimate-for-schwab-s-dividend-etf-after-its-big-2026-gain/) |
-| ![](https://www.google.com/s2/favicons?domain=www.express.co.uk&sz=32) | **NORTHERN TRUST CORPORATION** | Crisi as 16 medications hit with united kingdom shortages - full list \| united kingdom \| News | 2026-12-24 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.express.co.uk/news/uk/2276894/crisis-16-medications-shortages-list) |
+| ![](https://www.google.com/s2/favicons?domain=www.aol.com&sz=32) | **CHARLES SCHWAB CORP** | The 4 Best Value Stocks to Buy for 2027 and the Rest of the Decade | 2026-12-27 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.aol.com/articles/4-best-value-stocks-buy-103702000.html) |
+| ![](https://www.google.com/s2/favicons?domain=www.fool.com&sz=32) | **AMERICAN EXPRESS COMPANY** | 3 Top Stocks to Buy in 2027 and Hold for Decades | 2026-12-27 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.fool.com/investing/2026/12/27/3-top-stocks-to-buy-in-2027-and-hold-for-decades/) |
+| ![](https://www.google.com/s2/favicons?domain=bigcountry969.com&sz=32) | **BRIDGEWATER ASSOCIATES** | Fugitive Wanted In Massachusetts Bank Robbery Arrested In Maine | 2026-12-24 | 🟡 Low | ⚪ Neutral | — | — | [link](https://bigcountry969.com/ixp/494/p/massachusetts-fugitive-arrested-millinocket-maine-2026/) |
 
 ## Detail
 
 ### CHARLES SCHWAB CORP
-**My End - of - 2027 Price Estimate for Schwab Dividend ETF After Its Big 2026 Gain** — 2026-12-25 — 🔴 High — ⚪ Neutral
-
-
-
-_Trigger events:_ Earnings  
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.fool.com/investing/2026/12/25/my-end-of-2027-price-estimate-for-schwab-s-dividend-etf-after-its-big-2026-gain/)
-
-### NORTHERN TRUST CORPORATION
-**Crisi as 16 medications hit with united kingdom shortages - full list | united kingdom | News** — 2026-12-24 — 🟡 Low — ⚪ Neutral
+**The 4 Best Value Stocks to Buy for 2027 and the Rest of the Decade** — 2026-12-27 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.express.co.uk/news/uk/2276894/crisis-16-medications-shortages-list)
+[Read →](https://www.aol.com/articles/4-best-value-stocks-buy-103702000.html)
+
+### AMERICAN EXPRESS COMPANY
+**3 Top Stocks to Buy in 2027 and Hold for Decades** — 2026-12-27 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.fool.com/investing/2026/12/27/3-top-stocks-to-buy-in-2027-and-hold-for-decades/)
+
+### BRIDGEWATER ASSOCIATES
+**Fugitive Wanted In Massachusetts Bank Robbery Arrested In Maine** — 2026-12-24 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://bigcountry969.com/ixp/494/p/massachusetts-fugitive-arrested-millinocket-maine-2026/)
 
 ---
 
-<details><summary>Accounts with no material news this cycle (14)</summary>
+<details><summary>Accounts with no material news this cycle (13)</summary>
 
 - VISA U S A INC
 - Brookfield Asset Management
+- NORTHERN TRUST CORPORATION
 - PayPal, Inc.
-- AMERICAN EXPRESS COMPANY
-- BRIDGEWATER ASSOCIATES
 - Fidelity Investments
 - GOLDMAN SACHS & COMPANY
 - Blackstone Inc.
@@ -56,4 +64,4 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 </details>
 
 ---
-_Auto-generated on December 26, 2026._
+_Auto-generated on December 27, 2026._

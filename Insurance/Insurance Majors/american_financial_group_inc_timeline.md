@@ -1,9 +1,10 @@
 # AMERICAN FINANCIAL GROUP INC — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 26, 2026.
+Rolling history of tracked news (last 90 days). Updated December 27, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-25 | Eisenkot first Trump visit revealed growing pains and preparation - Israel & Jewish News | 🟡 Low | ⚪ Neutral | [link](https://www.jns.org/analysis/eisenkots-first-trump-visit-revealed-growing-pains-and-preparation) |
 | 2026-12-22 | Optus - M & F Merger Creates Largest African American - Owned Financial Institution | 🔴 High | ⚪ Neutral | [link](https://econotimes.com/Optus-M-F-Merger-Creates-Largest-African-American-Owned-Financial-Institution-1788630) |
 | 2026-12-15 | Americans enter 2027 with more optimism than recent years , poll finds | 🟡 Low | ⚪ Neutral | [link](https://www.fox7austin.com/news/americans-enter-2027-more-optimism-than-recent-years-poll-finds) |
 | 2026-12-10 | Suze Orman Explains 5 Ways To Get Your Money Back on Track | 🟡 Low | ⚪ Neutral | [link](https://www.aol.com/articles/suze-orman-explains-5-ways-150010000.html) |

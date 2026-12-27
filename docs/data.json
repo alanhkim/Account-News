@@ -1,17 +1,34 @@
 {
-  "generated": "2026-12-26",
-  "generated_human": "December 26, 2026",
+  "generated": "2026-12-27",
+  "generated_human": "December 27, 2026",
   "counts": {
     "accounts_total": 284,
-    "with_news": 1,
+    "with_news": 2,
     "high": 0
   },
   "verticals": [
     {
       "top": "Banking",
       "sub": "Banking Majors",
-      "count": 0,
-      "items": []
+      "count": 1,
+      "items": [
+        {
+          "account": "Global Payments",
+          "title": "Asia Pacific Emerging as a Home for AI - powered Entrepreneurship , with Eight Markets in the Global Top 30 : Visa Report",
+          "url": "http://www.asiabulletin.com/news/279506523/asia-pacific-emerging-as-a-home-for-ai-powered-entrepreneurship-with-eight-markets-in-the-global-top-30-visa-report",
+          "date": "2026-12-16",
+          "level": "Medium",
+          "summary": "",
+          "impact": "Potential Azure AI opportunity — align outreach to this signal.",
+          "plays": [
+            "Azure AI"
+          ],
+          "triggers": [],
+          "sentiment": "Neutral",
+          "image": "",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.asiabulletin.com&sz=32"
+        }
+      ]
     },
     {
       "top": "Banking",
@@ -25,21 +42,20 @@
       "count": 1,
       "items": [
         {
-          "account": "Dun & Bradstreet Corporation",
-          "title": "CRC Credit Bureau Gets 2 ISO Certifications On Data Security , Business Continuity",
-          "url": "https://leadership.ng/crc-credit-bureau-gets-2-iso-certifications-on-data-security-business-continuity/",
-          "date": "2026-12-25",
+          "account": "JANUS HENDERSON GROUP",
+          "title": "Gas Demand After 2027 Depends on Whether Will AI Pay for Itself",
+          "url": "https://oilprice.com/Energy/Natural-Gas/Gas-Demand-After-2027-Depends-on-Whether-Will-AI-Pay-for-Itself.html",
+          "date": "2026-12-24",
           "level": "Medium",
           "summary": "",
-          "impact": "Potential Fabric, Security opportunity — align outreach to this signal.",
+          "impact": "Potential Azure AI opportunity — align outreach to this signal.",
           "plays": [
-            "Fabric",
-            "Security"
+            "Azure AI"
           ],
           "triggers": [],
           "sentiment": "Neutral",
-          "image": "https://leadership.ng/wp-content/uploads/2022/05/LeadershipHeader.png",
-          "favicon": "https://www.google.com/s2/favicons?domain=leadership.ng&sz=32"
+          "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-24_onmc1ov4sw.jpg",
+          "favicon": "https://www.google.com/s2/favicons?domain=oilprice.com&sz=32"
         }
       ]
     },
