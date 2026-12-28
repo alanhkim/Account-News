@@ -1,9 +1,10 @@
 # AMERICAN EXPRESS COMPANY — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 27, 2026.
+Rolling history of tracked news (last 90 days). Updated December 28, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-28 | As AI Raises Cyber Risks for Financial Firms , What Does It Mean for Consumers ? | 🔴 High | 🟢 Positive | [link](https://www.insurancejournal.com/news/national/2026/12/28/897150.htm) |
 | 2026-12-27 | 3 Top Stocks to Buy in 2027 and Hold for Decades | 🟡 Low | ⚪ Neutral | [link](https://www.fool.com/investing/2026/12/27/3-top-stocks-to-buy-in-2027-and-hold-for-decades/) |
 | 2026-12-24 | Amex CEO called Waffle House  monkey house , said  all Jews are cheap  and referred to Indian people as  dot head , race discrimination lawsuit alleges | 🟠 Medium | ⚪ Neutral | [link](https://www.dailymail.com/news/article-16392995/Amex-CEO-called-Waffle-House-monkey-house-said-Jews-cheap-referred-Indian-people-dot-heads-race-discrimination-lawsuit-alleges.html) |
 | 2026-12-22 | Truecaller and Times Prime Offer Cross - Membership Partnership to Add Value to Premium Subscriptions | 🟠 Medium | ⚪ Neutral | [link](http://www.mainemirror.com/news/279518753/truecaller-and-times-prime-offer-cross-membership-partnership-to-add-value-to-premium-subscriptions) |

@@ -1,9 +1,10 @@
 # Nationwide — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 27, 2026.
+Rolling history of tracked news (last 90 days). Updated December 28, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-28 | Crime keeps falling . Researchers are studying ways to keep it that way | 🟡 Low | ⚪ Neutral | [link](https://www.kwit.org/2026-12-28/crime-keeps-falling-researchers-are-studying-ways-to-keep-it-that-way) |
 | 2026-12-26 | One day in burning Britain : inside the wildfire crisis that took hold this summer | 🟡 Low | ⚪ Neutral | [link](https://www.theguardian.com/world/2026/dec/26/wildfires-britain-new-normal) |
 | 2026-12-25 | 13 arrested in Jerusalem as anti - government protests sweep Israel | 🟡 Low | ⚪ Neutral | [link](https://www.clevelandjewishnews.com/jns/13-arrested-in-jerusalem-as-anti-government-protests-sweep-israel/article_2c4c7e6e-9007-5892-b9e4-3a4b6e074d20.html) |
 | 2026-12-22 | J & K completes all 28 reforms under 2026 national reform agenda : Chief Secretary | 🟠 Medium | ⚪ Neutral | [link](https://scoopnews.in/j-k-completes-all-28-reforms-under-2026-national-reform-agenda-chief-secretary/) |

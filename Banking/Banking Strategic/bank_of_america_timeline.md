@@ -1,9 +1,10 @@
 # Bank of America — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 27, 2026.
+Rolling history of tracked news (last 90 days). Updated December 28, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-28 | PYMNTS \| 21 Million Consumers Asked AI Which Bill to Pay First | 🟠 Medium | ⚪ Neutral | [link](https://www.pymnts.com/report/study/pay-me-first-how-ai-picks-which-bills-win/) |
 | 2026-12-27 | A year of market shocks leaves Wall Street split on 2027 trades | 🟡 Low | ⚪ Neutral | [link](https://www.businesstimes.com.sg/international/year-market-shocks-leaves-wall-street-split-2027-trades) |
 | 2026-12-25 | 1 Analyst Says Cybersecurity Is an  AI Winner in Nearly Every Scenario . Here Are 2 Top Picks for 2027 . | 🟠 Medium | ⚪ Neutral | [link](https://www.fool.com/investing/2026/12/25/1-analyst-says-cybersecurity-is-an-ai-winner-in-nearly-every-scenario-here-are-2-top-picks-for-2027/) |
 | 2026-12-17 | Asian stocks rally as AI trades roar back , central banks loom | 🟠 Medium | ⚪ Neutral | [link](https://www.thestar.com.my/business/business-news/2026/12/17/asian-stocks-rally-as-ai-trades-roar-back-central-banks-loom) |

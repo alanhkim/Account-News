@@ -1,22 +1,60 @@
 {
-  "generated": "2026-12-27",
-  "generated_human": "December 27, 2026",
+  "generated": "2026-12-28",
+  "generated_human": "December 28, 2026",
   "counts": {
     "accounts_total": 284,
-    "with_news": 2,
-    "high": 0
+    "with_news": 7,
+    "high": 3
   },
   "verticals": [
     {
       "top": "Banking",
       "sub": "Banking Majors",
-      "count": 1,
+      "count": 3,
       "items": [
         {
           "account": "Global Payments",
-          "title": "Asia Pacific Emerging as a Home for AI - powered Entrepreneurship , with Eight Markets in the Global Top 30 : Visa Report",
-          "url": "http://www.asiabulletin.com/news/279506523/asia-pacific-emerging-as-a-home-for-ai-powered-entrepreneurship-with-eight-markets-in-the-global-top-30-visa-report",
-          "date": "2026-12-16",
+          "title": "Vodafone cyber attack : What to do if your personal data is stolen by hackers",
+          "url": "https://www.the-independent.com/tech/vodafone-cyber-attack-data-breach-email-b3108844.html",
+          "date": "2026-12-28",
+          "level": "High",
+          "summary": "",
+          "impact": "Potential Fabric, Security opportunity — align outreach to this signal.",
+          "plays": [
+            "Fabric",
+            "Security"
+          ],
+          "triggers": [
+            "Breach"
+          ],
+          "sentiment": "Negative",
+          "image": "https://static.the-independent.com/2026/05/05/08/9ff80eb5dbc7ec72c48df5f17103a7abY29udGVudHNlYXJjaGFwaSwxNzc4MDUwOTMy-2.22138961.jpg?&crop=1200:800",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.the-independent.com&sz=32"
+        },
+        {
+          "account": "HUNTINGTON BANCSHARES INC",
+          "title": "CIBC Bank united states Sued Over Customer Data Breach",
+          "url": "https://www.theepochtimes.com/us/cibc-bank-usa-sued-over-customer-data-breach-6141597",
+          "date": "2026-12-28",
+          "level": "High",
+          "summary": "",
+          "impact": "Potential Fabric, Security opportunity — align outreach to this signal.",
+          "plays": [
+            "Fabric",
+            "Security"
+          ],
+          "triggers": [
+            "Breach"
+          ],
+          "sentiment": "Neutral",
+          "image": "https://img.theepochtimes.com/assets/uploads/2024/09/24/id5729334-Unknown-8.jpg-1-1080x720.webp",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.theepochtimes.com&sz=32"
+        },
+        {
+          "account": "RAPID ADVANCE LLC",
+          "title": "Ro Khanna says US Congress must regulate , tax AI to protect jobs from America - China race",
+          "url": "https://ianslive.in/khanna-says-congress-must-regulate-and-tax-ai-to-protect-jobs-from-us-china-race--20261204074503",
+          "date": "2026-12-04",
           "level": "Medium",
           "summary": "",
           "impact": "Potential Azure AI opportunity — align outreach to this signal.",
@@ -25,24 +63,57 @@
           ],
           "triggers": [],
           "sentiment": "Neutral",
-          "image": "",
-          "favicon": "https://www.google.com/s2/favicons?domain=www.asiabulletin.com&sz=32"
+          "image": "https://d2lnbwhcsmj8tp.cloudfront.net/ianslive_watermark/KHANNA.png",
+          "favicon": "https://www.google.com/s2/favicons?domain=ianslive.in&sz=32"
         }
       ]
     },
     {
       "top": "Banking",
       "sub": "Banking Strategic",
-      "count": 0,
-      "items": []
+      "count": 1,
+      "items": [
+        {
+          "account": "Bank of America",
+          "title": "PYMNTS | 21 Million Consumers Asked AI Which Bill to Pay First",
+          "url": "https://www.pymnts.com/report/study/pay-me-first-how-ai-picks-which-bills-win/",
+          "date": "2026-12-28",
+          "level": "Medium",
+          "summary": "",
+          "impact": "Potential Azure AI opportunity — align outreach to this signal.",
+          "plays": [
+            "Azure AI"
+          ],
+          "triggers": [],
+          "sentiment": "Neutral",
+          "image": "https://www.pymnts.com/wp-content/uploads/2026/12/Pay-Me-First-How-AI-Picks-Which-Bills-Win-hero.jpg",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.pymnts.com&sz=32"
+        }
+      ]
     },
     {
       "top": "Capital Market",
       "sub": "Capital Market Majors",
-      "count": 1,
+      "count": 2,
       "items": [
         {
-          "account": "JANUS HENDERSON GROUP",
+          "account": "FINRA",
+          "title": "Few people trust AI with their money . Finance apps are pushing it anyway",
+          "url": "https://fortune.com/2026/12/28/ai-personal-finance-trust-finra-survey-who-pays/",
+          "date": "2026-12-28",
+          "level": "Medium",
+          "summary": "",
+          "impact": "Potential Azure AI opportunity — align outreach to this signal.",
+          "plays": [
+            "Azure AI"
+          ],
+          "triggers": [],
+          "sentiment": "Neutral",
+          "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2008247444.jpg",
+          "favicon": "https://www.google.com/s2/favicons?domain=fortune.com&sz=32"
+        },
+        {
+          "account": "LPL Financial",
           "title": "Gas Demand After 2027 Depends on Whether Will AI Pay for Itself",
           "url": "https://oilprice.com/Energy/Natural-Gas/Gas-Demand-After-2027-Depends-on-Whether-Will-AI-Pay-for-Itself.html",
           "date": "2026-12-24",
@@ -62,8 +133,28 @@
     {
       "top": "Capital Market",
       "sub": "Capital Markets Strategic",
-      "count": 0,
-      "items": []
+      "count": 1,
+      "items": [
+        {
+          "account": "AMERICAN EXPRESS COMPANY",
+          "title": "As AI Raises Cyber Risks for Financial Firms , What Does It Mean for Consumers ?",
+          "url": "https://www.insurancejournal.com/news/national/2026/12/28/897150.htm",
+          "date": "2026-12-28",
+          "level": "High",
+          "summary": "",
+          "impact": "Potential Azure AI, Security opportunity — align outreach to this signal.",
+          "plays": [
+            "Azure AI",
+            "Security"
+          ],
+          "triggers": [
+            "M&A"
+          ],
+          "sentiment": "Positive",
+          "image": "https://www.insurancejournal.com/app/uploads/2014/01/Consumer-Protection-580x556.jpg",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.insurancejournal.com&sz=32"
+        }
+      ]
     },
     {
       "top": "Insurance",

@@ -1,9 +1,10 @@
 # Experian — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 27, 2026.
+Rolling history of tracked news (last 90 days). Updated December 28, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-27 | UK credit card holders given Monday January 4 alert | 🟡 Low | ⚪ Neutral | [link](https://www.coventrytelegraph.net/news/uk-world-news/uk-credit-card-holders-given-35108124) |
 | 2026-12-24 | Home shoppers have options with sharply higher mortgage rates | 🟡 Low | ⚪ Neutral | [link](https://www.canoncitydailyrecord.com/2026/12/24/navigating-higher-mortgage-rates/) |
 | 2026-12-17 | From Premier Inn to Sainsbury - how to protect your cash in AI cyberattack surge \ | Personal Finance \ | Finance | 🔴 High | ⚪ Neutral | [link](https://www.express.co.uk/finance/personalfinance/2274655/premier-inn-sainsburys-cyberattack-protection) |
 | 2026-12-15 | Why Credit File Errors Are a Business Problem : Australian Credit Solutions on Disputes , Lenders and the Law | 🟡 Low | ⚪ Neutral | [link](https://marketbusinessnews.com/why-credit-file-errors-are-a-business-problem/458410/) |

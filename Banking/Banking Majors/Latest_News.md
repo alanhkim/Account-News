@@ -1,8 +1,8 @@
 # Latest News — Banking Majors
 
-**Updated:** December 27, 2026  
+**Updated:** December 28, 2026  
 **Accounts tracked:** 91  
-**Accounts with news this cycle:** 8  
+**Accounts with news this cycle:** 11  
 
 ---
 
@@ -10,101 +10,133 @@
 
 | | Account | Headline | Date | Impact | Sentiment | Triggers | Solution plays | Link |
 |---|---|---|---|---|---|---|---|---|
-| ![](https://www.google.com/s2/favicons?domain=thesun.ng&sz=32) | **HUNTINGTON BANCSHARES INC** | Digital war : Banks worldwide under siege as hackers go berserk | 2026-12-27 | 🔴 High | ⚪ Neutral | Breach | — | [link](https://thesun.ng/digital-war-banks-worldwide-under-siege-as-hackers-go-berserk/) |
-| ![](https://www.google.com/s2/favicons?domain=www.asiabulletin.com&sz=32) | **Global Payments** | Asia Pacific Emerging as a Home for AI - powered Entrepreneurship , with Eight Markets in the Global Top 30 : Visa Report | 2026-12-16 | 🟠 Medium | ⚪ Neutral | — | Azure AI | [link](http://www.asiabulletin.com/news/279506523/asia-pacific-emerging-as-a-home-for-ai-powered-entrepreneurship-with-eight-markets-in-the-global-top-30-visa-report) |
-| ![](https://www.google.com/s2/favicons?domain=www.bostonherald.com&sz=32) | **FREDDIE MAC** | Lowenthal : The bipartisan way out of housing crisi | 2026-12-27 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.bostonherald.com/2026/12/27/lowenthal-the-bipartisan-way-out-of-housing-crisi/) |
-| ![](https://www.google.com/s2/favicons?domain=www.altoonamirror.com&sz=32) | **Guaranteed Rate Inc** | Bedford County approves 2027 budget - Altoona Mirror | 2026-12-24 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.altoonamirror.com/news/local-news/2026/12/bedford-commissioners-2027budget-taxincrease-3percent-approves/) |
-| ![](https://www.google.com/s2/favicons?domain=abc17news.com&sz=32) | **CITIZENS FINANCIAL GROUP** | Romania faces  full spectrum  of Russian hybrid warfare as drone attacks intensify | 2026-12-21 | 🟡 Low | 🔴 Negative | — | — | [link](https://abc17news.com/news/national-world/cnn-world/2026/12/21/romania-faces-full-spectrum-of-russian-hybrid-warfare-as-drone-attacks-intensify/) |
-| ![](https://www.google.com/s2/favicons?domain=www.eyeonannapolis.net&sz=32) | **FREEDOM MORTGAGE CORPORATION** | Daily News Brief \| December 7 , 2026 | 2026-12-07 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.eyeonannapolis.net/2026/12/daily-news-brief-december-7-2026/) |
-| ![](https://www.google.com/s2/favicons?domain=www.mpamag.com&sz=32) | **NATIONSTAR MORTGAGE** | Homeowner sues Mr . Cooper over two ignored loan modifications | 2026-12-01 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.mpamag.com/us/mortgage-industry/market-updates/homeowner-sues-mr-cooper-over-two-ignored-loan-modifications/599472) |
-| ![](https://www.google.com/s2/favicons?domain=www.kmbc.com&sz=32) | **ARVEST BANK GROUP** | 1 person dies in rollover crash in Independence on Friday | 2026-11-28 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.kmbc.com/article/independence-deadly-crash-jeep-rollover-noland-road/74552241) |
+| ![](https://www.google.com/s2/favicons?domain=www.the-independent.com&sz=32) | **Global Payments** | Vodafone cyber attack : What to do if your personal data is stolen by hackers | 2026-12-28 | 🔴 High | 🔴 Negative | Breach | Fabric, Security | [link](https://www.the-independent.com/tech/vodafone-cyber-attack-data-breach-email-b3108844.html) |
+| ![](https://www.google.com/s2/favicons?domain=www.theepochtimes.com&sz=32) | **HUNTINGTON BANCSHARES INC** | CIBC Bank united states Sued Over Customer Data Breach | 2026-12-28 | 🔴 High | ⚪ Neutral | Breach | Fabric, Security | [link](https://www.theepochtimes.com/us/cibc-bank-usa-sued-over-customer-data-breach-6141597) |
+| ![](https://www.google.com/s2/favicons?domain=ianslive.in&sz=32) | **RAPID ADVANCE LLC** | Ro Khanna says US Congress must regulate , tax AI to protect jobs from America - China race | 2026-12-04 | 🟠 Medium | ⚪ Neutral | — | Azure AI | [link](https://ianslive.in/khanna-says-congress-must-regulate-and-tax-ai-to-protect-jobs-from-us-china-race--20261204074503) |
+| ![](https://www.google.com/s2/favicons?domain=el-balad.com&sz=32) | **WESTERN UNION** | Eaton Fire compensation deadline Dec . 31 : SCE paid nearly $800M | 2026-12-28 | 🟡 Low | ⚪ Neutral | — | — | [link](https://el-balad.com/17080288) |
+| ![](https://www.google.com/s2/favicons?domain=www.mlb.com&sz=32) | **COMERICA INC** | Tiger all - time best third basemen | 2026-12-28 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.mlb.com/tigers/news/tigers-all-time-best-third-basemen) |
+| ![](https://www.google.com/s2/favicons?domain=www.pottsmerc.com&sz=32) | **FREDDIE MAC** | Average US 30 - year mortgage rate inches up to 7 . 21 % this week | 2026-12-28 | 🟡 Low | 🟢 Positive | — | — | [link](https://www.pottsmerc.com/2026/12/24/average-30-year-mortgage-rate/) |
+| ![](https://www.google.com/s2/favicons?domain=www.riotimesonline.com&sz=32) | **loanDepot** | Marlins Prospect Pedro Montero , 19 , Dies | 2026-12-28 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.riotimesonline.com/marlins-prospect-pedro-montero-dies/) |
+| ![](https://www.google.com/s2/favicons?domain=www.coventrytelegraph.net&sz=32) | **Experian** | UK credit card holders given Monday January 4 alert | 2026-12-27 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.coventrytelegraph.net/news/uk-world-news/uk-credit-card-holders-given-35108124) |
+| ![](https://www.google.com/s2/favicons?domain=cedarnews.net&sz=32) | **FACTSET RESEARCH SYSTEMS** | BTCUSD : Bitcoin Hits $50 , 000 Just in Time for Christmas . But a $10 Billion Test Is Here | 2026-12-25 | 🟡 Low | ⚪ Neutral | — | — | [link](https://cedarnews.net/newstasks/1339409/btcusd-bitcoin-hits-50-000-just-time/) |
+| ![](https://www.google.com/s2/favicons?domain=hapakenya.com&sz=32) | **Elevate Credit** | CBK approves 7 new loan companies & registers 37 others , pushing regulated list to 325 | 2026-12-23 | 🟡 Low | ⚪ Neutral | — | — | [link](https://hapakenya.com/2026/12/23/cbk-approves-7-new-loan-companies-registers-37-others-pushing-regulated-list-to-325/) |
+| ![](https://www.google.com/s2/favicons?domain=huskerstoday.com&sz=32) | **PINNACLE BANK** | Braden Frager Repeats as Big Ten Player of the Week After a Record Week , and Nebraska Climbs to No . 20 in the AP Poll | 2026-12-22 | 🟡 Low | 🟢 Positive | — | — | [link](https://huskerstoday.com/braden-frager-repeats-big-ten-player-of-the-week-nebraska-no-20-ap-dec-22-2026/) |
 
 ## Detail
 
-### HUNTINGTON BANCSHARES INC
-**Digital war : Banks worldwide under siege as hackers go berserk** — 2026-12-27 — 🔴 High — ⚪ Neutral
+### Global Payments
+**Vodafone cyber attack : What to do if your personal data is stolen by hackers** — 2026-12-28 — 🔴 High — 🔴 Negative
 
 
 
 _Trigger events:_ Breach  
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+_Solution plays:_ Fabric, Security  
+_Microsoft angle:_ Potential Fabric, Security opportunity — align outreach to this signal.
 
-[Read →](https://thesun.ng/digital-war-banks-worldwide-under-siege-as-hackers-go-berserk/)
+[Read →](https://www.the-independent.com/tech/vodafone-cyber-attack-data-breach-email-b3108844.html)
 
-### Global Payments
-**Asia Pacific Emerging as a Home for AI - powered Entrepreneurship , with Eight Markets in the Global Top 30 : Visa Report** — 2026-12-16 — 🟠 Medium — ⚪ Neutral
+### HUNTINGTON BANCSHARES INC
+**CIBC Bank united states Sued Over Customer Data Breach** — 2026-12-28 — 🔴 High — ⚪ Neutral
+
+
+
+_Trigger events:_ Breach  
+_Solution plays:_ Fabric, Security  
+_Microsoft angle:_ Potential Fabric, Security opportunity — align outreach to this signal.
+
+[Read →](https://www.theepochtimes.com/us/cibc-bank-usa-sued-over-customer-data-breach-6141597)
+
+### RAPID ADVANCE LLC
+**Ro Khanna says US Congress must regulate , tax AI to protect jobs from America - China race** — 2026-12-04 — 🟠 Medium — ⚪ Neutral
 
 
 
 _Solution plays:_ Azure AI  
 _Microsoft angle:_ Potential Azure AI opportunity — align outreach to this signal.
 
-[Read →](http://www.asiabulletin.com/news/279506523/asia-pacific-emerging-as-a-home-for-ai-powered-entrepreneurship-with-eight-markets-in-the-global-top-30-visa-report)
+[Read →](https://ianslive.in/khanna-says-congress-must-regulate-and-tax-ai-to-protect-jobs-from-us-china-race--20261204074503)
+
+### WESTERN UNION
+**Eaton Fire compensation deadline Dec . 31 : SCE paid nearly $800M** — 2026-12-28 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://el-balad.com/17080288)
+
+### COMERICA INC
+**Tiger all - time best third basemen** — 2026-12-28 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.mlb.com/tigers/news/tigers-all-time-best-third-basemen)
 
 ### FREDDIE MAC
-**Lowenthal : The bipartisan way out of housing crisi** — 2026-12-27 — 🟡 Low — ⚪ Neutral
+**Average US 30 - year mortgage rate inches up to 7 . 21 % this week** — 2026-12-28 — 🟡 Low — 🟢 Positive
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.bostonherald.com/2026/12/27/lowenthal-the-bipartisan-way-out-of-housing-crisi/)
+[Read →](https://www.pottsmerc.com/2026/12/24/average-30-year-mortgage-rate/)
 
-### Guaranteed Rate Inc
-**Bedford County approves 2027 budget - Altoona Mirror** — 2026-12-24 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.altoonamirror.com/news/local-news/2026/12/bedford-commissioners-2027budget-taxincrease-3percent-approves/)
-
-### CITIZENS FINANCIAL GROUP
-**Romania faces  full spectrum  of Russian hybrid warfare as drone attacks intensify** — 2026-12-21 — 🟡 Low — 🔴 Negative
+### loanDepot
+**Marlins Prospect Pedro Montero , 19 , Dies** — 2026-12-28 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://abc17news.com/news/national-world/cnn-world/2026/12/21/romania-faces-full-spectrum-of-russian-hybrid-warfare-as-drone-attacks-intensify/)
+[Read →](https://www.riotimesonline.com/marlins-prospect-pedro-montero-dies/)
 
-### FREEDOM MORTGAGE CORPORATION
-**Daily News Brief | December 7 , 2026** — 2026-12-07 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.eyeonannapolis.net/2026/12/daily-news-brief-december-7-2026/)
-
-### NATIONSTAR MORTGAGE
-**Homeowner sues Mr . Cooper over two ignored loan modifications** — 2026-12-01 — 🟡 Low — ⚪ Neutral
+### Experian
+**UK credit card holders given Monday January 4 alert** — 2026-12-27 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.mpamag.com/us/mortgage-industry/market-updates/homeowner-sues-mr-cooper-over-two-ignored-loan-modifications/599472)
+[Read →](https://www.coventrytelegraph.net/news/uk-world-news/uk-credit-card-holders-given-35108124)
 
-### ARVEST BANK GROUP
-**1 person dies in rollover crash in Independence on Friday** — 2026-11-28 — 🟡 Low — ⚪ Neutral
+### FACTSET RESEARCH SYSTEMS
+**BTCUSD : Bitcoin Hits $50 , 000 Just in Time for Christmas . But a $10 Billion Test Is Here** — 2026-12-25 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.kmbc.com/article/independence-deadly-crash-jeep-rollover-noland-road/74552241)
+[Read →](https://cedarnews.net/newstasks/1339409/btcusd-bitcoin-hits-50-000-just-time/)
+
+### Elevate Credit
+**CBK approves 7 new loan companies & registers 37 others , pushing regulated list to 325** — 2026-12-23 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://hapakenya.com/2026/12/23/cbk-approves-7-new-loan-companies-registers-37-others-pushing-regulated-list-to-325/)
+
+### PINNACLE BANK
+**Braden Frager Repeats as Big Ten Player of the Week After a Record Week , and Nebraska Climbs to No . 20 in the AP Poll** — 2026-12-22 — 🟡 Low — 🟢 Positive
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://huskerstoday.com/braden-frager-repeats-big-ten-player-of-the-week-nebraska-no-20-ap-dec-22-2026/)
 
 ---
 
-<details><summary>Accounts with no material news this cycle (83)</summary>
+<details><summary>Accounts with no material news this cycle (80)</summary>
 
 - REGIONS FINANCIAL CORPORATION
 - REPUBLIC FINANCE
 - Simmons First National Bank Corporation
 - Advisor360
 - defi Auto, LLC
-- RAPID ADVANCE LLC
 - Sagent M&C, LLC
 - Versana LLC
 - APPLIED SYSTEMS INC
@@ -124,32 +156,32 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - OneMain Financial
 - Rock Holding Inc.
 - Select Portfolio Servicing, Inc.
-- Experian
 - NELNET
 - Caliber Funding LLC
 - FHLB OF DALLAS
 - FROST NATIONAL BANK
 - HILLTOP HOLDINGS
+- NATIONSTAR MORTGAGE
 - Texas Capital Bank
 - WOODFOREST NATIONAL BANK
 - CARRINGTON MORTGAGE SERVICE
 - EAST WEST BANCORP INC
 - Midland Credit Management
 - MORTGAGE RESEARCH CENTER
-- PINNACLE BANK
 - UNITED MISSOURI BANCSHARES INC
-- WESTERN UNION
 - BCU
+- Guaranteed Rate Inc
 - MOUNTAIN AMERICA CREDIT UNION
 - Old National Bancorp
 - TRANS UNION CORPORATION
 - Wintrust Financial Corporation
 - ZIONS BANK CORPORATION
+- ARVEST BANK GROUP
 - Co-op Financial Services
 - EXETER FINANCE CORP
 - Movement Mortgage
-- COMERICA INC
 - FAIRWAY MORTGAGE ACCOUNT OFC
+- FREEDOM MORTGAGE CORPORATION
 - GREYSTONE SERVICING CORP
 - Navient
 - NORTHWEST SAVINGS BANK
@@ -167,10 +199,7 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - CU DIRECT LENDING (CUDL Technology Center)
 - FIRST TECHNOLOGY CREDIT UNION
 - HEALTHEQUITY INC
-- loanDepot
 - DUCK CREEK TECHNOLOGIES INC
-- Elevate Credit
-- FACTSET RESEARCH SYSTEMS
 - GREEN DOT CORPORATION
 - Jack Henry & Associates Inc.
 - FANNIE MAE
@@ -178,6 +207,7 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - LENDINGTREE.COM
 - VYSTAR CREDIT UNION
 - CENLAR FSB INC
+- CITIZENS FINANCIAL GROUP
 - COMENITY SERVICES LLC
 - M & T BANK
 - United Wholesale Mortgage
@@ -186,4 +216,4 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 </details>
 
 ---
-_Auto-generated on December 27, 2026._
+_Auto-generated on December 28, 2026._
