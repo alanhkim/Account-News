@@ -1,8 +1,8 @@
 # Latest News — Capital Market Majors
 
-**Updated:** December 28, 2026  
+**Updated:** December 29, 2026  
 **Accounts tracked:** 66  
-**Accounts with news this cycle:** 7  
+**Accounts with news this cycle:** 13  
 
 ---
 
@@ -10,64 +10,104 @@
 
 | | Account | Headline | Date | Impact | Sentiment | Triggers | Solution plays | Link |
 |---|---|---|---|---|---|---|---|---|
-| ![](https://www.google.com/s2/favicons?domain=infotechlead.com&sz=32) | **T ROWE PRICE ASSOCIATES** | VC funding deals : ClickHouse , NetBox Labs , Constl | 2026-12-15 | 🔴 High | ⚪ Neutral | M&A | — | [link](https://infotechlead.com/tech/vc-funding-deals-clickhouse-netbox-labs-constl-100274) |
-| ![](https://www.google.com/s2/favicons?domain=www.aol.com&sz=32) | **FISHER INVESTMENTS** | 3 Food Stocks for 2027 : One Raises Its Dividend , One Holds Steady and One Suspends It | 2026-12-14 | 🔴 High | 🟢 Positive | Earnings, M&A | — | [link](https://www.aol.com/articles/3-food-stocks-2027-one-164743000.html) |
-| ![](https://www.google.com/s2/favicons?domain=fortune.com&sz=32) | **FINRA** | Few people trust AI with their money . Finance apps are pushing it anyway | 2026-12-28 | 🟠 Medium | ⚪ Neutral | — | Azure AI | [link](https://fortune.com/2026/12/28/ai-personal-finance-trust-finra-survey-who-pays/) |
-| ![](https://www.google.com/s2/favicons?domain=oilprice.com&sz=32) | **LPL Financial** | Gas Demand After 2027 Depends on Whether Will AI Pay for Itself | 2026-12-24 | 🟠 Medium | ⚪ Neutral | — | Azure AI | [link](https://oilprice.com/Energy/Natural-Gas/Gas-Demand-After-2027-Depends-on-Whether-Will-AI-Pay-for-Itself.html) |
-| ![](https://www.google.com/s2/favicons?domain=247wallst.com&sz=32) | **INVESCO** | Youre 66 With $250 , 000 in Cash and No Day Ever Feels Like the Right One to Buy . These 3 ETFs Are How You Get In Anyway | 2026-12-28 | 🟡 Low | ⚪ Neutral | — | — | [link](https://247wallst.com/investing/etf/2026/12/28/youre-66-with-250000-in-cash-and-no-day-ever-feels-like-the-right-one-to-buy-these-3-etfs-are-how-you-get-in-anyway/) |
-| ![](https://www.google.com/s2/favicons?domain=www.fool.com&sz=32) | **Berkshire Hathaway Energy** | Berkshire Hathaway Is Closing Out the Year Near an All - Time High . Here What Could Power the Stock in 2027 . | 2026-12-28 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.fool.com/investing/2026/12/28/berkshire-hathaway-is-closing-out-the-year-near-an-all-time-high-here-s-what-could-power-the-stock-in-2027/) |
-| ![](https://www.google.com/s2/favicons?domain=www.jdjournal.com&sz=32) | **BAIN CAPITAL LLC** | Charlesbank Hires David Hutchins From Ropes & Gray as GC | 2026-12-24 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.jdjournal.com/2026/12/24/david-hutchins-charlesbank-general-counsel/) |
+| ![](https://www.google.com/s2/favicons?domain=www.insidermonkey.com&sz=32) | **D E SHAW & CO INC** | The 10 Worst Hedge Fund Bets of 2026 - Insider Monkey | 2026-12-29 | 🔴 High | ⚪ Neutral | M&A | — | [link](https://www.insidermonkey.com/news/the-10-worst-hedge-fund-bets-of-2026-1881194/) |
+| ![](https://www.google.com/s2/favicons?domain=www.hellenicshippingnews.com&sz=32) | **First Advantage Corporation** | How to tax the AI economy \| Hellenic Shipping News Worldwide | 2026-12-29 | 🟠 Medium | ⚪ Neutral | — | Azure AI | [link](https://www.hellenicshippingnews.com/how-to-tax-the-ai-economy/) |
+| ![](https://www.google.com/s2/favicons?domain=nypost.com&sz=32) | **NEUBERGER BERMAN** | LA sheriff releases new photos of West Hollywood pipe attack suspect | 2026-12-29 | 🟡 Low | 🔴 Negative | — | — | [link](https://nypost.com/2026/12/28/us-news/la-sheriff-releases-new-photos-of-west-hollywood-pipe-attack-suspect/) |
+| ![](https://www.google.com/s2/favicons?domain=www.morningstar.com&sz=32) | **MORNINGSTAR INC** | Healthcare Stocks Had a Great Year . Can They Keep Climbing in 2027 ? | 2026-12-29 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.morningstar.com/markets/healthcare-stocks-had-great-year-can-they-keep-climbing-2027) |
+| ![](https://www.google.com/s2/favicons?domain=www.investors.com:443&sz=32) | **BERKSHIRE HATHAWAY INC** | S & P 500 Stocks : 10 That Analysts Dislike Most For 2027 \| Investor Business Daily | 2026-12-29 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.investors.com:443/news/sp500-stocks-top-ten-analysts-dislike/) |
+| ![](https://www.google.com/s2/favicons?domain=www.interviewmagazine.com&sz=32) | **Kroll, LLC** | Photographer Dave Naz Unlikely Career in Erotica | 2026-12-29 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.interviewmagazine.com/culture/dave-naz-richard-kern-sasha-grey) |
+| ![](https://www.google.com/s2/favicons?domain=www.moneycontrol.com&sz=32) | **The Capital Group Companies, Inc.** | India options trading rebounds 86 % after CAS disruption , says Motilal Oswal ; brokerage bullish on NSE , BSE , Angel One | 2026-12-29 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.moneycontrol.com/news/business/markets/india-s-options-trading-rebounds-86-after-cas-disruption-says-motilal-oswal-brokerage-bullish-on-nse-bse-angel-one-14113068.html) |
+| ![](https://www.google.com/s2/favicons?domain=www.nova.ie&sz=32) | **LOUIS DREYFUS CORP** | Sunderland FA Cup Winning Captain Bobby Kerr Dies Aged 79 | 2026-12-29 | 🟡 Low | 🟢 Positive | — | — | [link](https://www.nova.ie/sunderland-fa-cup-winning-captain-bobby-kerr-dies-aged-79/) |
+| ![](https://www.google.com/s2/favicons?domain=www.bankingnews.gr&sz=32) | **Chicago mercantile Exchange** | Wall Street tremor : Anonymous trader bets $700 million on US bond yield crash ahead of Fed meeting | 2026-12-28 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.bankingnews.gr/diethni/articles/919575/wall-street-tremor-anonymous-trader-bets-700-million-on-us-bond-yield-crash-ahead-of-fed-meeting) |
+| ![](https://www.google.com/s2/favicons?domain=www.fool.com&sz=32) | **Berkshire Hathaway Energy** | Berkshire Hathaway Is Closing Out the Year Near an All - Time High . Here What Could Power the Stock in 2027 . | 2026-12-28 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.fool.com/investing/2026/12/28/berkshire-hathaway-is-closing-out-the-year-near-an-all-time-high-here-s-what-could-power-the-stock-in-2027/?source=iedfolrf0000001) |
+| ![](https://www.google.com/s2/favicons?domain=www.insidermonkey.com&sz=32) | **CITADEL INVESTMENT GROUP** | 10 Best Alcohol Stocks to Buy for 2027 - Insider Monkey | 2026-12-02 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.insidermonkey.com/news/10-best-alcohol-stocks-to-buy-for-2027-1872890/) |
+| ![](https://www.google.com/s2/favicons?domain=www.slashgear.com&sz=32) | **PLATINUM EQUITY LLC** | Who Makes Lombardini Diesel Engines And Where Are They Manufactured ? | 2026-11-30 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.slashgear.com/2325822/who-makes-lombardini-diesel-engines-where-manufactured/) |
+| ![](https://www.google.com/s2/favicons?domain=www.yourdemocracy.net.au&sz=32) | **LAZARD FRERES AND COMPANY** | dont we believe in  rome  coincidences during a game of roulette ?.... | 2026-11-30 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.yourdemocracy.net.au/drupal/node/62040) |
 
 ## Detail
 
-### T ROWE PRICE ASSOCIATES
-**VC funding deals : ClickHouse , NetBox Labs , Constl** — 2026-12-15 — 🔴 High — ⚪ Neutral
+### D E SHAW & CO INC
+**The 10 Worst Hedge Fund Bets of 2026 - Insider Monkey** — 2026-12-29 — 🔴 High — ⚪ Neutral
 
 
 
 _Trigger events:_ M&A  
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://infotechlead.com/tech/vc-funding-deals-clickhouse-netbox-labs-constl-100274)
+[Read →](https://www.insidermonkey.com/news/the-10-worst-hedge-fund-bets-of-2026-1881194/)
 
-### FISHER INVESTMENTS
-**3 Food Stocks for 2027 : One Raises Its Dividend , One Holds Steady and One Suspends It** — 2026-12-14 — 🔴 High — 🟢 Positive
-
-
-
-_Trigger events:_ Earnings, M&A  
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.aol.com/articles/3-food-stocks-2027-one-164743000.html)
-
-### FINRA
-**Few people trust AI with their money . Finance apps are pushing it anyway** — 2026-12-28 — 🟠 Medium — ⚪ Neutral
+### First Advantage Corporation
+**How to tax the AI economy | Hellenic Shipping News Worldwide** — 2026-12-29 — 🟠 Medium — ⚪ Neutral
 
 
 
 _Solution plays:_ Azure AI  
 _Microsoft angle:_ Potential Azure AI opportunity — align outreach to this signal.
 
-[Read →](https://fortune.com/2026/12/28/ai-personal-finance-trust-finra-survey-who-pays/)
+[Read →](https://www.hellenicshippingnews.com/how-to-tax-the-ai-economy/)
 
-### LPL Financial
-**Gas Demand After 2027 Depends on Whether Will AI Pay for Itself** — 2026-12-24 — 🟠 Medium — ⚪ Neutral
-
-
-
-_Solution plays:_ Azure AI  
-_Microsoft angle:_ Potential Azure AI opportunity — align outreach to this signal.
-
-[Read →](https://oilprice.com/Energy/Natural-Gas/Gas-Demand-After-2027-Depends-on-Whether-Will-AI-Pay-for-Itself.html)
-
-### INVESCO
-**Youre 66 With $250 , 000 in Cash and No Day Ever Feels Like the Right One to Buy . These 3 ETFs Are How You Get In Anyway** — 2026-12-28 — 🟡 Low — ⚪ Neutral
+### NEUBERGER BERMAN
+**LA sheriff releases new photos of West Hollywood pipe attack suspect** — 2026-12-29 — 🟡 Low — 🔴 Negative
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://247wallst.com/investing/etf/2026/12/28/youre-66-with-250000-in-cash-and-no-day-ever-feels-like-the-right-one-to-buy-these-3-etfs-are-how-you-get-in-anyway/)
+[Read →](https://nypost.com/2026/12/28/us-news/la-sheriff-releases-new-photos-of-west-hollywood-pipe-attack-suspect/)
+
+### MORNINGSTAR INC
+**Healthcare Stocks Had a Great Year . Can They Keep Climbing in 2027 ?** — 2026-12-29 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.morningstar.com/markets/healthcare-stocks-had-great-year-can-they-keep-climbing-2027)
+
+### BERKSHIRE HATHAWAY INC
+**S & P 500 Stocks : 10 That Analysts Dislike Most For 2027 | Investor Business Daily** — 2026-12-29 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.investors.com:443/news/sp500-stocks-top-ten-analysts-dislike/)
+
+### Kroll, LLC
+**Photographer Dave Naz Unlikely Career in Erotica** — 2026-12-29 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.interviewmagazine.com/culture/dave-naz-richard-kern-sasha-grey)
+
+### The Capital Group Companies, Inc.
+**India options trading rebounds 86 % after CAS disruption , says Motilal Oswal ; brokerage bullish on NSE , BSE , Angel One** — 2026-12-29 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.moneycontrol.com/news/business/markets/india-s-options-trading-rebounds-86-after-cas-disruption-says-motilal-oswal-brokerage-bullish-on-nse-bse-angel-one-14113068.html)
+
+### LOUIS DREYFUS CORP
+**Sunderland FA Cup Winning Captain Bobby Kerr Dies Aged 79** — 2026-12-29 — 🟡 Low — 🟢 Positive
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.nova.ie/sunderland-fa-cup-winning-captain-bobby-kerr-dies-aged-79/)
+
+### Chicago mercantile Exchange
+**Wall Street tremor : Anonymous trader bets $700 million on US bond yield crash ahead of Fed meeting** — 2026-12-28 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.bankingnews.gr/diethni/articles/919575/wall-street-tremor-anonymous-trader-bets-700-million-on-us-bond-yield-crash-ahead-of-fed-meeting)
 
 ### Berkshire Hathaway Energy
 **Berkshire Hathaway Is Closing Out the Year Near an All - Time High . Here What Could Power the Stock in 2027 .** — 2026-12-28 — 🟡 Low — ⚪ Neutral
@@ -76,45 +116,63 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.fool.com/investing/2026/12/28/berkshire-hathaway-is-closing-out-the-year-near-an-all-time-high-here-s-what-could-power-the-stock-in-2027/)
+[Read →](https://www.fool.com/investing/2026/12/28/berkshire-hathaway-is-closing-out-the-year-near-an-all-time-high-here-s-what-could-power-the-stock-in-2027/?source=iedfolrf0000001)
 
-### BAIN CAPITAL LLC
-**Charlesbank Hires David Hutchins From Ropes & Gray as GC** — 2026-12-24 — 🟡 Low — ⚪ Neutral
+### CITADEL INVESTMENT GROUP
+**10 Best Alcohol Stocks to Buy for 2027 - Insider Monkey** — 2026-12-02 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.jdjournal.com/2026/12/24/david-hutchins-charlesbank-general-counsel/)
+[Read →](https://www.insidermonkey.com/news/10-best-alcohol-stocks-to-buy-for-2027-1872890/)
+
+### PLATINUM EQUITY LLC
+**Who Makes Lombardini Diesel Engines And Where Are They Manufactured ?** — 2026-11-30 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.slashgear.com/2325822/who-makes-lombardini-diesel-engines-where-manufactured/)
+
+### LAZARD FRERES AND COMPANY
+**dont we believe in  rome  coincidences during a game of roulette ?....** — 2026-11-30 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.yourdemocracy.net.au/drupal/node/62040)
 
 ---
 
-<details><summary>Accounts with no material news this cycle (59)</summary>
+<details><summary>Accounts with no material news this cycle (53)</summary>
 
-- CITADEL INVESTMENT GROUP
 - EDWARD D JONES AND COMPANY
 - S A C CAPITAL ADVISORS LLC
 - TIAA CREF
 - Apollo Management
+- BAIN CAPITAL LLC
 - KOHLBERG KRAVIS ROBERTS & CO LLC
-- PLATINUM EQUITY LLC
 - Dun & Bradstreet Corporation
+- INVESCO
 - Raymond James and Associates Inc
 - Resurgent Capital Services
 - CITCO TECHNOLOGY MANAGEMENT INC
 - Federated Investors
 - Intercontinentalexchange
-- D E SHAW & CO INC
+- LPL Financial
 - gmo
 - Ion Trading
 - JEFFERIES & COMPANY INC
 - MSCI Inc
-- NEUBERGER BERMAN
 - Ascensus, Inc.
+- FINRA
 - SUSQUEHANNA PARTNERS G P
+- T ROWE PRICE ASSOCIATES
 - WELLINGTON MANAGEMENT COMPANY LLC
 - BGC PARTNERS,Trading Group, LLC
-- MORNINGSTAR INC
 - STIFEL NICHOLAS & CO INC
 - Toppan Merrill LLC
 - DEPOSITORY TRUST CLEARING CORPORATION
@@ -124,7 +182,6 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - TWO SIGMA INVESTMENTS
 - Balyasny Asset Management
 - BROWN BROTHERS HARRIMAN AND COMPANY
-- Chicago mercantile Exchange
 - Commonwealth Financial Network
 - HARBOURVEST PARTNERS LLC
 - JANUS HENDERSON GROUP
@@ -132,26 +189,21 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - CARLYLE
 - CERBERUS CAPITAL MANAGEMENT LP
 - TPG Capital
-- BERKSHIRE HATHAWAY INC
 - DAVIDSON KEMPNER
 - Guggenheim Partners
-- Kroll, LLC
 - MOODYS INVESTORS SERVICE
 - ROCKEFELLER AND COMPANY
-- First Advantage Corporation
+- FISHER INVESTMENTS
 - FRANKLIN ADMINISTRATIVE SERVICES
-- The Capital Group Companies, Inc.
 - Voya Services Company
 - AMERIPRISE FINANCIAL INC
 - PRINCIPAL FINANCIAL GROUP
 - ROBERT W. BAIRD & CO INC
 - WILLIAM BLAIR & COMPANY
-- LAZARD FRERES AND COMPANY
-- LOUIS DREYFUS CORP
 - SEI CORP
 - Stone X
 
 </details>
 
 ---
-_Auto-generated on December 28, 2026._
+_Auto-generated on December 29, 2026._

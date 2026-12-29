@@ -1,10 +1,11 @@
 # BROWN AND BROWN, Inc. — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 28, 2026.
+Rolling history of tracked news (last 90 days). Updated December 29, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
-| 2026-12-28 | Fulton clothing shop moves , rebrands as Scarlett Rose & Co . \| Jefferson City News Tribune | 🟡 Low | ⚪ Neutral | [link](https://www.newstribune.com/news/2026/dec/28/biz-beat-fulton-clothing-shop-moves-rebrands-as/) |
+| 2026-12-29 | Albury New Year Eve fireworks mark 25 years with extra show \| The Border Mail | 🟡 Low | ⚪ Neutral | [link](https://www.bordermail.com.au/story/9414894/alburys-new-years-eve-fireworks-mark-25-years-with-extra-show/) |
+| 2026-12-28 | Fulton clothing shop moves , rebrands as Scarlett Rose & Co . \ | Jefferson City News Tribune | 🟡 Low | ⚪ Neutral | [link](https://www.newstribune.com/news/2026/dec/28/biz-beat-fulton-clothing-shop-moves-rebrands-as/) |
 | 2026-12-25 | Butler church Christmas pageant sees 30 children participate this year – Butler Eagle | 🟡 Low | ⚪ Neutral | [link](https://www.butlereagle.com/20261225/butler-churchs-christmas-pageant-sees-30-children-participate-this-year/) |
 | 2026-12-22 | Best swimsuits for women : The brands were buying right now . | 🟡 Low | ⚪ Neutral | [link](https://www.mamamia.com.au/australian-swimwear-womens-recommendations/) |
 | 2026-12-16 | Man cleared in Brown shooting says university and 2 newspapers defamed him | 🟡 Low | ⚪ Neutral | [link](https://www.aol.com/articles/man-cleared-brown-shooting-says-232545000.html) |

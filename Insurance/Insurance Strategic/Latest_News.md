@@ -1,8 +1,8 @@
 # Latest News — Insurance Strategic
 
-**Updated:** December 28, 2026  
+**Updated:** December 29, 2026  
 **Accounts tracked:** 15  
-**Accounts with news this cycle:** 3  
+**Accounts with news this cycle:** 2  
 
 ---
 
@@ -10,47 +10,39 @@
 
 | | Account | Headline | Date | Impact | Sentiment | Triggers | Solution plays | Link |
 |---|---|---|---|---|---|---|---|---|
-| ![](https://www.google.com/s2/favicons?domain=www.kwit.org&sz=32) | **Nationwide** | Crime keeps falling . Researchers are studying ways to keep it that way | 2026-12-28 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.kwit.org/2026-12-28/crime-keeps-falling-researchers-are-studying-ways-to-keep-it-that-way) |
-| ![](https://www.google.com/s2/favicons?domain=www.fool.com&sz=32) | **GEICO** | Berkshire Hathaway Is Closing Out the Year Near an All - Time High . Here What Could Power the Stock in 2027 . | 2026-12-28 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.fool.com/investing/2026/12/28/berkshire-hathaway-is-closing-out-the-year-near-an-all-time-high-here-s-what-could-power-the-stock-in-2027/) |
-| ![](https://www.google.com/s2/favicons?domain=www.businessinsurance.com&sz=32) | **Willis Towers Watson** | 2026 : The year in five charts | 2026-12-24 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.businessinsurance.com/2026-the-year-in-five-charts/) |
+| ![](https://www.google.com/s2/favicons?domain=www.dailysabah.com&sz=32) | **Metlife** | As AI fuels cyber threats , how safe is your money in bank ? | 2026-12-29 | 🟠 Medium | ⚪ Neutral | — | Azure AI, Security | [link](https://www.dailysabah.com/business/economy/as-ai-fuels-cyber-threats-how-safe-is-your-money-in-bank) |
+| ![](https://www.google.com/s2/favicons?domain=chicago.suntimes.com&sz=32) | **Progressive Corporation** | Council members propose last - minute budget compromise on final day before government shutdown | 2026-12-29 | 🟡 Low | ⚪ Neutral | — | — | [link](https://chicago.suntimes.com/city-hall/2026/12/29/chicago-city-council-budget-mayor-brandon-johnson) |
 
 ## Detail
 
-### Nationwide
-**Crime keeps falling . Researchers are studying ways to keep it that way** — 2026-12-28 — 🟡 Low — ⚪ Neutral
+### Metlife
+**As AI fuels cyber threats , how safe is your money in bank ?** — 2026-12-29 — 🟠 Medium — ⚪ Neutral
+
+
+
+_Solution plays:_ Azure AI, Security  
+_Microsoft angle:_ Potential Azure AI, Security opportunity — align outreach to this signal.
+
+[Read →](https://www.dailysabah.com/business/economy/as-ai-fuels-cyber-threats-how-safe-is-your-money-in-bank)
+
+### Progressive Corporation
+**Council members propose last - minute budget compromise on final day before government shutdown** — 2026-12-29 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.kwit.org/2026-12-28/crime-keeps-falling-researchers-are-studying-ways-to-keep-it-that-way)
-
-### GEICO
-**Berkshire Hathaway Is Closing Out the Year Near an All - Time High . Here What Could Power the Stock in 2027 .** — 2026-12-28 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.fool.com/investing/2026/12/28/berkshire-hathaway-is-closing-out-the-year-near-an-all-time-high-here-s-what-could-power-the-stock-in-2027/)
-
-### Willis Towers Watson
-**2026 : The year in five charts** — 2026-12-24 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.businessinsurance.com/2026-the-year-in-five-charts/)
+[Read →](https://chicago.suntimes.com/city-hall/2026/12/29/chicago-city-council-budget-mayor-brandon-johnson)
 
 ---
 
-<details><summary>Accounts with no material news this cycle (12)</summary>
+<details><summary>Accounts with no material news this cycle (13)</summary>
 
+- Nationwide
+- GEICO
 - STATE FARM LIFE INSURANCE CO
 - NORTHWESTERN MUTUAL
 - Marsh McLennan
-- Metlife
 - American International Group Inc
 - ALLSTATE INSURANCE GROUP
 - FIRST AMERICAN FINANCIAL CORP
@@ -58,9 +50,9 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - Chubb
 - LIBERTY MUTUAL INSURANCE COMPANY
 - PRUDENTIAL INSURANCE CO OF AMERICA
-- Progressive Corporation
+- Willis Towers Watson
 
 </details>
 
 ---
-_Auto-generated on December 28, 2026._
+_Auto-generated on December 29, 2026._

@@ -1,145 +1,22 @@
 {
-  "generated": "2026-12-28",
-  "generated_human": "December 28, 2026",
+  "generated": "2026-12-29",
+  "generated_human": "December 29, 2026",
   "counts": {
     "accounts_total": 284,
-    "with_news": 7,
-    "high": 3
+    "with_news": 5,
+    "high": 1
   },
   "verticals": [
     {
       "top": "Banking",
       "sub": "Banking Majors",
-      "count": 3,
-      "items": [
-        {
-          "account": "Global Payments",
-          "title": "Vodafone cyber attack : What to do if your personal data is stolen by hackers",
-          "url": "https://www.the-independent.com/tech/vodafone-cyber-attack-data-breach-email-b3108844.html",
-          "date": "2026-12-28",
-          "level": "High",
-          "summary": "",
-          "impact": "Potential Fabric, Security opportunity — align outreach to this signal.",
-          "plays": [
-            "Fabric",
-            "Security"
-          ],
-          "triggers": [
-            "Breach"
-          ],
-          "sentiment": "Negative",
-          "image": "https://static.the-independent.com/2026/05/05/08/9ff80eb5dbc7ec72c48df5f17103a7abY29udGVudHNlYXJjaGFwaSwxNzc4MDUwOTMy-2.22138961.jpg?&crop=1200:800",
-          "favicon": "https://www.google.com/s2/favicons?domain=www.the-independent.com&sz=32"
-        },
-        {
-          "account": "HUNTINGTON BANCSHARES INC",
-          "title": "CIBC Bank united states Sued Over Customer Data Breach",
-          "url": "https://www.theepochtimes.com/us/cibc-bank-usa-sued-over-customer-data-breach-6141597",
-          "date": "2026-12-28",
-          "level": "High",
-          "summary": "",
-          "impact": "Potential Fabric, Security opportunity — align outreach to this signal.",
-          "plays": [
-            "Fabric",
-            "Security"
-          ],
-          "triggers": [
-            "Breach"
-          ],
-          "sentiment": "Neutral",
-          "image": "https://img.theepochtimes.com/assets/uploads/2024/09/24/id5729334-Unknown-8.jpg-1-1080x720.webp",
-          "favicon": "https://www.google.com/s2/favicons?domain=www.theepochtimes.com&sz=32"
-        },
-        {
-          "account": "RAPID ADVANCE LLC",
-          "title": "Ro Khanna says US Congress must regulate , tax AI to protect jobs from America - China race",
-          "url": "https://ianslive.in/khanna-says-congress-must-regulate-and-tax-ai-to-protect-jobs-from-us-china-race--20261204074503",
-          "date": "2026-12-04",
-          "level": "Medium",
-          "summary": "",
-          "impact": "Potential Azure AI opportunity — align outreach to this signal.",
-          "plays": [
-            "Azure AI"
-          ],
-          "triggers": [],
-          "sentiment": "Neutral",
-          "image": "https://d2lnbwhcsmj8tp.cloudfront.net/ianslive_watermark/KHANNA.png",
-          "favicon": "https://www.google.com/s2/favicons?domain=ianslive.in&sz=32"
-        }
-      ]
-    },
-    {
-      "top": "Banking",
-      "sub": "Banking Strategic",
-      "count": 1,
-      "items": [
-        {
-          "account": "Bank of America",
-          "title": "PYMNTS | 21 Million Consumers Asked AI Which Bill to Pay First",
-          "url": "https://www.pymnts.com/report/study/pay-me-first-how-ai-picks-which-bills-win/",
-          "date": "2026-12-28",
-          "level": "Medium",
-          "summary": "",
-          "impact": "Potential Azure AI opportunity — align outreach to this signal.",
-          "plays": [
-            "Azure AI"
-          ],
-          "triggers": [],
-          "sentiment": "Neutral",
-          "image": "https://www.pymnts.com/wp-content/uploads/2026/12/Pay-Me-First-How-AI-Picks-Which-Bills-Win-hero.jpg",
-          "favicon": "https://www.google.com/s2/favicons?domain=www.pymnts.com&sz=32"
-        }
-      ]
-    },
-    {
-      "top": "Capital Market",
-      "sub": "Capital Market Majors",
       "count": 2,
       "items": [
         {
-          "account": "FINRA",
-          "title": "Few people trust AI with their money . Finance apps are pushing it anyway",
-          "url": "https://fortune.com/2026/12/28/ai-personal-finance-trust-finra-survey-who-pays/",
-          "date": "2026-12-28",
-          "level": "Medium",
-          "summary": "",
-          "impact": "Potential Azure AI opportunity — align outreach to this signal.",
-          "plays": [
-            "Azure AI"
-          ],
-          "triggers": [],
-          "sentiment": "Neutral",
-          "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2008247444.jpg",
-          "favicon": "https://www.google.com/s2/favicons?domain=fortune.com&sz=32"
-        },
-        {
-          "account": "LPL Financial",
-          "title": "Gas Demand After 2027 Depends on Whether Will AI Pay for Itself",
-          "url": "https://oilprice.com/Energy/Natural-Gas/Gas-Demand-After-2027-Depends-on-Whether-Will-AI-Pay-for-Itself.html",
-          "date": "2026-12-24",
-          "level": "Medium",
-          "summary": "",
-          "impact": "Potential Azure AI opportunity — align outreach to this signal.",
-          "plays": [
-            "Azure AI"
-          ],
-          "triggers": [],
-          "sentiment": "Neutral",
-          "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-24_onmc1ov4sw.jpg",
-          "favicon": "https://www.google.com/s2/favicons?domain=oilprice.com&sz=32"
-        }
-      ]
-    },
-    {
-      "top": "Capital Market",
-      "sub": "Capital Markets Strategic",
-      "count": 1,
-      "items": [
-        {
-          "account": "AMERICAN EXPRESS COMPANY",
-          "title": "As AI Raises Cyber Risks for Financial Firms , What Does It Mean for Consumers ?",
-          "url": "https://www.insurancejournal.com/news/national/2026/12/28/897150.htm",
-          "date": "2026-12-28",
+          "account": "KeyCorp",
+          "title": "Global Banks Focusing Tech Resources on Cyber Defenses as AI Fuels Hacking Threats",
+          "url": "https://www.insurancejournal.com/news/international/2026/12/29/897224.htm",
+          "date": "2026-12-29",
           "level": "High",
           "summary": "",
           "impact": "Potential Azure AI, Security opportunity — align outreach to this signal.",
@@ -148,25 +25,112 @@
             "Security"
           ],
           "triggers": [
-            "M&A"
+            "Breach"
           ],
-          "sentiment": "Positive",
-          "image": "https://www.insurancejournal.com/app/uploads/2014/01/Consumer-Protection-580x556.jpg",
+          "sentiment": "Neutral",
+          "image": "https://www.insurancejournal.com/app/uploads/2026/03/bank-cyber-cyberattack-AIgen-AdobeStock-scaled.jpeg",
           "favicon": "https://www.google.com/s2/favicons?domain=www.insurancejournal.com&sz=32"
+        },
+        {
+          "account": "Datasite",
+          "title": "Best Virtual Data Rooms For Real Estate Transactions # Dubai",
+          "url": "https://www.dubaicityguide.com/site/news/news-details.asp?newsid=80256",
+          "date": "2026-12-27",
+          "level": "Medium",
+          "summary": "",
+          "impact": "Potential Azure AI, Fabric opportunity — align outreach to this signal.",
+          "plays": [
+            "Azure AI",
+            "Fabric"
+          ],
+          "triggers": [],
+          "sentiment": "Neutral",
+          "image": "",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.dubaicityguide.com&sz=32"
+        }
+      ]
+    },
+    {
+      "top": "Banking",
+      "sub": "Banking Strategic",
+      "count": 0,
+      "items": []
+    },
+    {
+      "top": "Capital Market",
+      "sub": "Capital Market Majors",
+      "count": 1,
+      "items": [
+        {
+          "account": "First Advantage Corporation",
+          "title": "How to tax the AI economy | Hellenic Shipping News Worldwide",
+          "url": "https://www.hellenicshippingnews.com/how-to-tax-the-ai-economy/",
+          "date": "2026-12-29",
+          "level": "Medium",
+          "summary": "",
+          "impact": "Potential Azure AI opportunity — align outreach to this signal.",
+          "plays": [
+            "Azure AI"
+          ],
+          "triggers": [],
+          "sentiment": "Neutral",
+          "image": "",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.hellenicshippingnews.com&sz=32"
+        }
+      ]
+    },
+    {
+      "top": "Capital Market",
+      "sub": "Capital Markets Strategic",
+      "count": 0,
+      "items": []
+    },
+    {
+      "top": "Insurance",
+      "sub": "Insurance Majors",
+      "count": 1,
+      "items": [
+        {
+          "account": "GENERAL REINSURANCE COMPANY",
+          "title": "Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ",
+          "url": "https://www.kten.com/news/business/billionaire-warren-buffett-leaves-money-for-his-family-and-all-the-longtime-employees-at-his/article_5a1c754e-0155-5194-998e-1302e8b7a01b.html",
+          "date": "2026-12-15",
+          "level": "Medium",
+          "summary": "",
+          "impact": "Potential Copilot opportunity — align outreach to this signal.",
+          "plays": [
+            "Copilot"
+          ],
+          "triggers": [],
+          "sentiment": "Neutral",
+          "image": "",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.kten.com&sz=32"
         }
       ]
     },
     {
       "top": "Insurance",
-      "sub": "Insurance Majors",
-      "count": 0,
-      "items": []
-    },
-    {
-      "top": "Insurance",
       "sub": "Insurance Strategic",
-      "count": 0,
-      "items": []
+      "count": 1,
+      "items": [
+        {
+          "account": "Metlife",
+          "title": "As AI fuels cyber threats , how safe is your money in bank ?",
+          "url": "https://www.dailysabah.com/business/economy/as-ai-fuels-cyber-threats-how-safe-is-your-money-in-bank",
+          "date": "2026-12-29",
+          "level": "Medium",
+          "summary": "",
+          "impact": "Potential Azure AI, Security opportunity — align outreach to this signal.",
+          "plays": [
+            "Azure AI",
+            "Security"
+          ],
+          "triggers": [],
+          "sentiment": "Neutral",
+          "image": "https://idsb.tmgrup.com.tr/ly/uploads/images/2026/12/29/thumbs/1200x675/477114.jpg",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.dailysabah.com&sz=32"
+        }
+      ]
     }
   ]
 }

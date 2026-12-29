@@ -1,9 +1,10 @@
 # Progressive Corporation — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 28, 2026.
+Rolling history of tracked news (last 90 days). Updated December 29, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-29 | Council members propose last - minute budget compromise on final day before government shutdown | 🟡 Low | ⚪ Neutral | [link](https://chicago.suntimes.com/city-hall/2026/12/29/chicago-city-council-budget-mayor-brandon-johnson) |
 | 2026-12-12 | Tax the rich ? Look how much Elon Musk already gives back | 🟡 Low | ⚪ Neutral | [link](https://nypost.com/2026/12/11/opinion/tax-the-rich-look-how-much-elon-musk-already-gives-back/) |
 | 2026-12-10 | A Break With Netanyahu ? - Dissent Magazine | 🟡 Low | ⚪ Neutral | [link](https://dissentmagazine.org/online_articles/a-break-with-netanyahu/) |
 | 2026-12-03 | Gavia Baker - Whitelaw \ | File 770 | 🟡 Low | ⚪ Neutral | [link](https://file770.com/tag/gavia-baker-whitelaw/) |

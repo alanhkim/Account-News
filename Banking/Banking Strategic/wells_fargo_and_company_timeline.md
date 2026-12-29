@@ -1,9 +1,10 @@
 # Wells Fargo & Company — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 28, 2026.
+Rolling history of tracked news (last 90 days). Updated December 29, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-29 | Shockya Investigates : Wells Fargo , Millions of Fake Accounts , a $3 Billion Deal and the CFPB  Repeat Offender | 🔴 High | ⚪ Neutral | [link](https://www.shockya.com/news/2026/12/29/shockya-investigates-wells-fargo-millions-of-fake-accounts-a-3-billion-deal-and-the-cfpbs-repeat-offender/) |
 | 2026-12-27 | Bahrain News : Man appeals sentence in BD36 , 000 laundering case | 🟡 Low | ⚪ Neutral | [link](https://www.gdnonline.com:443/Details/1416967/Man-appeals-sentence-in-BD36,000-laundering-case) |
 | 2026-12-24 | Christmas Day 2026 : What open and closed | 🟡 Low | ⚪ Neutral | [link](https://www.nbcwashington.com/holidays/christmas-day-in-south-florida-2026-whats-open-and-closed/4199859/) |
 | 2026-12-22 | I have 28 credit cards these are the ones I use most | 🟡 Low | ⚪ Neutral | [link](https://thepointsguy.com/credit-cards/credit-cards-i-use-most) |

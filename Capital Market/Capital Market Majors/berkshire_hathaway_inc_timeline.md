@@ -1,9 +1,10 @@
 # BERKSHIRE HATHAWAY INC — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 28, 2026.
+Rolling history of tracked news (last 90 days). Updated December 29, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-29 | S & P 500 Stocks : 10 That Analysts Dislike Most For 2027 \| Investor Business Daily | 🟡 Low | ⚪ Neutral | [link](https://www.investors.com:443/news/sp500-stocks-top-ten-analysts-dislike/) |
 | 2026-12-25 | All the celebrities we lost in 2026 – from Clint Eastwood to Dolly Parton | 🟡 Low | ⚪ Neutral | [link](https://www.the-independent.com/arts-entertainment/tv/news/celebrity-deaths-2026-clint-eastwood-dolly-parton-b3108336.html) |
 | 2026-12-22 | Kimberly - Clark vs . Coca - Cola : Which Consumer Staples Company Is Seeing a Better Revenue Trend ? | 🔴 High | ⚪ Neutral | [link](https://www.fool.com/coverage/charts/2026/12/22/kimberly-clark-vs-coca-cola-which-consumer-staples-company-is-seeing-a-better-revenue-trend/?source=iedfolrf0000001) |
 | 2026-12-15 | Warren Buffett leaves millions to longtime employees in his will | 🟠 Medium | ⚪ Neutral | [link](https://www.thenews.com.pk/latest/1427729-warren-buffett-leaves-millions-to-longtime-employees-in-his-will) |
