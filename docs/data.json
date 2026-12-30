@@ -1,35 +1,48 @@
 {
-  "generated": "2026-12-29",
-  "generated_human": "December 29, 2026",
+  "generated": "2026-12-30",
+  "generated_human": "December 30, 2026",
   "counts": {
     "accounts_total": 284,
     "with_news": 5,
-    "high": 1
+    "high": 2
   },
   "verticals": [
     {
       "top": "Banking",
       "sub": "Banking Majors",
-      "count": 2,
+      "count": 3,
       "items": [
         {
-          "account": "KeyCorp",
-          "title": "Global Banks Focusing Tech Resources on Cyber Defenses as AI Fuels Hacking Threats",
-          "url": "https://www.insurancejournal.com/news/international/2026/12/29/897224.htm",
-          "date": "2026-12-29",
-          "level": "High",
+          "account": "RAPID ADVANCE LLC",
+          "title": "AI growth , rising interest rates and more : five charts that underpin the united kingdom economy in 2027",
+          "url": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
+          "date": "2026-12-30",
+          "level": "Medium",
           "summary": "",
-          "impact": "Potential Azure AI, Security opportunity — align outreach to this signal.",
+          "impact": "Potential Azure AI opportunity — align outreach to this signal.",
           "plays": [
-            "Azure AI",
-            "Security"
+            "Azure AI"
           ],
-          "triggers": [
-            "Breach"
+          "triggers": [],
+          "sentiment": "Positive",
+          "image": "https://i.guim.co.uk/img/media/ec63cb16f445d0edfab5627224295056e3e39a62/1300_0_6501_5203/master/6501.jpg?&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2315c4f9a24e2a2ef76949eb73e98fe1",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.theguardian.com&sz=32"
+        },
+        {
+          "account": "Bloomberg LP",
+          "title": "Dune : Part Three  secures China release after Dalai Lama controversy puts premiere plans in jeopardy",
+          "url": "https://tribune.com.pk/story/2648137/dune-part-three-secures-china-release-after-dalai-lama-controversy-puts-premiere-plans-in-jeopardy",
+          "date": "2026-12-30",
+          "level": "Medium",
+          "summary": "",
+          "impact": "Potential Azure AI opportunity — align outreach to this signal.",
+          "plays": [
+            "Azure AI"
           ],
+          "triggers": [],
           "sentiment": "Neutral",
-          "image": "https://www.insurancejournal.com/app/uploads/2026/03/bank-cyber-cyberattack-AIgen-AdobeStock-scaled.jpeg",
-          "favicon": "https://www.google.com/s2/favicons?domain=www.insurancejournal.com&sz=32"
+          "image": "https://i.tribune.com.pk/media/images/timothee-chalamet-dune-31797253476-0/timothee-chalamet-dune-31797253476-0-640x480.webp",
+          "favicon": "https://www.google.com/s2/favicons?domain=tribune.com.pk&sz=32"
         },
         {
           "account": "Datasite",
@@ -59,31 +72,33 @@
     {
       "top": "Capital Market",
       "sub": "Capital Market Majors",
-      "count": 1,
-      "items": [
-        {
-          "account": "First Advantage Corporation",
-          "title": "How to tax the AI economy | Hellenic Shipping News Worldwide",
-          "url": "https://www.hellenicshippingnews.com/how-to-tax-the-ai-economy/",
-          "date": "2026-12-29",
-          "level": "Medium",
-          "summary": "",
-          "impact": "Potential Azure AI opportunity — align outreach to this signal.",
-          "plays": [
-            "Azure AI"
-          ],
-          "triggers": [],
-          "sentiment": "Neutral",
-          "image": "",
-          "favicon": "https://www.google.com/s2/favicons?domain=www.hellenicshippingnews.com&sz=32"
-        }
-      ]
+      "count": 0,
+      "items": []
     },
     {
       "top": "Capital Market",
       "sub": "Capital Markets Strategic",
-      "count": 0,
-      "items": []
+      "count": 1,
+      "items": [
+        {
+          "account": "VANGUARD GROUP INC",
+          "title": "2026 Marked the 50th Anniversary of Vanguard First Index Fund . Here Why Investors Should Keep Buying Low - Cost ETFs in 2027 .",
+          "url": "https://www.fool.com/investing/2026/12/30/2026-marked-the-50th-anniversary-of-vanguard-s-first-index-fund-here-s-why-investors-should-keep-buying-low-cost-etfs-in-2027/?source=iedfolrf0000001",
+          "date": "2026-12-30",
+          "level": "High",
+          "summary": "",
+          "impact": "Potential Fabric opportunity — align outreach to this signal.",
+          "plays": [
+            "Fabric"
+          ],
+          "triggers": [
+            "M&A"
+          ],
+          "sentiment": "Neutral",
+          "image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/8d981b9b41da1bd2cb967987e9631e19f2b5be2b-2944x1965.jpg",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.fool.com&sz=32"
+        }
+      ]
     },
     {
       "top": "Insurance",
@@ -91,46 +106,31 @@
       "count": 1,
       "items": [
         {
-          "account": "GENERAL REINSURANCE COMPANY",
-          "title": "Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ",
-          "url": "https://www.kten.com/news/business/billionaire-warren-buffett-leaves-money-for-his-family-and-all-the-longtime-employees-at-his/article_5a1c754e-0155-5194-998e-1302e8b7a01b.html",
-          "date": "2026-12-15",
-          "level": "Medium",
+          "account": "Southern Farm Bureau Life Insurance Co Inc",
+          "title": "Data breach at Southern Farm Bureau Life Insurance",
+          "url": "https://www.wftv.com/news/local/southern-farm-bureau-life-insurance-investigates-recent-data-breach/UCXHNF3NHVCULINCENGYNCTEFM/",
+          "date": "2026-12-29",
+          "level": "High",
           "summary": "",
-          "impact": "Potential Copilot opportunity — align outreach to this signal.",
+          "impact": "Potential Fabric, Security opportunity — align outreach to this signal.",
           "plays": [
-            "Copilot"
+            "Fabric",
+            "Security"
           ],
-          "triggers": [],
+          "triggers": [
+            "Breach"
+          ],
           "sentiment": "Neutral",
-          "image": "",
-          "favicon": "https://www.google.com/s2/favicons?domain=www.kten.com&sz=32"
+          "image": "https://cmg-cmg-tv-10070-prod.cdn.arcpublishing.com/resizer/v2/https%3A%2F%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fcmg%2FWNO3O7AUPBBFZM4FWJIKDPFYAU.jpeg?auth=61b45edd6b3f5a125c5ed1aa33e5402b0d77d2729cd24ef939553cbe9c13990a&smart=true",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.wftv.com&sz=32"
         }
       ]
     },
     {
       "top": "Insurance",
       "sub": "Insurance Strategic",
-      "count": 1,
-      "items": [
-        {
-          "account": "Metlife",
-          "title": "As AI fuels cyber threats , how safe is your money in bank ?",
-          "url": "https://www.dailysabah.com/business/economy/as-ai-fuels-cyber-threats-how-safe-is-your-money-in-bank",
-          "date": "2026-12-29",
-          "level": "Medium",
-          "summary": "",
-          "impact": "Potential Azure AI, Security opportunity — align outreach to this signal.",
-          "plays": [
-            "Azure AI",
-            "Security"
-          ],
-          "triggers": [],
-          "sentiment": "Neutral",
-          "image": "https://idsb.tmgrup.com.tr/ly/uploads/images/2026/12/29/thumbs/1200x675/477114.jpg",
-          "favicon": "https://www.google.com/s2/favicons?domain=www.dailysabah.com&sz=32"
-        }
-      ]
+      "count": 0,
+      "items": []
     }
   ]
 }

@@ -1,7 +1,7 @@
 # AMYNTA GROUP — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 29, 2026.
+Rolling history of tracked news (last 90 days). Updated December 30, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
-| 2026-09-30 | MGA premiums hit $128 billion , but tech gains require judgment | 🟡 Low | 🟢 Positive | [link](https://www.insurancebusinessmag.com/us/news/technology/mga-premiums-hit-128-billion-but-tech-gains-require-judgment-591809.aspx) |
+| — | _No tracked news in the current window._ | — | — | — |

@@ -1,9 +1,10 @@
 # Bank of America — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 29, 2026.
+Rolling history of tracked news (last 90 days). Updated December 30, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-30 | NFL Week 17 Odds Showcase Panther Chances Against Defending Champ Seahawks | 🟡 Low | 🟢 Positive | [link](https://www.si.com/nfl/panthers/onsi/nfl-week-17-odds-panthers-chances-defending-champ-seahawks) |
 | 2026-12-29 | Shockya Investigates : Citigroup , $8 . 8 Billion in Mexico Remittances , Nine Reports and Years of Regulator Orders | 🟡 Low | 🟢 Positive | [link](https://www.shockya.com/news/2026/12/29/shockya-investigates-citigroup-8-8-billion-in-mexico-remittances-nine-reports-and-years-of-regulator-orders/) |
 | 2026-12-28 | PYMNTS \ | 21 Million Consumers Asked AI Which Bill to Pay First | 🟠 Medium | ⚪ Neutral | [link](https://www.pymnts.com/report/study/pay-me-first-how-ai-picks-which-bills-win/) |
 | 2026-12-27 | A year of market shocks leaves Wall Street split on 2027 trades | 🟡 Low | ⚪ Neutral | [link](https://www.businesstimes.com.sg/international/year-market-shocks-leaves-wall-street-split-2027-trades) |

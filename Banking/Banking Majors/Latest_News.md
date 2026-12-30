@@ -1,8 +1,8 @@
 # Latest News — Banking Majors
 
-**Updated:** December 29, 2026  
+**Updated:** December 30, 2026  
 **Accounts tracked:** 91  
-**Accounts with news this cycle:** 14  
+**Accounts with news this cycle:** 18  
 
 ---
 
@@ -10,33 +10,66 @@
 
 | | Account | Headline | Date | Impact | Sentiment | Triggers | Solution plays | Link |
 |---|---|---|---|---|---|---|---|---|
-| ![](https://www.google.com/s2/favicons?domain=www.insurancejournal.com&sz=32) | **KeyCorp** | Global Banks Focusing Tech Resources on Cyber Defenses as AI Fuels Hacking Threats | 2026-12-29 | 🔴 High | ⚪ Neutral | Breach | Azure AI, Security | [link](https://www.insurancejournal.com/news/international/2026/12/29/897224.htm) |
+| ![](https://www.google.com/s2/favicons?domain=www.theguardian.com&sz=32) | **HEALTHEQUITY INC** | 10 unexpected items you can use your FSA funds on before they disappear in January | 2026-12-27 | 🔴 High | ⚪ Neutral | M&A | — | [link](https://www.theguardian.com/thefilter-us/2026/dec/27/fsa-flexible-spending-account) |
+| ![](https://www.google.com/s2/favicons?domain=commercialobserver.com&sz=32) | **WEBSTER BANK** | Billionaire John Paulson Sells Midtown Princeton Club for $30M – Commercial Observer | 2026-12-21 | 🔴 High | ⚪ Neutral | M&A | — | [link](https://commercialobserver.com/2026/12/john-paulson-sale-princeton-club/) |
+| ![](https://www.google.com/s2/favicons?domain=www.theguardian.com&sz=32) | **RAPID ADVANCE LLC** | AI growth , rising interest rates and more : five charts that underpin the united kingdom economy in 2027 | 2026-12-30 | 🟠 Medium | 🟢 Positive | — | Azure AI | [link](https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war) |
+| ![](https://www.google.com/s2/favicons?domain=tribune.com.pk&sz=32) | **Bloomberg LP** | Dune : Part Three  secures China release after Dalai Lama controversy puts premiere plans in jeopardy | 2026-12-30 | 🟠 Medium | ⚪ Neutral | — | Azure AI | [link](https://tribune.com.pk/story/2648137/dune-part-three-secures-china-release-after-dalai-lama-controversy-puts-premiere-plans-in-jeopardy) |
 | ![](https://www.google.com/s2/favicons?domain=www.dubaicityguide.com&sz=32) | **Datasite** | Best Virtual Data Rooms For Real Estate Transactions # Dubai | 2026-12-27 | 🟠 Medium | ⚪ Neutral | — | Azure AI, Fabric | [link](https://www.dubaicityguide.com/site/news/news-details.asp?newsid=80256) |
-| ![](https://www.google.com/s2/favicons?domain=www.dailystar.co.uk&sz=32) | **Bloomberg LP** | These 5 Pokemon cards could earn you thousands – never throw them away | 2026-12-29 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.dailystar.co.uk/real-life/5-pokemon-cards-could-earn-38000745) |
-| ![](https://www.google.com/s2/favicons?domain=www.mcall.com&sz=32) | **HILLTOP HOLDINGS** | More than 1 in 5 Pa . public school students are in special education . Districts are struggling to meet their needs . | 2026-12-29 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.mcall.com/2026/12/29/more-than-1-in-5-pa-public-school-students-are-in-special-education-districts-are-struggling-to-meet-their-needs/) |
-| ![](https://www.google.com/s2/favicons?domain=620kmns.iheart.com&sz=32) | **PINNACLE BANK** | Washington vs . Nebraska TV & Stream – Dec . 29 \| Fox Sports 620 KMNS | 2026-12-29 | 🟡 Low | ⚪ Neutral | — | — | [link](https://620kmns.iheart.com/content/2026-12-29-washington-vs-nebraska-tv-stream-dec-29/) |
-| ![](https://www.google.com/s2/favicons?domain=www.herald-dispatch.com&sz=32) | **GREEN DOT CORPORATION** | Huntington Police Department warns residents of jury duty phone scam | 2026-12-29 | 🟡 Low | 🔴 Negative | — | — | [link](https://www.herald-dispatch.com/news/huntington-police-department-warns-residents-of-jury-duty-phone-scam/article_b6e44eda-dd34-487c-ba22-461f5d6e2882.html) |
-| ![](https://www.google.com/s2/favicons?domain=www.villagevoice.com&sz=32) | **Jack Henry & Associates Inc.** | Why Mailer Matters - The Village Voice | 2026-12-29 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.villagevoice.com/why-mailer-matters/) |
-| ![](https://www.google.com/s2/favicons?domain=www.aol.com&sz=32) | **FANNIE MAE** | With mortgage rates above 7 % and climbing , is  marry the house , date the rate  outdated advice or was it always an affordability trap ? | 2026-12-29 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.aol.com/articles/mortgage-rates-above-7-climbing-103000000.html) |
-| ![](https://www.google.com/s2/favicons?domain=www.observertoday.com&sz=32) | **M & T BANK** | Hanover moves forward with switching banks | 2026-12-29 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.observertoday.com/news/top-stories/2026/12/hanover-moves-forward-with-switching-banks/) |
-| ![](https://www.google.com/s2/favicons?domain=el-balad.com&sz=32) | **NELNET** | Student loan autopay 1 % rate cut deadline Dec . 31 : how to enroll | 2026-12-28 | 🟡 Low | 🔴 Negative | — | — | [link](https://el-balad.com/17080335) |
-| ![](https://www.google.com/s2/favicons?domain=www.ksl.com:443&sz=32) | **ZIONS BANK CORPORATION** | Utah quality of life is at lowest level since 2011 | 2026-12-28 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.ksl.com:443/article/news/utah/utahs-quality-of-life-is-at-lowest-level-since-2011/51652632) |
-| ![](https://www.google.com/s2/favicons?domain=el-balad.com&sz=32) | **FREEDOM MORTGAGE CORPORATION** | College football bowl matchups today Dec . 28 : Duke QB Walker Eget out | 2026-12-28 | 🟡 Low | ⚪ Neutral | — | — | [link](https://el-balad.com/17080438) |
-| ![](https://www.google.com/s2/favicons?domain=www.fool.com&sz=32) | **loanDepot** | Stock Market Today , Dec . 28 : UWM Holdings Rises but Remains Down 90 % Since Its IPO . Could Lower Mortgage Rates Spark a Comeback ? | 2026-12-28 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-uwm-holdings-rises-but-remains-down-90-since-its-ipo-could-lower-mortgage-rates-spark-a-comeback/?source=iedfolrf0000001) |
-| ![](https://www.google.com/s2/favicons?domain=www.palatkadailynews.com&sz=32) | **South State Bank** | Community pillars named grand marshals - Palatka Daily News | 2026-12-02 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.palatkadailynews.com/articles/featured-stories/community-pillars-named-grand-marshals/) |
+| ![](https://www.google.com/s2/favicons?domain=www.el-balad.com&sz=32) | **MORTGAGE RESEARCH CENTER** | Mortgage rates today December 30 2026 : 30 - year rate moves up | 2026-12-30 | 🟡 Low | 🟢 Positive | — | — | [link](https://www.el-balad.com/17081321) |
+| ![](https://www.google.com/s2/favicons?domain=www.rightspeak.net&sz=32) | **WESTERN UNION** | RIGHT SPEAK : USAID Helped The Cartels Move Millions Of Illegals To The U . S . Border . I Saw It In Action : USAID is Using American Taxpayer Money to Facilitate the Importation of Millions of Illegal Migrants | 2026-12-30 | 🟡 Low | ⚪ Neutral | — | — | [link](http://www.rightspeak.net/2027/01/usaid-helped-cartels-move-millions-of.html) |
+| ![](https://www.google.com/s2/favicons?domain=www.mlbtraderumors.com&sz=32) | **loanDepot** | Pat Venditte Rumors - MLB Trade Rumors | 2026-12-30 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.mlbtraderumors.com/players/pat-venditte) |
+| ![](https://www.google.com/s2/favicons?domain=www.glasgowtimes.co.uk&sz=32) | **Jack Henry & Associates Inc.** | American teenager rescued from mountain with help of off - duty Royal Marines | 2026-12-30 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.glasgowtimes.co.uk/news/national/26854434.american-teenager-rescued-mountain-help-off-duty-royal-marines/) |
+| ![](https://www.google.com/s2/favicons?domain=huskerstoday.com&sz=32) | **PINNACLE BANK** | Logan Nissley Is Four Made Threes Away From 200 as Nebraska Women Host Washington | 2026-12-29 | 🟡 Low | ⚪ Neutral | — | — | [link](https://huskerstoday.com/logan-nissley-196-career-three-pointers-washington-dec-29-2026/) |
+| ![](https://www.google.com/s2/favicons?domain=247wallst.com&sz=32) | **COMERICA INC** | Prince Died Without a Will and 6 Siblings Became His Heirs . So How Did a New York Music Company End Up With Half His Estate ? | 2026-12-29 | 🟡 Low | 🟢 Positive | — | — | [link](https://247wallst.com/personal-finance/2026/12/28/prince-died-without-a-will-and-6-siblings-became-his-heirs-so-how-did-a-new-york-music-company-end-up-with-half-his-estate/) |
+| ![](https://www.google.com/s2/favicons?domain=www.wsbtv.com&sz=32) | **FIRST HORIZON BANK** | Bank robbery suspects caught with twins in car - WSB - TV Channel 2 | 2026-12-29 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.wsbtv.com/news/local/georgia-deputies-arrest-bank-robbery-suspects-then-discover-infant-twins-inside-stolen-vehicle/FKIC5YNOGZHSRNVITLRDTSHYM4/) |
+| ![](https://www.google.com/s2/favicons?domain=www.3blmedia.com&sz=32) | **KeyCorp** | A Fresh Start for Your Finances | 2026-12-29 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.3blmedia.com/news/fresh-start-your-finances-new-year-new-fraud-fighting-habits-keybank) |
+| ![](https://www.google.com/s2/favicons?domain=www.arrowheadpride.com&sz=32) | **GREEN DOT CORPORATION** | Chiefs linebackers lead the way in dominating 49ers offense | 2026-12-29 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.arrowheadpride.com/kansas-city-chiefs-analysis/220792/chiefs-linebackers-lead-way-dominating-49ers-offense) |
+| ![](https://www.google.com/s2/favicons?domain=www.kiplinger.com&sz=32) | **CITIZENS FINANCIAL GROUP** | 5 Ways to Maximize Credit Card Rewards in 2027 | 2026-12-29 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.kiplinger.com/personal-finance/rewards-credit-cards/5-ways-to-make-your-credit-card-rewards-work-harder-in-2027) |
+| ![](https://www.google.com/s2/favicons?domain=www.ibtimes.com&sz=32) | **FIFTH THIRD BANCORP** | 5 Undervalued Bank Stocks to Watch for a Potential Comeback in 2027 | 2026-12-27 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.ibtimes.com/5-undervalued-bank-stocks-watch-potential-comeback-2027-3811316) |
+| ![](https://www.google.com/s2/favicons?domain=hapakenya.com&sz=32) | **Elevate Credit** | CBK approves 7 new loan companies & registers 37 others , pushing regulated list to 325 | 2026-12-23 | 🟡 Low | ⚪ Neutral | — | — | [link](https://hapakenya.com/2026/12/23/cbk-approves-7-new-loan-companies-registers-37-others-pushing-regulated-list-to-325/) |
+| ![](https://www.google.com/s2/favicons?domain=www.mpamag.com&sz=32) | **NATIONSTAR MORTGAGE** | Homeowner sues Mr . Cooper over two ignored loan modifications | 2026-12-01 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.mpamag.com/us/mortgage-industry/market-updates/homeowner-sues-mr-cooper-over-two-ignored-loan-modifications/599472) |
 
 ## Detail
 
-### KeyCorp
-**Global Banks Focusing Tech Resources on Cyber Defenses as AI Fuels Hacking Threats** — 2026-12-29 — 🔴 High — ⚪ Neutral
+### HEALTHEQUITY INC
+**10 unexpected items you can use your FSA funds on before they disappear in January** — 2026-12-27 — 🔴 High — ⚪ Neutral
 
 
 
-_Trigger events:_ Breach  
-_Solution plays:_ Azure AI, Security  
-_Microsoft angle:_ Potential Azure AI, Security opportunity — align outreach to this signal.
+_Trigger events:_ M&A  
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.insurancejournal.com/news/international/2026/12/29/897224.htm)
+[Read →](https://www.theguardian.com/thefilter-us/2026/dec/27/fsa-flexible-spending-account)
+
+### WEBSTER BANK
+**Billionaire John Paulson Sells Midtown Princeton Club for $30M – Commercial Observer** — 2026-12-21 — 🔴 High — ⚪ Neutral
+
+
+
+_Trigger events:_ M&A  
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://commercialobserver.com/2026/12/john-paulson-sale-princeton-club/)
+
+### RAPID ADVANCE LLC
+**AI growth , rising interest rates and more : five charts that underpin the united kingdom economy in 2027** — 2026-12-30 — 🟠 Medium — 🟢 Positive
+
+
+
+_Solution plays:_ Azure AI  
+_Microsoft angle:_ Potential Azure AI opportunity — align outreach to this signal.
+
+[Read →](https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war)
+
+### Bloomberg LP
+**Dune : Part Three  secures China release after Dalai Lama controversy puts premiere plans in jeopardy** — 2026-12-30 — 🟠 Medium — ⚪ Neutral
+
+
+
+_Solution plays:_ Azure AI  
+_Microsoft angle:_ Potential Azure AI opportunity — align outreach to this signal.
+
+[Read →](https://tribune.com.pk/story/2648137/dune-part-three-secures-china-release-after-dalai-lama-controversy-puts-premiere-plans-in-jeopardy)
 
 ### Datasite
 **Best Virtual Data Rooms For Real Estate Transactions # Dubai** — 2026-12-27 — 🟠 Medium — ⚪ Neutral
@@ -48,117 +81,126 @@ _Microsoft angle:_ Potential Azure AI, Fabric opportunity — align outreach to 
 
 [Read →](https://www.dubaicityguide.com/site/news/news-details.asp?newsid=80256)
 
-### Bloomberg LP
-**These 5 Pokemon cards could earn you thousands – never throw them away** — 2026-12-29 — 🟡 Low — ⚪ Neutral
+### MORTGAGE RESEARCH CENTER
+**Mortgage rates today December 30 2026 : 30 - year rate moves up** — 2026-12-30 — 🟡 Low — 🟢 Positive
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.dailystar.co.uk/real-life/5-pokemon-cards-could-earn-38000745)
+[Read →](https://www.el-balad.com/17081321)
 
-### HILLTOP HOLDINGS
-**More than 1 in 5 Pa . public school students are in special education . Districts are struggling to meet their needs .** — 2026-12-29 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.mcall.com/2026/12/29/more-than-1-in-5-pa-public-school-students-are-in-special-education-districts-are-struggling-to-meet-their-needs/)
-
-### PINNACLE BANK
-**Washington vs . Nebraska TV & Stream – Dec . 29 | Fox Sports 620 KMNS** — 2026-12-29 — 🟡 Low — ⚪ Neutral
+### WESTERN UNION
+**RIGHT SPEAK : USAID Helped The Cartels Move Millions Of Illegals To The U . S . Border . I Saw It In Action : USAID is Using American Taxpayer Money to Facilitate the Importation of Millions of Illegal Migrants** — 2026-12-30 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://620kmns.iheart.com/content/2026-12-29-washington-vs-nebraska-tv-stream-dec-29/)
-
-### GREEN DOT CORPORATION
-**Huntington Police Department warns residents of jury duty phone scam** — 2026-12-29 — 🟡 Low — 🔴 Negative
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.herald-dispatch.com/news/huntington-police-department-warns-residents-of-jury-duty-phone-scam/article_b6e44eda-dd34-487c-ba22-461f5d6e2882.html)
-
-### Jack Henry & Associates Inc.
-**Why Mailer Matters - The Village Voice** — 2026-12-29 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.villagevoice.com/why-mailer-matters/)
-
-### FANNIE MAE
-**With mortgage rates above 7 % and climbing , is  marry the house , date the rate  outdated advice or was it always an affordability trap ?** — 2026-12-29 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.aol.com/articles/mortgage-rates-above-7-climbing-103000000.html)
-
-### M & T BANK
-**Hanover moves forward with switching banks** — 2026-12-29 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.observertoday.com/news/top-stories/2026/12/hanover-moves-forward-with-switching-banks/)
-
-### NELNET
-**Student loan autopay 1 % rate cut deadline Dec . 31 : how to enroll** — 2026-12-28 — 🟡 Low — 🔴 Negative
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://el-balad.com/17080335)
-
-### ZIONS BANK CORPORATION
-**Utah quality of life is at lowest level since 2011** — 2026-12-28 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.ksl.com:443/article/news/utah/utahs-quality-of-life-is-at-lowest-level-since-2011/51652632)
-
-### FREEDOM MORTGAGE CORPORATION
-**College football bowl matchups today Dec . 28 : Duke QB Walker Eget out** — 2026-12-28 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://el-balad.com/17080438)
+[Read →](http://www.rightspeak.net/2027/01/usaid-helped-cartels-move-millions-of.html)
 
 ### loanDepot
-**Stock Market Today , Dec . 28 : UWM Holdings Rises but Remains Down 90 % Since Its IPO . Could Lower Mortgage Rates Spark a Comeback ?** — 2026-12-28 — 🟡 Low — ⚪ Neutral
+**Pat Venditte Rumors - MLB Trade Rumors** — 2026-12-30 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-uwm-holdings-rises-but-remains-down-90-since-its-ipo-could-lower-mortgage-rates-spark-a-comeback/?source=iedfolrf0000001)
+[Read →](https://www.mlbtraderumors.com/players/pat-venditte)
 
-### South State Bank
-**Community pillars named grand marshals - Palatka Daily News** — 2026-12-02 — 🟡 Low — ⚪ Neutral
+### Jack Henry & Associates Inc.
+**American teenager rescued from mountain with help of off - duty Royal Marines** — 2026-12-30 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.palatkadailynews.com/articles/featured-stories/community-pillars-named-grand-marshals/)
+[Read →](https://www.glasgowtimes.co.uk/news/national/26854434.american-teenager-rescued-mountain-help-off-duty-royal-marines/)
+
+### PINNACLE BANK
+**Logan Nissley Is Four Made Threes Away From 200 as Nebraska Women Host Washington** — 2026-12-29 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://huskerstoday.com/logan-nissley-196-career-three-pointers-washington-dec-29-2026/)
+
+### COMERICA INC
+**Prince Died Without a Will and 6 Siblings Became His Heirs . So How Did a New York Music Company End Up With Half His Estate ?** — 2026-12-29 — 🟡 Low — 🟢 Positive
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://247wallst.com/personal-finance/2026/12/28/prince-died-without-a-will-and-6-siblings-became-his-heirs-so-how-did-a-new-york-music-company-end-up-with-half-his-estate/)
+
+### FIRST HORIZON BANK
+**Bank robbery suspects caught with twins in car - WSB - TV Channel 2** — 2026-12-29 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.wsbtv.com/news/local/georgia-deputies-arrest-bank-robbery-suspects-then-discover-infant-twins-inside-stolen-vehicle/FKIC5YNOGZHSRNVITLRDTSHYM4/)
+
+### KeyCorp
+**A Fresh Start for Your Finances** — 2026-12-29 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.3blmedia.com/news/fresh-start-your-finances-new-year-new-fraud-fighting-habits-keybank)
+
+### GREEN DOT CORPORATION
+**Chiefs linebackers lead the way in dominating 49ers offense** — 2026-12-29 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.arrowheadpride.com/kansas-city-chiefs-analysis/220792/chiefs-linebackers-lead-way-dominating-49ers-offense)
+
+### CITIZENS FINANCIAL GROUP
+**5 Ways to Maximize Credit Card Rewards in 2027** — 2026-12-29 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.kiplinger.com/personal-finance/rewards-credit-cards/5-ways-to-make-your-credit-card-rewards-work-harder-in-2027)
+
+### FIFTH THIRD BANCORP
+**5 Undervalued Bank Stocks to Watch for a Potential Comeback in 2027** — 2026-12-27 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.ibtimes.com/5-undervalued-bank-stocks-watch-potential-comeback-2027-3811316)
+
+### Elevate Credit
+**CBK approves 7 new loan companies & registers 37 others , pushing regulated list to 325** — 2026-12-23 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://hapakenya.com/2026/12/23/cbk-approves-7-new-loan-companies-registers-37-others-pushing-regulated-list-to-325/)
+
+### NATIONSTAR MORTGAGE
+**Homeowner sues Mr . Cooper over two ignored loan modifications** — 2026-12-01 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.mpamag.com/us/mortgage-industry/market-updates/homeowner-sues-mr-cooper-over-two-ignored-loan-modifications/599472)
 
 ---
 
-<details><summary>Accounts with no material news this cycle (77)</summary>
+<details><summary>Accounts with no material news this cycle (73)</summary>
 
 - REGIONS FINANCIAL CORPORATION
 - REPUBLIC FINANCE
@@ -166,7 +208,6 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - Advisor360
 - defi Auto, LLC
 - Global Payments
-- RAPID ADVANCE LLC
 - Sagent M&C, LLC
 - Versana LLC
 - APPLIED SYSTEMS INC
@@ -176,6 +217,7 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - BAYVIEW FINANCIAL
 - Eastdil Secured, L.L.C.
 - FNB CORPORATION
+- South State Bank
 - State Employees Credit Union
 - SYNOVUS FINANCIAL CORP
 - Alight
@@ -184,30 +226,30 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - Rock Holding Inc.
 - Select Portfolio Servicing, Inc.
 - Experian
+- NELNET
 - Caliber Funding LLC
 - FHLB OF DALLAS
 - FROST NATIONAL BANK
-- NATIONSTAR MORTGAGE
+- HILLTOP HOLDINGS
 - Texas Capital Bank
 - WOODFOREST NATIONAL BANK
 - CARRINGTON MORTGAGE SERVICE
 - EAST WEST BANCORP INC
 - Midland Credit Management
-- MORTGAGE RESEARCH CENTER
 - UNITED MISSOURI BANCSHARES INC
-- WESTERN UNION
 - BCU
 - Guaranteed Rate Inc
 - MOUNTAIN AMERICA CREDIT UNION
 - Old National Bancorp
 - TRANS UNION CORPORATION
 - Wintrust Financial Corporation
+- ZIONS BANK CORPORATION
 - ARVEST BANK GROUP
 - Co-op Financial Services
 - EXETER FINANCE CORP
 - Movement Mortgage
-- COMERICA INC
 - FAIRWAY MORTGAGE ACCOUNT OFC
+- FREEDOM MORTGAGE CORPORATION
 - GREYSTONE SERVICING CORP
 - Navient
 - NORTHWEST SAVINGS BANK
@@ -216,29 +258,25 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - Flagstar Bank
 - FREDDIE MAC
 - Synchrony Financial
-- WEBSTER BANK
 - Edfinancial Services
-- FIFTH THIRD BANCORP
-- FIRST HORIZON BANK
 - HUNTINGTON BANCSHARES INC
 - Boeing Employees Credit Union
 - Columbia Banking System, Inc.
 - CU DIRECT LENDING (CUDL Technology Center)
 - FIRST TECHNOLOGY CREDIT UNION
-- HEALTHEQUITY INC
 - DUCK CREEK TECHNOLOGIES INC
-- Elevate Credit
 - FACTSET RESEARCH SYSTEMS
+- FANNIE MAE
 - FIRST CITIZENS BANK & TRUST COMPANY
 - LENDINGTREE.COM
 - VYSTAR CREDIT UNION
 - CENLAR FSB INC
-- CITIZENS FINANCIAL GROUP
 - COMENITY SERVICES LLC
+- M & T BANK
 - United Wholesale Mortgage
 - Valley National Bank
 
 </details>
 
 ---
-_Auto-generated on December 29, 2026._
+_Auto-generated on December 30, 2026._

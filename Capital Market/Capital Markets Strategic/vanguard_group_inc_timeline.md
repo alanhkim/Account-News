@@ -1,9 +1,10 @@
 # VANGUARD GROUP INC — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 29, 2026.
+Rolling history of tracked news (last 90 days). Updated December 30, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-30 | 2026 Marked the 50th Anniversary of Vanguard First Index Fund . Here Why Investors Should Keep Buying Low - Cost ETFs in 2027 . | 🔴 High | ⚪ Neutral | [link](https://www.fool.com/investing/2026/12/30/2026-marked-the-50th-anniversary-of-vanguard-s-first-index-fund-here-s-why-investors-should-keep-buying-low-cost-etfs-in-2027/?source=iedfolrf0000001) |
 | 2026-12-28 | Why Vanguard Core Bond Fund Is Topnotch | 🔴 High | ⚪ Neutral | [link](https://www.morningstar.com/bonds/why-vanguard-core-bond-fund-is-topnotch) |
 | 2026-12-24 | Will Stocks Start 2027 Strong ? Here What 25 Years of S & P 500 History Suggests | 🟡 Low | 🟢 Positive | [link](https://www.aol.com/articles/stocks-start-2027-strong-heres-160902000.html) |
 | 2026-12-17 | A Saudi - linked oil tanker sank off Djibouti and 7 people are missing | 🟡 Low | ⚪ Neutral | [link](https://abcnews.com/International/wireStory/saudi-linked-oil-tanker-sank-off-djibouti-7-138997939) |
