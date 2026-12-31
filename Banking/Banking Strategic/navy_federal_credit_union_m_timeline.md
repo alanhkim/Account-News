@@ -1,9 +1,10 @@
 # NAVY FEDERAL CREDIT UNION M — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 30, 2026.
+Rolling history of tracked news (last 90 days). Updated December 31, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-30 | The CPI Earnings Call : 3 Points Worth Remembering | 🔴 High | ⚪ Neutral | [link](https://www.fool.com/earnings/takeaways/2026/12/30/the-cpi-earnings-call-3-points-worth-remembering/?source=iedfolrf0000001) |
 | 2026-12-29 | North America Softwood Lumber Market Projection : 2027 | 🟡 Low | ⚪ Neutral | [link](https://www.simcoereformer.ca/press-releases/pr-newswire/north-america-softwood-lumber-market-projection-2027/) |
 | 2026-12-22 | Food spending falls as other everyday expenses rise , study finds – WTOP News | 🟡 Low | ⚪ Neutral | [link](https://wtop.com/business-money/2026/12/food-spending-falls-as-other-everyday-expenses-rise-study-finds/) |
 | 2026-12-16 | Falling gas prices provide a lift to consumers in time for holiday shopping season | 🟡 Low | ⚪ Neutral | [link](https://abc23.com/news/nation-world/falling-gas-prices-provide-a-lift-to-consumers-in-time-for-holiday-shopping-season-retail-sales-black-friday-cyber-monday-gas-prices-inflation-economy) |

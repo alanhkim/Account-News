@@ -1,6 +1,6 @@
 # HEALTHEQUITY INC — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 30, 2026.
+Rolling history of tracked news (last 90 days). Updated December 31, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|

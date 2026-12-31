@@ -1,9 +1,10 @@
 # Metlife — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 30, 2026.
+Rolling history of tracked news (last 90 days). Updated December 31, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-31 | Aaron Rodgers Drops Cryptic Instagram Post Amid Giants Rumors | 🟡 Low | ⚪ Neutral | [link](https://www.newsweek.com/aaron-rodgers-drops-cryptic-instagram-post-amid-giants-rumors-12902072) |
 | 2026-12-29 | As AI fuels cyber threats , how safe is your money in bank ? | 🟠 Medium | ⚪ Neutral | [link](https://www.dailysabah.com/business/economy/as-ai-fuels-cyber-threats-how-safe-is-your-money-in-bank) |
 | 2026-12-24 | Week 15 Observations : Still the Same | 🟡 Low | ⚪ Neutral | [link](https://www.dailynorseman.com/minnesota-vikings-analysis/103244/week-15-observations-still-the-same-minnesota-vikings) |
 | 2026-12-20 | Giants vs . Browns Week 15 game thread : Rooting guide and live discussion | 🟡 Low | ⚪ Neutral | [link](https://gmenhq.com/new-york-giants-vs-browns-week-15-game-thread-rooting-guide-live-discussion) |

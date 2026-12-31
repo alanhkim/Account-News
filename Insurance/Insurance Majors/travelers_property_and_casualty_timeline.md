@@ -1,7 +1,7 @@
 # TRAVELERS PROPERTY & CASUALTY — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 30, 2026.
+Rolling history of tracked news (last 90 days). Updated December 31, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
-| 2026-10-01 | Sidney chooses new insurance policy | 🟡 Low | ⚪ Neutral | [link](https://www.suntelegraph.com:443/article/2066,sidney-chooses-new-insurance-policy) |
+| — | _No tracked news in the current window._ | — | — | — |

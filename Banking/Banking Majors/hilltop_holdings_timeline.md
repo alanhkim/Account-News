@@ -1,9 +1,10 @@
 # HILLTOP HOLDINGS — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 30, 2026.
+Rolling history of tracked news (last 90 days). Updated December 31, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-31 | The rise of Israel radical right : A warning issued 30 years ago | 🟡 Low | 🔴 Negative | [link](https://www.middleeasteye.net/news/rise-israel-radical-right-warning-issued-30-years-ago) |
 | 2026-12-29 | More than 1 in 5 Pa . public school students are in special education . Districts are struggling to meet their needs . | 🟡 Low | ⚪ Neutral | [link](https://www.mcall.com/2026/12/29/more-than-1-in-5-pa-public-school-students-are-in-special-education-districts-are-struggling-to-meet-their-needs/) |
 | 2026-12-26 | Five of the best Worcestershire walks to enjoy on Boxing Day | 🟡 Low | ⚪ Neutral | [link](https://www.redditchadvertiser.co.uk/news/26748942.five-best-worcestershire-walks-enjoy-boxing-day/) |
 | 2026-12-16 | Five luxury homes for sale in NSW with asking prices cut \ | Illawarra Mercury | 🟡 Low | 🔴 Negative | [link](https://www.illawarramercury.com.au/story/9409010/five-luxury-homes-for-sale-in-nsw-with-asking-prices-cut/) |

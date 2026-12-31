@@ -1,7 +1,7 @@
 # DAVIDSON KEMPNER — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 30, 2026.
+Rolling history of tracked news (last 90 days). Updated December 31, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
-| 2026-10-01 | Davidson Kempner Capital Management LP : Form 8 . 3 - DCC plc | 🟡 Low | ⚪ Neutral | [link](https://www.manilatimes.net/2026/10/01/tmt-newswire/globenewswire/davidson-kempner-capital-management-lp-form-83-dcc-plc/2437355) |
+| — | _No tracked news in the current window._ | — | — | — |

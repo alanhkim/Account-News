@@ -1,9 +1,10 @@
 # Bloomberg LP — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 30, 2026.
+Rolling history of tracked news (last 90 days). Updated December 31, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-31 | Four risks that could turn a 2027 recovery into recession | 🟠 Medium | ⚪ Neutral | [link](https://www.niagarafallsreview.ca/business/from-ai-collapses-to-trade-wars-the-four-wild-cards-facing-the-2027-global-economy/article_59fa84c5-b0e8-5bed-8780-1e0efffdc945.html) |
 | 2026-12-30 | Dune : Part Three  secures China release after Dalai Lama controversy puts premiere plans in jeopardy | 🟠 Medium | ⚪ Neutral | [link](https://tribune.com.pk/story/2648137/dune-part-three-secures-china-release-after-dalai-lama-controversy-puts-premiere-plans-in-jeopardy) |
 | 2026-12-29 | These 5 Pokemon cards could earn you thousands – never throw them away | 🟡 Low | ⚪ Neutral | [link](https://www.dailystar.co.uk/real-life/5-pokemon-cards-could-earn-38000745) |
 | 2026-12-25 | Democrats face complicated calculus on when to enter 2028 race | 🟡 Low | ⚪ Neutral | [link](https://hanfordsentinel.com/news/national/democrats-face-complicated-calculus-on-when-to-enter-2028-race/article_6fe0b482-727f-556c-81c1-a3fefa17460e.html) |

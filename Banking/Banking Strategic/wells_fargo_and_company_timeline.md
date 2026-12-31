@@ -1,9 +1,10 @@
 # Wells Fargo & Company — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 30, 2026.
+Rolling history of tracked news (last 90 days). Updated December 31, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-31 | What open on New Year 2027 ? And what closed ? What to know about pharmacies , grocery stores and more | 🟡 Low | ⚪ Neutral | [link](https://6abc.com/post/whats-open-new-years-2027-closed-what-know-pharmacies-grocery-stores-more/20205819/) |
 | 2026-12-29 | Shockya Investigates : Wells Fargo , Millions of Fake Accounts , a $3 Billion Deal and the CFPB  Repeat Offender | 🔴 High | ⚪ Neutral | [link](https://www.shockya.com/news/2026/12/29/shockya-investigates-wells-fargo-millions-of-fake-accounts-a-3-billion-deal-and-the-cfpbs-repeat-offender/) |
 | 2026-12-27 | Bahrain News : Man appeals sentence in BD36 , 000 laundering case | 🟡 Low | ⚪ Neutral | [link](https://www.gdnonline.com:443/Details/1416967/Man-appeals-sentence-in-BD36,000-laundering-case) |
 | 2026-12-24 | Christmas Day 2026 : What open and closed | 🟡 Low | ⚪ Neutral | [link](https://www.nbcwashington.com/holidays/christmas-day-in-south-florida-2026-whats-open-and-closed/4199859/) |

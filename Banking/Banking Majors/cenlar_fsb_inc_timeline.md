@@ -1,7 +1,7 @@
 # CENLAR FSB INC — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 30, 2026.
+Rolling history of tracked news (last 90 days). Updated December 31, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
-| 2026-10-01 | Top 5 player Ginnie MSR domination drives specialization | 🟡 Low | ⚪ Neutral | [link](https://www.americanbanker.com/news/top-5-players-ginnie-msr-domination-drives-specialization) |
+| — | _No tracked news in the current window._ | — | — | — |

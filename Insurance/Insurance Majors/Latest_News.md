@@ -1,8 +1,8 @@
 # Latest News — Insurance Majors
 
-**Updated:** December 30, 2026  
+**Updated:** December 31, 2026  
 **Accounts tracked:** 81  
-**Accounts with news this cycle:** 8  
+**Accounts with news this cycle:** 6  
 
 ---
 
@@ -11,13 +11,11 @@
 | | Account | Headline | Date | Impact | Sentiment | Triggers | Solution plays | Link |
 |---|---|---|---|---|---|---|---|---|
 | ![](https://www.google.com/s2/favicons?domain=www.wftv.com&sz=32) | **Southern Farm Bureau Life Insurance Co Inc** | Data breach at Southern Farm Bureau Life Insurance | 2026-12-29 | 🔴 High | ⚪ Neutral | Breach | Fabric, Security | [link](https://www.wftv.com/news/local/southern-farm-bureau-life-insurance-investigates-recent-data-breach/UCXHNF3NHVCULINCENGYNCTEFM/) |
-| ![](https://www.google.com/s2/favicons?domain=richmondbizsense.com&sz=32) | **Genworth** | New development year in review : 2026 - Richmond BizSense | 2026-12-30 | 🟡 Low | ⚪ Neutral | — | — | [link](https://richmondbizsense.com/2026/12/30/commercial-real-estate-year-in-review-for-2026/) |
-| ![](https://www.google.com/s2/favicons?domain=globalnews.ca&sz=32) | **BROWN AND BROWN, Inc.** | Remembering the celebrities we lost in 2026 - National | 2026-12-30 | 🟡 Low | ⚪ Neutral | — | — | [link](https://globalnews.ca/news/12206875/celebrities-movie-tv-stars-deaths-2026/) |
-| ![](https://www.google.com/s2/favicons?domain=pursuitist.com&sz=32) | **Loews Corp** | Patrick Mahome Kansas City : Hublot and 1587 Prime | 2026-12-30 | 🟡 Low | ⚪ Neutral | — | — | [link](https://pursuitist.com/patrick-mahomes-kansas-city-hublot/) |
-| ![](https://www.google.com/s2/favicons?domain=www.yumasun.com&sz=32) | **Kemper Corporation** | Arizona struggles to define and regulate microschools | 2026-12-30 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.yumasun.com/news/arizona-struggles-to-define-and-regulate-microschools/article_4208203e-1380-4d57-a049-7f0cb3697c24.html) |
-| ![](https://www.google.com/s2/favicons?domain=www.ghanamma.com&sz=32) | **EQUITABLE** | Echoes Of The Void : When Justice Forgets The Bereaved – Ghanamma . com | 2026-12-30 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.ghanamma.com/2026/12/30/echoes-of-the-void-when-justice-forgets-the-bereaved-50/) |
-| ![](https://www.google.com/s2/favicons?domain=www.kiplinger.com&sz=32) | **Corebridge Financial** | Stocks Drop as Treasury Yields Rise : Stock Market Today | 2026-12-29 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.kiplinger.com/investing/stocks/stocks-drop-as-treasury-yields-rise-stock-market-today) |
-| ![](https://www.google.com/s2/favicons?domain=www.royalgazette.com&sz=32) | **ARCH CAPITAL GROUP LTD** | Abir elects first Bermudian chairman | 2026-12-10 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.royalgazette.com/reinsurance/business/article/20261210/abir-elects-first-bermudian-chairman/) |
+| ![](https://www.google.com/s2/favicons?domain=www.harrismartin.com&sz=32) | **REINSURANCE GROUP OF AMERICA** | Munich Re Asserts Affirmative Defenses in $9M Breach of Contract Action | 2026-12-28 | 🔴 High | ⚪ Neutral | Breach | Security | [link](https://www.harrismartin.com/publications/14/reinsurance/articles/109992/munich-re-asserts-affirmative-defenses-in-9m-breach-of-contract-action/) |
+| ![](https://www.google.com/s2/favicons?domain=www.openpr.com&sz=32) | **RISK STRATEGIES COMPANY** | Enterprise Employee Monitoring App Market to Reach USD 4 . 2 | 2026-12-31 | 🟠 Medium | ⚪ Neutral | — | Copilot | [link](https://www.openpr.com/news/4726552/enterprise-employee-monitoring-app-market-to-reach-usd-4-2) |
+| ![](https://www.google.com/s2/favicons?domain=www.tomsguide.com&sz=32) | **MUTUAL OF OMAHA** | New on Peacock in January 2027 : All the new shows and movies to watch | 2026-12-30 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.tomsguide.com/entertainment/peacock/new-on-peacock-in-january-2027-all-the-new-shows-and-movies-to-watch) |
+| ![](https://www.google.com/s2/favicons?domain=jambands.com&sz=32) | **Kemper Corporation** | Jerry Garcia Band : Heads & Tails Vol . 2 | 2026-12-30 | 🟡 Low | ⚪ Neutral | — | — | [link](https://jambands.com/reviews/jerry-garcia-band-heads-tails-vol-2) |
+| ![](https://www.google.com/s2/favicons?domain=www.wwnytv.com&sz=32) | **AAA INSURANCE GROUP** | Where to find help for Medicare open enrollment | 2026-12-01 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.wwnytv.com/2026/12/01/where-find-help-medicare-open-enrollment/) |
 
 ## Detail
 
@@ -32,76 +30,60 @@ _Microsoft angle:_ Potential Fabric, Security opportunity — align outreach to 
 
 [Read →](https://www.wftv.com/news/local/southern-farm-bureau-life-insurance-investigates-recent-data-breach/UCXHNF3NHVCULINCENGYNCTEFM/)
 
-### Genworth
-**New development year in review : 2026 - Richmond BizSense** — 2026-12-30 — 🟡 Low — ⚪ Neutral
+### REINSURANCE GROUP OF AMERICA
+**Munich Re Asserts Affirmative Defenses in $9M Breach of Contract Action** — 2026-12-28 — 🔴 High — ⚪ Neutral
+
+
+
+_Trigger events:_ Breach  
+_Solution plays:_ Security  
+_Microsoft angle:_ Potential Security opportunity — align outreach to this signal.
+
+[Read →](https://www.harrismartin.com/publications/14/reinsurance/articles/109992/munich-re-asserts-affirmative-defenses-in-9m-breach-of-contract-action/)
+
+### RISK STRATEGIES COMPANY
+**Enterprise Employee Monitoring App Market to Reach USD 4 . 2** — 2026-12-31 — 🟠 Medium — ⚪ Neutral
+
+
+
+_Solution plays:_ Copilot  
+_Microsoft angle:_ Potential Copilot opportunity — align outreach to this signal.
+
+[Read →](https://www.openpr.com/news/4726552/enterprise-employee-monitoring-app-market-to-reach-usd-4-2)
+
+### MUTUAL OF OMAHA
+**New on Peacock in January 2027 : All the new shows and movies to watch** — 2026-12-30 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://richmondbizsense.com/2026/12/30/commercial-real-estate-year-in-review-for-2026/)
-
-### BROWN AND BROWN, Inc.
-**Remembering the celebrities we lost in 2026 - National** — 2026-12-30 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://globalnews.ca/news/12206875/celebrities-movie-tv-stars-deaths-2026/)
-
-### Loews Corp
-**Patrick Mahome Kansas City : Hublot and 1587 Prime** — 2026-12-30 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://pursuitist.com/patrick-mahomes-kansas-city-hublot/)
+[Read →](https://www.tomsguide.com/entertainment/peacock/new-on-peacock-in-january-2027-all-the-new-shows-and-movies-to-watch)
 
 ### Kemper Corporation
-**Arizona struggles to define and regulate microschools** — 2026-12-30 — 🟡 Low — ⚪ Neutral
+**Jerry Garcia Band : Heads & Tails Vol . 2** — 2026-12-30 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.yumasun.com/news/arizona-struggles-to-define-and-regulate-microschools/article_4208203e-1380-4d57-a049-7f0cb3697c24.html)
+[Read →](https://jambands.com/reviews/jerry-garcia-band-heads-tails-vol-2)
 
-### EQUITABLE
-**Echoes Of The Void : When Justice Forgets The Bereaved – Ghanamma . com** — 2026-12-30 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.ghanamma.com/2026/12/30/echoes-of-the-void-when-justice-forgets-the-bereaved-50/)
-
-### Corebridge Financial
-**Stocks Drop as Treasury Yields Rise : Stock Market Today** — 2026-12-29 — 🟡 Low — ⚪ Neutral
+### AAA INSURANCE GROUP
+**Where to find help for Medicare open enrollment** — 2026-12-01 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.kiplinger.com/investing/stocks/stocks-drop-as-treasury-yields-rise-stock-market-today)
-
-### ARCH CAPITAL GROUP LTD
-**Abir elects first Bermudian chairman** — 2026-12-10 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.royalgazette.com/reinsurance/business/article/20261210/abir-elects-first-bermudian-chairman/)
+[Read →](https://www.wwnytv.com/2026/12/01/where-find-help-medicare-open-enrollment/)
 
 ---
 
-<details><summary>Accounts with no material news this cycle (73)</summary>
+<details><summary>Accounts with no material news this cycle (75)</summary>
 
 - American National Insurance Co
 - Berkshire Hathaway Direct Insurance Company
-- MUTUAL OF OMAHA
 - PROSPERITY LIFE GROUP
 - Tokio Marine Group
 - UNITED SERVICES AUTOMOBILE ASSOCIATION (USAA)
@@ -118,11 +100,11 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - NSM Insurance Group
 - PROTECTIVE LIFE CORPORATION
 - ASSURED PARTNERS
+- Genworth
 - LINCOLN NATIONAL CORPORATION
 - TIH Insurance Holdings, LLC
 - Berkshire Hathaway Specialty Insurance Company
 - HARTFORD FIRE INSURANCE COMPANY
-- RISK STRATEGIES COMPANY
 - SELECTIVE INSURANCE
 - VERISK ANALYTICS
 - MASSACHUSETTS MUTUAL LIFE INSURANCE COMPANY
@@ -130,12 +112,12 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - The Hanover Insurance Group
 - USI INSURANCE
 - W R BERKLEY CORPORATION
-- REINSURANCE GROUP OF AMERICA
+- Corebridge Financial
 - Sedgwick Claims Management Services, Inc.
 - Stewart Title Guaranty Company
 - ASURION INSURANCE SERVICES INC
+- BROWN AND BROWN, Inc.
 - MARKEL
-- AAA INSURANCE GROUP
 - Milliman USA
 - STANDARD INSURANCE CO
 - AMERICAN FAMILY CORPORATION
@@ -157,6 +139,7 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - JACKSON NATIONAL LIFE
 - CUNA MUTUAL INSURANCE SOCIETY
 - Jewelers Mutual Insurance
+- Loews Corp
 - OLD REPUBLIC INTERNATIONAL
 - SENTRY INSURANCE A MUTUAL CO
 - FARM BUREAU FINANCIAL SERVICES
@@ -164,11 +147,13 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - LOCKTON INSURANCE AGENCY
 - SHELTER INSURANCE COMPANY
 - AMYNTA GROUP
+- ARCH CAPITAL GROUP LTD
 - C V STARR
 - EVEREST GLOBAL SERVICES
 - NEW YORK LIFE INSURANCE COMPANY
 - QBE REINSURANCE SYDNEY REINSURANCE
 - TRANSATLANTIC REINSURANCE
+- EQUITABLE
 - GUARDIAN LIFE INSURANCE CO
 - National Life Group
 - TRAVELERS PROPERTY & CASUALTY
@@ -176,4 +161,4 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 </details>
 
 ---
-_Auto-generated on December 30, 2026._
+_Auto-generated on December 31, 2026._

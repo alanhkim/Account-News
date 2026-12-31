@@ -1,7 +1,7 @@
 # AUTOBOOKS — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 30, 2026.
+Rolling history of tracked news (last 90 days). Updated December 31, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
-| 2026-10-01 | Things to do in the San Fernando Valley , LA area , Oct . 1 - 9 | 🟡 Low | ⚪ Neutral | [link](https://www.dailynews.com/2026/10/01/things-to-do-in-the-san-fernando-valley-la-area-oct-1-9/) |
+| — | _No tracked news in the current window._ | — | — | — |

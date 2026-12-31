@@ -1,9 +1,10 @@
 # MORNINGSTAR INC — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 30, 2026.
+Rolling history of tracked news (last 90 days). Updated December 31, 2026.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-31 | SpaceX cut off from Claude : Musk says he pulled plug over data | 🟠 Medium | 🔴 Negative | [link](https://www.el-balad.com/17081721) |
 | 2026-12-29 | Healthcare Stocks Had a Great Year . Can They Keep Climbing in 2027 ? | 🟡 Low | ⚪ Neutral | [link](https://www.morningstar.com/markets/healthcare-stocks-had-great-year-can-they-keep-climbing-2027) |
 | 2026-12-27 | Prediction : A $25 , 000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 | 🟡 Low | ⚪ Neutral | [link](https://www.fool.com/investing/2026/12/27/a-25-000-investment-in-nvidia-made-now-will-be-worth-this-much-by-the-end-of-2027/) |
 | 2026-12-22 | Coinbase Global vs . Morningstar : Which Company Is Seeing the Better Revenue Trend ? | 🔴 High | ⚪ Neutral | [link](https://www.fool.com/coverage/charts/2026/12/22/coinbase-global-vs-morningstar-which-company-is-seeing-the-better-revenue-trend/?source=iedfolrf0000001) |

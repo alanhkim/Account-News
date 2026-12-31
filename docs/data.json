@@ -1,22 +1,22 @@
 {
-  "generated": "2026-12-30",
-  "generated_human": "December 30, 2026",
+  "generated": "2026-12-31",
+  "generated_human": "December 31, 2026",
   "counts": {
     "accounts_total": 284,
-    "with_news": 5,
-    "high": 2
+    "with_news": 4,
+    "high": 1
   },
   "verticals": [
     {
       "top": "Banking",
       "sub": "Banking Majors",
-      "count": 3,
+      "count": 1,
       "items": [
         {
-          "account": "RAPID ADVANCE LLC",
-          "title": "AI growth , rising interest rates and more : five charts that underpin the united kingdom economy in 2027",
-          "url": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
-          "date": "2026-12-30",
+          "account": "HUNTINGTON BANCSHARES INC",
+          "title": "AI warnings trigger a push to replace world cryptography",
+          "url": "https://www.moneycontrol.com/world/ai-warnings-trigger-a-push-to-replace-world-s-cryptography-article-14114151.html",
+          "date": "2026-12-31",
           "level": "Medium",
           "summary": "",
           "impact": "Potential Azure AI opportunity — align outreach to this signal.",
@@ -24,42 +24,9 @@
             "Azure AI"
           ],
           "triggers": [],
-          "sentiment": "Positive",
-          "image": "https://i.guim.co.uk/img/media/ec63cb16f445d0edfab5627224295056e3e39a62/1300_0_6501_5203/master/6501.jpg?&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2315c4f9a24e2a2ef76949eb73e98fe1",
-          "favicon": "https://www.google.com/s2/favicons?domain=www.theguardian.com&sz=32"
-        },
-        {
-          "account": "Bloomberg LP",
-          "title": "Dune : Part Three  secures China release after Dalai Lama controversy puts premiere plans in jeopardy",
-          "url": "https://tribune.com.pk/story/2648137/dune-part-three-secures-china-release-after-dalai-lama-controversy-puts-premiere-plans-in-jeopardy",
-          "date": "2026-12-30",
-          "level": "Medium",
-          "summary": "",
-          "impact": "Potential Azure AI opportunity — align outreach to this signal.",
-          "plays": [
-            "Azure AI"
-          ],
-          "triggers": [],
-          "sentiment": "Neutral",
-          "image": "https://i.tribune.com.pk/media/images/timothee-chalamet-dune-31797253476-0/timothee-chalamet-dune-31797253476-0-640x480.webp",
-          "favicon": "https://www.google.com/s2/favicons?domain=tribune.com.pk&sz=32"
-        },
-        {
-          "account": "Datasite",
-          "title": "Best Virtual Data Rooms For Real Estate Transactions # Dubai",
-          "url": "https://www.dubaicityguide.com/site/news/news-details.asp?newsid=80256",
-          "date": "2026-12-27",
-          "level": "Medium",
-          "summary": "",
-          "impact": "Potential Azure AI, Fabric opportunity — align outreach to this signal.",
-          "plays": [
-            "Azure AI",
-            "Fabric"
-          ],
-          "triggers": [],
-          "sentiment": "Neutral",
-          "image": "",
-          "favicon": "https://www.google.com/s2/favicons?domain=www.dubaicityguide.com&sz=32"
+          "sentiment": "Negative",
+          "image": "https://images.moneycontrol.com/static-mcnews/2026/12/20261215152305_AI-Jobs-1.jpg",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.moneycontrol.com&sz=32"
         }
       ]
     },
@@ -72,39 +39,53 @@
     {
       "top": "Capital Market",
       "sub": "Capital Market Majors",
-      "count": 0,
-      "items": []
-    },
-    {
-      "top": "Capital Market",
-      "sub": "Capital Markets Strategic",
       "count": 1,
       "items": [
         {
-          "account": "VANGUARD GROUP INC",
-          "title": "2026 Marked the 50th Anniversary of Vanguard First Index Fund . Here Why Investors Should Keep Buying Low - Cost ETFs in 2027 .",
-          "url": "https://www.fool.com/investing/2026/12/30/2026-marked-the-50th-anniversary-of-vanguard-s-first-index-fund-here-s-why-investors-should-keep-buying-low-cost-etfs-in-2027/?source=iedfolrf0000001",
-          "date": "2026-12-30",
-          "level": "High",
+          "account": "MORNINGSTAR INC",
+          "title": "SpaceX cut off from Claude : Musk says he pulled plug over data",
+          "url": "https://www.el-balad.com/17081721",
+          "date": "2026-12-31",
+          "level": "Medium",
           "summary": "",
           "impact": "Potential Fabric opportunity — align outreach to this signal.",
           "plays": [
             "Fabric"
           ],
-          "triggers": [
-            "M&A"
-          ],
-          "sentiment": "Neutral",
-          "image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/8d981b9b41da1bd2cb967987e9631e19f2b5be2b-2944x1965.jpg",
-          "favicon": "https://www.google.com/s2/favicons?domain=www.fool.com&sz=32"
+          "triggers": [],
+          "sentiment": "Negative",
+          "image": "https://www.el-balad.com/uploads/2026/12/31/spacex-claude-cutoff-20261231-ec82b520_1200w.webp",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.el-balad.com&sz=32"
         }
       ]
     },
     {
+      "top": "Capital Market",
+      "sub": "Capital Markets Strategic",
+      "count": 0,
+      "items": []
+    },
+    {
       "top": "Insurance",
       "sub": "Insurance Majors",
-      "count": 1,
+      "count": 2,
       "items": [
+        {
+          "account": "RISK STRATEGIES COMPANY",
+          "title": "Enterprise Employee Monitoring App Market to Reach USD 4 . 2",
+          "url": "https://www.openpr.com/news/4726552/enterprise-employee-monitoring-app-market-to-reach-usd-4-2",
+          "date": "2026-12-31",
+          "level": "Medium",
+          "summary": "",
+          "impact": "Potential Copilot opportunity — align outreach to this signal.",
+          "plays": [
+            "Copilot"
+          ],
+          "triggers": [],
+          "sentiment": "Neutral",
+          "image": "https://cdn.open-pr.com/L/c/Lc31709230_g.jpg",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.openpr.com&sz=32"
+        },
         {
           "account": "Southern Farm Bureau Life Insurance Co Inc",
           "title": "Data breach at Southern Farm Bureau Life Insurance",
