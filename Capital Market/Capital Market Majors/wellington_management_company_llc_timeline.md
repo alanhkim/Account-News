@@ -1,8 +1,7 @@
 # WELLINGTON MANAGEMENT COMPANY LLC — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 31, 2026.
+Rolling history of tracked news (last 90 days). Updated January 01, 2027.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
 | 2026-11-11 | Gilat Satellite Networks ( NASDAQ : GILT ) Hits New 1 - Year Low on Analyst Downgrade | 🟡 Low | ⚪ Neutral | [link](https://www.tickerreport.com/banking-finance/13658308/gilat-satellite-networks-nasdaqgilt-hits-new-1-year-low-on-analyst-downgrade.html) |
-| 2026-10-02 | First Tracks Biotherapeutics ( NASDAQ : TRAX ) Receives Consensus Rating of  Moderate Buy  from Brokerages | 🟠 Medium | ⚪ Neutral | [link](https://www.tickerreport.com/banking-finance/13605670/first-tracks-biotherapeutics-nasdaqtrax-receives-consensus-rating-of-moderate-buy-from-brokerages.html) |

@@ -1,7 +1,7 @@
 # EXETER FINANCE CORP — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 31, 2026.
+Rolling history of tracked news (last 90 days). Updated January 01, 2027.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
-| 2026-10-02 | While Subprime Auto Loans Default , Their Bonds Somehow Keep Performing | 🟡 Low | ⚪ Neutral | [link](https://www.zerohedge.com/markets/while-subprime-auto-loans-default-their-bonds-somehow-keep-performing) |
+| — | _No tracked news in the current window._ | — | — | — |

@@ -1,8 +1,8 @@
 # Latest News — Banking Majors
 
-**Updated:** December 31, 2026  
+**Updated:** January 01, 2027  
 **Accounts tracked:** 91  
-**Accounts with news this cycle:** 11  
+**Accounts with news this cycle:** 20  
 
 ---
 
@@ -10,39 +10,59 @@
 
 | | Account | Headline | Date | Impact | Sentiment | Triggers | Solution plays | Link |
 |---|---|---|---|---|---|---|---|---|
-| ![](https://www.google.com/s2/favicons?domain=www.dailymail.com&sz=32) | **Experian** | How you can make yourself wealthy in 2027 : JEFF PRESTRIDGE picked a score of investment winners in 2026 ... now he reveals the 12 funds that could deliver stellar , double - digit returns next year | 2026-12-31 | 🔴 High | ⚪ Neutral | M&A | — | [link](https://www.dailymail.com/money/diyinvesting/article-16399931/JEFF-PRESTRIDGE-investment-funds-returns-2027.html) |
-| ![](https://www.google.com/s2/favicons?domain=www.niagarafallsreview.ca&sz=32) | **Bloomberg LP** | Four risks that could turn a 2027 recovery into recession | 2026-12-31 | 🟠 Medium | ⚪ Neutral | — | Security | [link](https://www.niagarafallsreview.ca/business/from-ai-collapses-to-trade-wars-the-four-wild-cards-facing-the-2027-global-economy/article_59fa84c5-b0e8-5bed-8780-1e0efffdc945.html) |
+| ![](https://www.google.com/s2/favicons?domain=tribune.com.pk&sz=32) | **RAPID ADVANCE LLC** | Wars , hacks and the AI race top investor 2027 geopolitical risk watchlist | 2026-12-31 | 🔴 High | ⚪ Neutral | Breach | Azure AI, Security | [link](https://tribune.com.pk/story/2648290/wars-hacks-and-the-ai-race-top-investors-2027-geopolitical-risk-watchlist) |
+| ![](https://www.google.com/s2/favicons?domain=www.theguardian.com&sz=32) | **HEALTHEQUITY INC** | 10 unexpected items you can use your FSA funds on before they disappear in January | 2026-12-27 | 🔴 High | ⚪ Neutral | M&A | — | [link](https://www.theguardian.com/thefilter-us/2026/dec/27/fsa-flexible-spending-account) |
+| ![](https://www.google.com/s2/favicons?domain=www.moneycontrol.com&sz=32) | **FIFTH THIRD BANCORP** | AI warnings trigger a push to replace world cryptography | 2026-12-31 | 🟠 Medium | 🔴 Negative | — | Azure AI | [link](https://www.moneycontrol.com/world/ai-warnings-trigger-a-push-to-replace-world-s-cryptography-article-14114151.html) |
 | ![](https://www.google.com/s2/favicons?domain=www.moneycontrol.com&sz=32) | **HUNTINGTON BANCSHARES INC** | AI warnings trigger a push to replace world cryptography | 2026-12-31 | 🟠 Medium | 🔴 Negative | — | Azure AI | [link](https://www.moneycontrol.com/world/ai-warnings-trigger-a-push-to-replace-world-s-cryptography-article-14114151.html) |
-| ![](https://www.google.com/s2/favicons?domain=www.middleeasteye.net&sz=32) | **HILLTOP HOLDINGS** | The rise of Israel radical right : A warning issued 30 years ago | 2026-12-31 | 🟡 Low | 🔴 Negative | — | — | [link](https://www.middleeasteye.net/news/rise-israel-radical-right-warning-issued-30-years-ago) |
-| ![](https://www.google.com/s2/favicons?domain=www.el-balad.com&sz=32) | **Guaranteed Rate Inc** | Student Loan Forgiveness News : PSLF payment counts changed for some borrowers | 2026-12-30 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.el-balad.com/17081452) |
+| ![](https://www.google.com/s2/favicons?domain=www.aol.com&sz=32) | **FACTSET RESEARCH SYSTEMS** | Warren Buffett Playbook for Stock Market Crashes : How to Apply It to AI Stocks | 2026-12-28 | 🟠 Medium | ⚪ Neutral | — | Azure AI | [link](https://www.aol.com/articles/warren-buffetts-playbook-stock-market-165001000.html) |
+| ![](https://www.google.com/s2/favicons?domain=whp580.iheart.com&sz=32) | **Bloomberg LP** | Census Bureau : U . S . Population Decline Begins In 2027 | 2027-01-01 | 🟡 Low | 🔴 Negative | — | — | [link](https://whp580.iheart.com/content/2027-01-01-census-bureau-us-population-decline-begins-in-2027/) |
+| ![](https://www.google.com/s2/favicons?domain=www.jpost.com:443&sz=32) | **Alight** | Carry on : Israel divisions run deep , but progress continues | 2027-01-01 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.jpost.com:443/jerusalem-report/article-919647) |
+| ![](https://www.google.com/s2/favicons?domain=www.cubaheadlines.com&sz=32) | **WESTERN UNION** | Are Remittances to Cuba Still Arriving After the Attack ? Which Channels Are Open and Which Are Not | 2027-01-01 | 🟡 Low | 🔴 Negative | — | — | [link](https://www.cubaheadlines.com/articles/349761) |
+| ![](https://www.google.com/s2/favicons?domain=fortune.com&sz=32) | **FANNIE MAE** | Current refi mortgage rates report for Jan . 1 , 2027 | 2027-01-01 | 🟡 Low | ⚪ Neutral | — | — | [link](https://fortune.com/article/current-refi-mortgage-rates-01-01-2027/) |
+| ![](https://www.google.com/s2/favicons?domain=www.thecolumbiastar.com&sz=32) | **Midland Credit Management** | Master Sales - Columbia Star | 2026-12-31 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.thecolumbiastar.com/articles/masters-sales-319/) |
+| ![](https://www.google.com/s2/favicons?domain=www.ksl.com:443&sz=32) | **MOUNTAIN AMERICA CREDIT UNION** | Man accused of cashing forged $23K check may be part of larger  vishing  scam | 2026-12-31 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.ksl.com:443/article/51655591/man-accused-of-cashing-forged-23k-check-may-be-part-of-larger-vishing-scam) |
+| ![](https://www.google.com/s2/favicons?domain=www.ksl.com:443&sz=32) | **ZIONS BANK CORPORATION** | What was Utah top 2026 storyline ? Affordability , according to you | 2026-12-31 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.ksl.com:443/article/51655676/what-was-utahs-top-2026-storyline-affordability-according-to-you) |
+| ![](https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=32) | **COMERICA INC** | The 20 Largest Banks in the U . S . | 2026-12-31 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.cnbc.com/select/largest-banks-in-the-us/) |
+| ![](https://www.google.com/s2/favicons?domain=www.thecolumbiastar.com&sz=32) | **FREEDOM MORTGAGE CORPORATION** | Master Sales - Columbia Star | 2026-12-31 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.thecolumbiastar.com/articles/masters-sales-319/) |
+| ![](https://www.google.com/s2/favicons?domain=www.rollingstone.com&sz=32) | **loanDepot** | NHL Winter Classic 2027 Livestream Utah vs Colorado Hockey Online Free | 2026-12-31 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.rollingstone.com/tv-movies/tv-movie-news/watch-nhl-winter-classic-livestream-mammoth-avalanche-free-1235684686/) |
+| ![](https://www.google.com/s2/favicons?domain=www.aol.com&sz=32) | **NATIONSTAR MORTGAGE** | 3 Companies That May Owe You Money | 2026-12-30 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.aol.com/articles/3-companies-may-owe-money-140043000.html) |
 | ![](https://www.google.com/s2/favicons?domain=fortworthbusiness.com&sz=32) | **ARVEST BANK GROUP** | GATEWAY FIRST BANK TAPS WELLS FARGO VETERAN BRICE KING TO HELP LEAD GROWTH IN OKLAHOMA AND TEXAS | 2026-12-30 | 🟡 Low | 🟢 Positive | — | — | [link](https://fortworthbusiness.com/banking/gateway-first-bank-taps-wells-fargo-veteran-brice-king-to-help-lead-growth-in-oklahoma-and-texas/) |
-| ![](https://www.google.com/s2/favicons?domain=www.lifenews.com&sz=32) | **REGIONS FINANCIAL CORPORATION** | New Mexico $139 . 9 Million Abortion Industry is Killing Thousands of Babies | 2026-12-29 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.lifenews.com/2026/12/29/new-mexicos-139-9-million-abortion-industry-is-killing-thousands-of-babies/) |
-| ![](https://www.google.com/s2/favicons?domain=www.agweek.com&sz=32) | **NELNET** | Nebraska startup sampling found PRRS days before rope testing | 2026-12-29 | 🟡 Low | 🟢 Positive | — | — | [link](https://www.agweek.com/livestock/hogs/nebraska-startups-sampling-found-prrs-days-before-rope-testing) |
-| ![](https://www.google.com/s2/favicons?domain=baltimoretimes-online.com&sz=32) | **FREEDOM MORTGAGE CORPORATION** | Baltimore Amauri Polydor brings St . Frances roots to Military Bowl | 2026-12-29 | 🟡 Low | ⚪ Neutral | — | — | [link](https://baltimoretimes-online.com/detail/baltimores-amauri-polydor-brings-st-frances-roots-to-military-bowl-6115) |
+| ![](https://www.google.com/s2/favicons?domain=www.mirror.co.uk&sz=32) | **Jack Henry & Associates Inc.** | Trapped boy holding onto Welsh mountain with one hand saved after incredible stroke of luck | 2026-12-30 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.mirror.co.uk/news/uk-news/trapped-boy-holding-onto-welsh-38023165) |
 | ![](https://www.google.com/s2/favicons?domain=www.wsbtv.com&sz=32) | **FIRST HORIZON BANK** | Bank robbery suspects caught with twins in car - WSB - TV Channel 2 | 2026-12-29 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.wsbtv.com/news/local/georgia-deputies-arrest-bank-robbery-suspects-then-discover-infant-twins-inside-stolen-vehicle/FKIC5YNOGZHSRNVITLRDTSHYM4/) |
-| ![](https://www.google.com/s2/favicons?domain=www.palatkadailynews.com&sz=32) | **South State Bank** | Community pillars named grand marshals - Palatka Daily News | 2026-12-02 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.palatkadailynews.com/articles/featured-stories/community-pillars-named-grand-marshals/) |
+| ![](https://www.google.com/s2/favicons?domain=www.3blmedia.com&sz=32) | **KeyCorp** | A Fresh Start for Your Finances | 2026-12-29 | 🟡 Low | ⚪ Neutral | — | — | [link](https://www.3blmedia.com/news/fresh-start-your-finances-new-year-new-fraud-fighting-habits-keybank) |
 
 ## Detail
 
-### Experian
-**How you can make yourself wealthy in 2027 : JEFF PRESTRIDGE picked a score of investment winners in 2026 ... now he reveals the 12 funds that could deliver stellar , double - digit returns next year** — 2026-12-31 — 🔴 High — ⚪ Neutral
+### RAPID ADVANCE LLC
+**Wars , hacks and the AI race top investor 2027 geopolitical risk watchlist** — 2026-12-31 — 🔴 High — ⚪ Neutral
+
+
+
+_Trigger events:_ Breach  
+_Solution plays:_ Azure AI, Security  
+_Microsoft angle:_ Potential Azure AI, Security opportunity — align outreach to this signal.
+
+[Read →](https://tribune.com.pk/story/2648290/wars-hacks-and-the-ai-race-top-investors-2027-geopolitical-risk-watchlist)
+
+### HEALTHEQUITY INC
+**10 unexpected items you can use your FSA funds on before they disappear in January** — 2026-12-27 — 🔴 High — ⚪ Neutral
 
 
 
 _Trigger events:_ M&A  
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.dailymail.com/money/diyinvesting/article-16399931/JEFF-PRESTRIDGE-investment-funds-returns-2027.html)
+[Read →](https://www.theguardian.com/thefilter-us/2026/dec/27/fsa-flexible-spending-account)
 
-### Bloomberg LP
-**Four risks that could turn a 2027 recovery into recession** — 2026-12-31 — 🟠 Medium — ⚪ Neutral
+### FIFTH THIRD BANCORP
+**AI warnings trigger a push to replace world cryptography** — 2026-12-31 — 🟠 Medium — 🔴 Negative
 
 
 
-_Solution plays:_ Security  
-_Microsoft angle:_ Potential Security opportunity — align outreach to this signal.
+_Solution plays:_ Azure AI  
+_Microsoft angle:_ Potential Azure AI opportunity — align outreach to this signal.
 
-[Read →](https://www.niagarafallsreview.ca/business/from-ai-collapses-to-trade-wars-the-four-wild-cards-facing-the-2027-global-economy/article_59fa84c5-b0e8-5bed-8780-1e0efffdc945.html)
+[Read →](https://www.moneycontrol.com/world/ai-warnings-trigger-a-push-to-replace-world-s-cryptography-article-14114151.html)
 
 ### HUNTINGTON BANCSHARES INC
 **AI warnings trigger a push to replace world cryptography** — 2026-12-31 — 🟠 Medium — 🔴 Negative
@@ -54,23 +74,114 @@ _Microsoft angle:_ Potential Azure AI opportunity — align outreach to this sig
 
 [Read →](https://www.moneycontrol.com/world/ai-warnings-trigger-a-push-to-replace-world-s-cryptography-article-14114151.html)
 
-### HILLTOP HOLDINGS
-**The rise of Israel radical right : A warning issued 30 years ago** — 2026-12-31 — 🟡 Low — 🔴 Negative
+### FACTSET RESEARCH SYSTEMS
+**Warren Buffett Playbook for Stock Market Crashes : How to Apply It to AI Stocks** — 2026-12-28 — 🟠 Medium — ⚪ Neutral
+
+
+
+_Solution plays:_ Azure AI  
+_Microsoft angle:_ Potential Azure AI opportunity — align outreach to this signal.
+
+[Read →](https://www.aol.com/articles/warren-buffetts-playbook-stock-market-165001000.html)
+
+### Bloomberg LP
+**Census Bureau : U . S . Population Decline Begins In 2027** — 2027-01-01 — 🟡 Low — 🔴 Negative
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.middleeasteye.net/news/rise-israel-radical-right-warning-issued-30-years-ago)
+[Read →](https://whp580.iheart.com/content/2027-01-01-census-bureau-us-population-decline-begins-in-2027/)
 
-### Guaranteed Rate Inc
-**Student Loan Forgiveness News : PSLF payment counts changed for some borrowers** — 2026-12-30 — 🟡 Low — ⚪ Neutral
+### Alight
+**Carry on : Israel divisions run deep , but progress continues** — 2027-01-01 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.el-balad.com/17081452)
+[Read →](https://www.jpost.com:443/jerusalem-report/article-919647)
+
+### WESTERN UNION
+**Are Remittances to Cuba Still Arriving After the Attack ? Which Channels Are Open and Which Are Not** — 2027-01-01 — 🟡 Low — 🔴 Negative
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.cubaheadlines.com/articles/349761)
+
+### FANNIE MAE
+**Current refi mortgage rates report for Jan . 1 , 2027** — 2027-01-01 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://fortune.com/article/current-refi-mortgage-rates-01-01-2027/)
+
+### Midland Credit Management
+**Master Sales - Columbia Star** — 2026-12-31 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.thecolumbiastar.com/articles/masters-sales-319/)
+
+### MOUNTAIN AMERICA CREDIT UNION
+**Man accused of cashing forged $23K check may be part of larger  vishing  scam** — 2026-12-31 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.ksl.com:443/article/51655591/man-accused-of-cashing-forged-23k-check-may-be-part-of-larger-vishing-scam)
+
+### ZIONS BANK CORPORATION
+**What was Utah top 2026 storyline ? Affordability , according to you** — 2026-12-31 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.ksl.com:443/article/51655676/what-was-utahs-top-2026-storyline-affordability-according-to-you)
+
+### COMERICA INC
+**The 20 Largest Banks in the U . S .** — 2026-12-31 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.cnbc.com/select/largest-banks-in-the-us/)
+
+### FREEDOM MORTGAGE CORPORATION
+**Master Sales - Columbia Star** — 2026-12-31 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.thecolumbiastar.com/articles/masters-sales-319/)
+
+### loanDepot
+**NHL Winter Classic 2027 Livestream Utah vs Colorado Hockey Online Free** — 2026-12-31 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.rollingstone.com/tv-movies/tv-movie-news/watch-nhl-winter-classic-livestream-mammoth-avalanche-free-1235684686/)
+
+### NATIONSTAR MORTGAGE
+**3 Companies That May Owe You Money** — 2026-12-30 — 🟡 Low — ⚪ Neutral
+
+
+
+_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
+
+[Read →](https://www.aol.com/articles/3-companies-may-owe-money-140043000.html)
 
 ### ARVEST BANK GROUP
 **GATEWAY FIRST BANK TAPS WELLS FARGO VETERAN BRICE KING TO HELP LEAD GROWTH IN OKLAHOMA AND TEXAS** — 2026-12-30 — 🟡 Low — 🟢 Positive
@@ -81,32 +192,14 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 
 [Read →](https://fortworthbusiness.com/banking/gateway-first-bank-taps-wells-fargo-veteran-brice-king-to-help-lead-growth-in-oklahoma-and-texas/)
 
-### REGIONS FINANCIAL CORPORATION
-**New Mexico $139 . 9 Million Abortion Industry is Killing Thousands of Babies** — 2026-12-29 — 🟡 Low — ⚪ Neutral
+### Jack Henry & Associates Inc.
+**Trapped boy holding onto Welsh mountain with one hand saved after incredible stroke of luck** — 2026-12-30 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.lifenews.com/2026/12/29/new-mexicos-139-9-million-abortion-industry-is-killing-thousands-of-babies/)
-
-### NELNET
-**Nebraska startup sampling found PRRS days before rope testing** — 2026-12-29 — 🟡 Low — 🟢 Positive
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://www.agweek.com/livestock/hogs/nebraska-startups-sampling-found-prrs-days-before-rope-testing)
-
-### FREEDOM MORTGAGE CORPORATION
-**Baltimore Amauri Polydor brings St . Frances roots to Military Bowl** — 2026-12-29 — 🟡 Low — ⚪ Neutral
-
-
-
-_Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
-
-[Read →](https://baltimoretimes-online.com/detail/baltimores-amauri-polydor-brings-st-frances-roots-to-military-bowl-6115)
+[Read →](https://www.mirror.co.uk/news/uk-news/trapped-boy-holding-onto-welsh-38023165)
 
 ### FIRST HORIZON BANK
 **Bank robbery suspects caught with twins in car - WSB - TV Channel 2** — 2026-12-29 — 🟡 Low — ⚪ Neutral
@@ -117,25 +210,25 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 
 [Read →](https://www.wsbtv.com/news/local/georgia-deputies-arrest-bank-robbery-suspects-then-discover-infant-twins-inside-stolen-vehicle/FKIC5YNOGZHSRNVITLRDTSHYM4/)
 
-### South State Bank
-**Community pillars named grand marshals - Palatka Daily News** — 2026-12-02 — 🟡 Low — ⚪ Neutral
+### KeyCorp
+**A Fresh Start for Your Finances** — 2026-12-29 — 🟡 Low — ⚪ Neutral
 
 
 
 _Microsoft angle:_ Account-planning context; no direct solution-play signal detected.
 
-[Read →](https://www.palatkadailynews.com/articles/featured-stories/community-pillars-named-grand-marshals/)
+[Read →](https://www.3blmedia.com/news/fresh-start-your-finances-new-year-new-fraud-fighting-habits-keybank)
 
 ---
 
-<details><summary>Accounts with no material news this cycle (80)</summary>
+<details><summary>Accounts with no material news this cycle (71)</summary>
 
+- REGIONS FINANCIAL CORPORATION
 - REPUBLIC FINANCE
 - Simmons First National Bank Corporation
 - Advisor360
 - defi Auto, LLC
 - Global Payments
-- RAPID ADVANCE LLC
 - Sagent M&C, LLC
 - Versana LLC
 - APPLIED SYSTEMS INC
@@ -146,36 +239,34 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - BAYVIEW FINANCIAL
 - Eastdil Secured, L.L.C.
 - FNB CORPORATION
+- South State Bank
 - State Employees Credit Union
 - SYNOVUS FINANCIAL CORP
-- Alight
 - DOVENMUEHLE MORTGAGE INC
 - OneMain Financial
 - Rock Holding Inc.
 - Select Portfolio Servicing, Inc.
+- Experian
+- NELNET
 - Caliber Funding LLC
 - FHLB OF DALLAS
 - FROST NATIONAL BANK
-- NATIONSTAR MORTGAGE
+- HILLTOP HOLDINGS
 - Texas Capital Bank
 - WOODFOREST NATIONAL BANK
 - CARRINGTON MORTGAGE SERVICE
 - EAST WEST BANCORP INC
-- Midland Credit Management
 - MORTGAGE RESEARCH CENTER
 - PINNACLE BANK
 - UNITED MISSOURI BANCSHARES INC
-- WESTERN UNION
 - BCU
-- MOUNTAIN AMERICA CREDIT UNION
+- Guaranteed Rate Inc
 - Old National Bancorp
 - TRANS UNION CORPORATION
 - Wintrust Financial Corporation
-- ZIONS BANK CORPORATION
 - Co-op Financial Services
 - EXETER FINANCE CORP
 - Movement Mortgage
-- COMERICA INC
 - FAIRWAY MORTGAGE ACCOUNT OFC
 - GREYSTONE SERVICING CORP
 - Navient
@@ -187,20 +278,13 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 - Synchrony Financial
 - WEBSTER BANK
 - Edfinancial Services
-- FIFTH THIRD BANCORP
-- KeyCorp
 - Boeing Employees Credit Union
 - Columbia Banking System, Inc.
 - CU DIRECT LENDING (CUDL Technology Center)
 - FIRST TECHNOLOGY CREDIT UNION
-- HEALTHEQUITY INC
-- loanDepot
 - DUCK CREEK TECHNOLOGIES INC
 - Elevate Credit
-- FACTSET RESEARCH SYSTEMS
 - GREEN DOT CORPORATION
-- Jack Henry & Associates Inc.
-- FANNIE MAE
 - FIRST CITIZENS BANK & TRUST COMPANY
 - LENDINGTREE.COM
 - VYSTAR CREDIT UNION
@@ -214,4 +298,4 @@ _Microsoft angle:_ Account-planning context; no direct solution-play signal dete
 </details>
 
 ---
-_Auto-generated on December 31, 2026._
+_Auto-generated on January 01, 2027._

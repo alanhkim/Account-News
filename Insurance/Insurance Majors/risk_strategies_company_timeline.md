@@ -1,6 +1,6 @@
 # RISK STRATEGIES COMPANY — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 31, 2026.
+Rolling history of tracked news (last 90 days). Updated January 01, 2027.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
@@ -10,4 +10,3 @@ Rolling history of tracked news (last 90 days). Updated December 31, 2026.
 | 2026-12-03 | How aviation war risk cover survived the Middle East conflict intact | 🟠 Medium | ⚪ Neutral | [link](https://www.insurancebusinessmag.com/us/news/risk-management/how-aviation-risk-cover-survived-the-middle-east-conflict-intact-599783.aspx) |
 | 2026-12-02 | Physical Conference - Lithium Downstream Summit 2026 - Canadian Mining Journal | 🟡 Low | ⚪ Neutral | [link](https://www.canadianminingjournal.com/event/physical-conference-lithium-downstream-summit-2026/) |
 | 2026-11-12 | How the U . S . Dollar Changing Role Affects Global Trade | 🟡 Low | ⚪ Neutral | [link](https://www.phillyvoice.com/us-dollar-global-trade-foreign-exchange-businesses-0599988/) |
-| 2026-10-02 | Women , Peace , Security and Climate Change in Arab Region | 🟠 Medium | ⚪ Neutral | [link](https://www.miragenews.com/women-peace-security-and-climate-change-in-arab-1754255/) |

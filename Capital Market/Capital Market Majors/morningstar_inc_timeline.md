@@ -1,6 +1,6 @@
 # MORNINGSTAR INC — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 31, 2026.
+Rolling history of tracked news (last 90 days). Updated January 01, 2027.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
@@ -14,4 +14,3 @@ Rolling history of tracked news (last 90 days). Updated December 31, 2026.
 | 2026-12-02 | SEC says proxy voting is optional for advisers with passive clients | 🟠 Medium | ⚪ Neutral | [link](https://www.investmentnews.com/regulation-legal-compliance/sec-says-proxy-voting-is-optional-for-advisers-with-passive-clients/269296) |
 | 2026-11-30 | New dramas , archival docs , and classics light up Jerusalem Jewish Film Festival | 🟡 Low | 🟢 Positive | [link](http://www.jpost.com/israel-news/culture/article-916660) |
 | 2026-11-12 | GQG Partners Shares Extend Rout to New Record Low After $17 . 7 Billion October Funds Plunge Rattles Investors | 🔴 High | 🟢 Positive | [link](https://www.ibtimes.com.au/gqg-partners-shares-record-low-funds-management-fall-1878456) |
-| 2026-10-02 | Dividend Growth for the Next Decade Starts With These 3 ETFs | 🔴 High | 🟢 Positive | [link](https://247wallst.com/investing/etf/2026/10/01/dividend-growth-for-the-next-decade-starts-with-these-3-etfs/) |

@@ -1,9 +1,10 @@
 # MORGAN STANLEY — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 31, 2026.
+Rolling history of tracked news (last 90 days). Updated January 01, 2027.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2027-01-01 | Wall Street stocks fell , but 8 top executives are unlocking $3 . 2 billion in bonuses | 🟡 Low | 🔴 Negative | [link](https://www.moneycontrol.com/news/business/wall-street-stocks-fell-but-8-top-executives-are-unlocking-3-2-billion-in-bonuses-14115101.html) |
 | 2026-12-23 | MasTec Board Member Robert Dwyer To Retire After 22 Years Of Service | 🟡 Low | ⚪ Neutral | [link](https://www.finanzen.ch/nachrichten/aktien/mastec-board-member-robert-dwyer-to-retire-after-22-years-of-service-1036851637) |
 | 2026-12-17 | OpenAI faces resistance from banks in bid for additional credit , sources say | 🟠 Medium | ⚪ Neutral | [link](https://jamaica-gleaner.com/article/business/20261217/openai-faces-resistance-banks-bid-additional-credit-sources-say) |
 | 2026-12-09 | EU Merger Rules Shift Power Toward Big Buyers | 🔴 High | ⚪ Neutral | [link](https://gfmag.com/capital-raising-corporate-finance/eu-merger-rules-shift-power-toward-big-buyers/) |

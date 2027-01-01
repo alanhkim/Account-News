@@ -1,9 +1,10 @@
 # S&P Global — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 31, 2026.
+Rolling history of tracked news (last 90 days). Updated January 01, 2027.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2027-01-01 | Energy - driven inflation to moderate in 2027 , particularly in second half : S & P Global | 🟡 Low | ⚪ Neutral | [link](http://www.arabherald.com/news/279537076/energy-driven-inflation-to-moderate-in-2027-particularly-in-second-half-sp-global) |
 | 2026-12-28 | Why Seaports Need More And Smarter Investment To Sustain Jobs \ | Hellenic Shipping News Worldwide | 🟡 Low | ⚪ Neutral | [link](https://www.hellenicshippingnews.com/why-seaports-need-more-and-smarter-investment-to-sustain-jobs/) |
 | 2026-12-23 | World shares are mixed after chip stocks sank on Wall Street , while Brent crude falls 3 % | 🟡 Low | ⚪ Neutral | [link](https://www.sandiegouniontribune.com/2026/12/23/wall-street-chip-stocks-crude-prices/) |
 | 2026-12-19 | Op - Ed : Software vs Bootware | 🟡 Low | ⚪ Neutral | [link](https://www.mining.com/op-ed-software-vs-bootware/) |

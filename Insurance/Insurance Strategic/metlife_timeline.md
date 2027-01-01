@@ -1,6 +1,6 @@
 # Metlife — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 31, 2026.
+Rolling history of tracked news (last 90 days). Updated January 01, 2027.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
@@ -14,4 +14,3 @@ Rolling history of tracked news (last 90 days). Updated December 31, 2026.
 | 2026-12-02 | Govt Mule Two - Night Stand At Capitol Theatre December 28 - 29 | 🟡 Low | ⚪ Neutral | [link](https://i95rock.com/ixp/79/p/govt-mule-capitol-theatre-2026/) |
 | 2026-12-01 | 49ers optimistic QB Purdy will return to practice this week | 🟡 Low | ⚪ Neutral | [link](https://abc7news.com/post/49ers-optimistic-qb-purdy-will-return-practice-week/20104182/) |
 | 2026-11-20 | Macklemore Pledges  Where Is Our Love  Proceeds To Gaza Mothers And Children | 🟡 Low | ⚪ Neutral | [link](https://allhiphop.com/news/macklemore-pledges-where-is-our-love-proceeds-to-gaza-mothers-and-children/) |
-| 2026-10-02 | Bono Says Ed Sheeran Didnt Want to Get Into Politics on U2 Song :  I Just Want To Keep My Thing Free | 🟡 Low | ⚪ Neutral | [link](https://www.ibtimes.co.uk/bono-ed-sheeran-u2-political-collaboration-1823277) |

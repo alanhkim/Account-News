@@ -1,9 +1,10 @@
 # JPMORGAN CHASE — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 31, 2026.
+Rolling history of tracked news (last 90 days). Updated January 01, 2027.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2027-01-01 | What Open and Closed Today , New Year Day 2027 ? Starbucks , McDonald , Walmart , Banks , Mail and Pharmacies | 🟡 Low | ⚪ Neutral | [link](https://www.ibtimes.com.au/new-years-day-2027-whats-open-closed-1882640) |
 | 2026-12-27 | WhatsApp Begins Quantum - Proofing Private Chats as Meta Races to Block Hackers Who Steal Messages for Later | 🔴 High | ⚪ Neutral | [link](https://www.ibtimes.com.au/whatsapp-quantum-resistant-encryption-rollout-1882024) |
 | 2026-12-22 | JPMorgan Just Revealed Its Top Stock Picks for 2027 . Here Are My 3 Favorites | 🟡 Low | ⚪ Neutral | [link](https://www.fool.com/investing/2026/12/22/jpmorgan-just-revealed-its-top-stock-picks-for-2027-here-are-my-3-favorites/?source=iedfolrf0000001) |
 | 2026-12-19 | Goldman banker rakes in Pentagon deals creating trouble for his firm | 🔴 High | ⚪ Neutral | [link](https://www.mining.com/web/goldman-banker-rakes-in-pentagon-deals-creating-trouble-for-his-firm/) |

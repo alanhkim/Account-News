@@ -1,9 +1,10 @@
 # Bloomberg LP — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 31, 2026.
+Rolling history of tracked news (last 90 days). Updated January 01, 2027.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2027-01-01 | Census Bureau : U . S . Population Decline Begins In 2027 | 🟡 Low | 🔴 Negative | [link](https://whp580.iheart.com/content/2027-01-01-census-bureau-us-population-decline-begins-in-2027/) |
 | 2026-12-31 | Four risks that could turn a 2027 recovery into recession | 🟠 Medium | ⚪ Neutral | [link](https://www.niagarafallsreview.ca/business/from-ai-collapses-to-trade-wars-the-four-wild-cards-facing-the-2027-global-economy/article_59fa84c5-b0e8-5bed-8780-1e0efffdc945.html) |
 | 2026-12-30 | Dune : Part Three  secures China release after Dalai Lama controversy puts premiere plans in jeopardy | 🟠 Medium | ⚪ Neutral | [link](https://tribune.com.pk/story/2648137/dune-part-three-secures-china-release-after-dalai-lama-controversy-puts-premiere-plans-in-jeopardy) |
 | 2026-12-29 | These 5 Pokemon cards could earn you thousands – never throw them away | 🟡 Low | ⚪ Neutral | [link](https://www.dailystar.co.uk/real-life/5-pokemon-cards-could-earn-38000745) |

@@ -1,9 +1,10 @@
 # First Advantage Corporation — News Timeline
 
-Rolling history of tracked news (last 90 days). Updated December 31, 2026.
+Rolling history of tracked news (last 90 days). Updated January 01, 2027.
 
 | Date | Headline | Impact | Sentiment | Link |
 |---|---|---|---|---|
+| 2026-12-31 | Modelling Microphone Market Insights 2026 - 2032 : Future | 🟠 Medium | ⚪ Neutral | [link](https://www.openpr.com/news/4726681/modelling-microphone-market-insights-2026-2032-future) |
 | 2026-12-29 | How to tax the AI economy \ | Hellenic Shipping News Worldwide | 🟠 Medium | ⚪ Neutral | [link](https://www.hellenicshippingnews.com/how-to-tax-the-ai-economy/) |
 | 2026-12-21 | DRL falls 4 % as USFDA issues CRL for Abatacept ; Emkay sees  minor setback | 🟡 Low | ⚪ Neutral | [link](https://www.business-standard.com/markets/news/drl-falls-4-as-usfda-issues-crl-for-abatacept-emkay-sees-minor-setback-126122100136_1.html) |
 | 2026-12-02 | Rethinking strategy when business advantage is fleeting | 🟡 Low | ⚪ Neutral | [link](https://www.standardmedia.co.ke/business/opinion/article/2001563475/rethinking-strategy-when-business-advantage-is-fleeting) |

@@ -1,17 +1,52 @@
 {
-  "generated": "2026-12-31",
-  "generated_human": "December 31, 2026",
+  "generated": "2027-01-01",
+  "generated_human": "January 01, 2027",
   "counts": {
     "accounts_total": 284,
-    "with_news": 4,
-    "high": 1
+    "with_news": 10,
+    "high": 2
   },
   "verticals": [
     {
       "top": "Banking",
       "sub": "Banking Majors",
-      "count": 1,
+      "count": 4,
       "items": [
+        {
+          "account": "RAPID ADVANCE LLC",
+          "title": "Wars , hacks and the AI race top investor 2027 geopolitical risk watchlist",
+          "url": "https://tribune.com.pk/story/2648290/wars-hacks-and-the-ai-race-top-investors-2027-geopolitical-risk-watchlist",
+          "date": "2026-12-31",
+          "level": "High",
+          "summary": "",
+          "impact": "Potential Azure AI, Security opportunity — align outreach to this signal.",
+          "plays": [
+            "Azure AI",
+            "Security"
+          ],
+          "triggers": [
+            "Breach"
+          ],
+          "sentiment": "Neutral",
+          "image": "https://i.tribune.com.pk/media/images/copy-of-untitled-2025-04-10t150007-1441744279211-0/copy-of-untitled-2025-04-10t150007-1441744279211-0-640x480.webp",
+          "favicon": "https://www.google.com/s2/favicons?domain=tribune.com.pk&sz=32"
+        },
+        {
+          "account": "FIFTH THIRD BANCORP",
+          "title": "AI warnings trigger a push to replace world cryptography",
+          "url": "https://www.moneycontrol.com/world/ai-warnings-trigger-a-push-to-replace-world-s-cryptography-article-14114151.html",
+          "date": "2026-12-31",
+          "level": "Medium",
+          "summary": "",
+          "impact": "Potential Azure AI opportunity — align outreach to this signal.",
+          "plays": [
+            "Azure AI"
+          ],
+          "triggers": [],
+          "sentiment": "Negative",
+          "image": "https://images.moneycontrol.com/static-mcnews/2026/12/20261215152305_AI-Jobs-1.jpg",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.moneycontrol.com&sz=32"
+        },
         {
           "account": "HUNTINGTON BANCSHARES INC",
           "title": "AI warnings trigger a push to replace world cryptography",
@@ -27,6 +62,22 @@
           "sentiment": "Negative",
           "image": "https://images.moneycontrol.com/static-mcnews/2026/12/20261215152305_AI-Jobs-1.jpg",
           "favicon": "https://www.google.com/s2/favicons?domain=www.moneycontrol.com&sz=32"
+        },
+        {
+          "account": "FACTSET RESEARCH SYSTEMS",
+          "title": "Warren Buffett Playbook for Stock Market Crashes : How to Apply It to AI Stocks",
+          "url": "https://www.aol.com/articles/warren-buffetts-playbook-stock-market-165001000.html",
+          "date": "2026-12-28",
+          "level": "Medium",
+          "summary": "",
+          "impact": "Potential Azure AI opportunity — align outreach to this signal.",
+          "plays": [
+            "Azure AI"
+          ],
+          "triggers": [],
+          "sentiment": "Neutral",
+          "image": "https://hermes.media.transform.aol.com/451b1d2f7ee671b478f0c79d2d59b098a88f2a9b/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/12/28/f8dcdb6c-24f9-3157-aecc-db1a72f37f5f/efb57912-ba44-4bf2-94d9-05db154bc510.jpg",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.aol.com&sz=32"
         }
       ]
     },
@@ -39,12 +90,12 @@
     {
       "top": "Capital Market",
       "sub": "Capital Market Majors",
-      "count": 1,
+      "count": 2,
       "items": [
         {
-          "account": "MORNINGSTAR INC",
-          "title": "SpaceX cut off from Claude : Musk says he pulled plug over data",
-          "url": "https://www.el-balad.com/17081721",
+          "account": "First Advantage Corporation",
+          "title": "Modelling Microphone Market Insights 2026 - 2032 : Future",
+          "url": "https://www.openpr.com/news/4726681/modelling-microphone-market-insights-2026-2032-future",
           "date": "2026-12-31",
           "level": "Medium",
           "summary": "",
@@ -53,9 +104,28 @@
             "Fabric"
           ],
           "triggers": [],
-          "sentiment": "Negative",
-          "image": "https://www.el-balad.com/uploads/2026/12/31/spacex-claude-cutoff-20261231-ec82b520_1200w.webp",
-          "favicon": "https://www.google.com/s2/favicons?domain=www.el-balad.com&sz=32"
+          "sentiment": "Neutral",
+          "image": "https://cdn.open-pr.com/L/c/Lc31514948_g.jpg",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.openpr.com&sz=32"
+        },
+        {
+          "account": "BROWN BROTHERS HARRIMAN AND COMPANY",
+          "title": "Global Custodian most read stories of 2026 part two : Leadership moves , a custody shake - up and the AI race",
+          "url": "https://www.globalcustodian.com/global-custodians-most-read-stories-of-2026-part-two-leadership-moves-a-custody-shake-up-and-the-ai-race/",
+          "date": "2026-12-30",
+          "level": "Medium",
+          "summary": "",
+          "impact": "Potential Azure AI, Security opportunity — align outreach to this signal.",
+          "plays": [
+            "Azure AI",
+            "Security"
+          ],
+          "triggers": [
+            "CxO Change"
+          ],
+          "sentiment": "Positive",
+          "image": "https://www.globalcustodian.com/wp-content/uploads/2026/10/iStock-2225405260.jpg",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.globalcustodian.com&sz=32"
         }
       ]
     },
@@ -68,23 +138,40 @@
     {
       "top": "Insurance",
       "sub": "Insurance Majors",
-      "count": 2,
+      "count": 4,
       "items": [
         {
-          "account": "RISK STRATEGIES COMPANY",
-          "title": "Enterprise Employee Monitoring App Market to Reach USD 4 . 2",
-          "url": "https://www.openpr.com/news/4726552/enterprise-employee-monitoring-app-market-to-reach-usd-4-2",
-          "date": "2026-12-31",
+          "account": "MARKEL",
+          "title": "Wall Street 2027 risks to watch span AI chaos to debt crisis",
+          "url": "https://www.moneycontrol.com/news/markets/global-markets/wall-street-s-2027-risks-to-watch-span-ai-chaos-to-debt-crisis-14114980.html",
+          "date": "2027-01-01",
           "level": "Medium",
           "summary": "",
-          "impact": "Potential Copilot opportunity — align outreach to this signal.",
+          "impact": "Potential Azure AI, Security opportunity — align outreach to this signal.",
           "plays": [
-            "Copilot"
+            "Azure AI",
+            "Security"
           ],
           "triggers": [],
           "sentiment": "Neutral",
-          "image": "https://cdn.open-pr.com/L/c/Lc31709230_g.jpg",
-          "favicon": "https://www.google.com/s2/favicons?domain=www.openpr.com&sz=32"
+          "image": "https://images.moneycontrol.com/static-mcnews/2026/11/20261104144723_wall-street-us-stocks-markets.jpg",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.moneycontrol.com&sz=32"
+        },
+        {
+          "account": "COUNTRY FINANCIAL SERVICES INC",
+          "title": "Data Localisation : Operators Reaffirm Readiness Ahead of January 1 2027 Deadline – THISDAYLIVE",
+          "url": "https://www.thisdaylive.com/2026/12/31/data-localisation-operators-reaffirm-readiness-ahead-of-january-1-2027-deadline/",
+          "date": "2026-12-31",
+          "level": "Medium",
+          "summary": "",
+          "impact": "Potential Fabric opportunity — align outreach to this signal.",
+          "plays": [
+            "Fabric"
+          ],
+          "triggers": [],
+          "sentiment": "Neutral",
+          "image": "https://global.ariseplay.com/amg/www.thisdaylive.com/uploads/Data-Localisation.jpg",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.thisdaylive.com&sz=32"
         },
         {
           "account": "Southern Farm Bureau Life Insurance Co Inc",
@@ -104,6 +191,22 @@
           "sentiment": "Neutral",
           "image": "https://cmg-cmg-tv-10070-prod.cdn.arcpublishing.com/resizer/v2/https%3A%2F%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fcmg%2FWNO3O7AUPBBFZM4FWJIKDPFYAU.jpeg?auth=61b45edd6b3f5a125c5ed1aa33e5402b0d77d2729cd24ef939553cbe9c13990a&smart=true",
           "favicon": "https://www.google.com/s2/favicons?domain=www.wftv.com&sz=32"
+        },
+        {
+          "account": "SELECTIVE INSURANCE",
+          "title": "$195K settlement reached after child fell through Myrtle Beach hotel balcony railing",
+          "url": "https://www.wmbfnews.com/2026/12/28/195k-settlement-after-child-fell-through-myrtle-beach-hotel-balcony-railing/",
+          "date": "2026-12-28",
+          "level": "Medium",
+          "summary": "",
+          "impact": "Potential Fabric opportunity — align outreach to this signal.",
+          "plays": [
+            "Fabric"
+          ],
+          "triggers": [],
+          "sentiment": "Neutral",
+          "image": "https://gray-wmbf-prod.gtv-cdn.com/resizer/v2/CIMTZPZOCRFA7DAFKXJIIGRGPY.png?auth=d3f063c8ad62ceaaceb7101b9c2d1ce0f9caf7459a4a78dde8643886c1cbfe4a&smart=true",
+          "favicon": "https://www.google.com/s2/favicons?domain=www.wmbfnews.com&sz=32"
         }
       ]
     },
